@@ -1,0 +1,5 @@
+build/
+dist/
+ref/
+*.CPK
+*.cpk

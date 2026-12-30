@@ -1,0 +1,81 @@
+d9	(Now then, guess I’ll get my textbook ready for next class.)
+d12	/{Ti0}         *Rummage rummage*...
+d20	“{Ts3}Whoa?!”
+d22	(T‐That scared me... Why is there a treasure book I’ve never seen in my desk?!)
+d23	(Good thing I noticed right away, but if I’d mistaken it for my textbook and put it on my desk, it would’ve been a disaster!)
+d24	(It’s probably Umehara’s doing, but what a dangerous thing to pull...)
+d25	(I’d better take proper custody of this hazardous treasure book...)
+d26	(Phew... Scaring me like that.)
+d27	(Hm? ...Scaring? That’s it, I can use this!)
+d28	(Alri~ght... That settles it, this is the prank I’ll pull on Sae‐chan!)
+d29	(A while back, I had the photography club make me a doctored photo of me with a gravure model from a treasure book... I’ll use that.)
+d30	(It cost me three yakisoba buns, but Kibito’s photography club does good work.)
+d31	(Their skills are a cut above the rest... For a photo this good, even four yakisoba buns would’ve been a steal!)
+d32	(If I put this in Sae‐chan’s shoe locker, I wonder how she’ll react...)
+d33	(If you look closely, you can tell it’s doctored, so it’s perfect for a first prank.)
+d34	(At a glance it looks like a couple standing side by side, so if it fools Sae‐chan even for a second, that’s good enough.)
+d35	(I’ve treasured this photo for a long time, but now that I have a girlfriend, even if it’s just a trial period, I don’t need it anymore...)
+d36	(I‐I don’t need it... Right.)
+d42	Ken
+d44	“Sorry, Ken, for making you deliver a message for me.”
+d45	“Ah, don’t worry about it. It’s a chance to talk to a cute first‐year, after all.”
+d46	“Besides... I kinda said something nasty to you, {Nm}.”
+d47	“Eh?”
+d48	“{Ts1}Y’know... that she’s wasted on you... {Ts2}A‐Alright, I’m heading out!”
+d49	“Y‐Yeah, thanks a lot!”
+d51	(...)
+d52	(Okay, now I’ll go put this photo in her shoe locker!)
+d55	(Alright! I put the photo in Sae‐chan’s shoe locker... Now everything’s ready!)
+d56	(Now I just have to hide and wait for Sae‐chan to come after she gets my message from Ken...)
+d68	(Whoa?! S‐She’s here already?! I have to hide, quick!)
+d71	(I had him tell her to come to the athletic field, so she should definitely open her shoe locker...)
+d72	/{Ti0}          *Clack*
+d73	(Alright, she opened it! Now, how will she react?!)
+d74	“{V5412}...”
+d75	(...Huh? She’s holding the photo, but she isn’t reacting at all.)
+d76	(Could it be a photo like that doesn’t bother Sae‐chan one bit?)
+d77	“{V5413}*Sniff*... Uuu...”
+d78	(Eeh?! No way... S‐She’s started crying!)
+d79	“{V5414}No... {Nm}‐senpai...”
+d80	(T‐This is bad! I have to tell her it’s a prank, quick!)
+d81	(I’m doing this practice so Sae‐chan won’t get hurt, but if the practice is what hurts her, that defeats the whole point!)
+d82	“S‐Sae‐chan! It’s a misunderstanding!”
+d83	“{V5415}...Fweh?”
+d84	“I‐I’m sorry, Sae‐chan, this is a prank!”
+d89	“{V5416}I‐Is that what it was...”
+d90	“Yeah, I’m really sorry for scaring you.”
+d92	“{V5417}N‐No, I’m the one... {W30Ec}who should apologize. {W45EoF6}I couldn’t trust you, Senpai...”
+d93	“No, I got a little carried away too.”
+d94	“{V5418}Now that I’ve calmed down and look at the photo, I can tell right away that it’s doctored...”
+d95	“Ahahahaha, right?”
+d99	“{V5419}Fufu, {W30Eo}I can’t believe I didn’t notice something like this... {EFe6m3}How embarrassing.”
+d100	(Phew... I panicked when she started crying, but I’m glad she’s cheered up again.)
+d101	“{V5420}...But who is the woman in this photo?”
+d102	“{V5421}S‐She’s posing in a really sexy way...”
+d103	“W‐Well, that’s...”
+d105	(C‐Crap! I didn’t think at all about how I’d explain this photo!)
+d106	(There’s no way I can tell her I used my favorite gravure pic from a treasure book...)
+d107	“{V5422}Um... {Nm}‐senpai?”
+d108	“T‐That’s... a photo from my favorite figure‐drawing book!”
+d109	“{V5423}Your favorite figure‐drawing book?”
+d110	“Y‐Yeah, that’s right! Sometimes my artist’s blood just gets all fired up out of nowhere.”
+d111	“{V5424}Oh, {W30EF3}so that you can draw anytime...”
+d112	“Yes! That’s exactly why!”
+d113	“{V5425}Is that so... {W30EFe3m2}I’d love to see your drawings someday, Senpai.”
+d114	“S‐Someday, sure, ahahaha...”
+d115	(Phew... I’m really glad Sae‐chan’s so trusting.)
+d116	“W‐Well then... That’s it for this prank, but next time I’ll have something even bigger ready.”
+d117	“{V5426}Eeh?! {W45EF6}O‐Oh no...”
+d118	“You don’t have to be so nervous. It’ll be fine.”
+d119	“After this one, you’ve got the general idea, right? So if the same thing happens again, you’ll realize it’s a prank right away.”
+d120	“{V5427}D‐Do you think so...”
+d121	“Don’t worry, next time you might even enjoy the prank.”
+d122	“{V5428}Enjoy... the prank?”
+d123	“Yeah. If you know it’s a prank from the start, you won’t be scared, you’ll probably end up laughing.”
+d124	“{V5429}I‐I see... {EF3}You’re right.”
+d125	“See? As long as you’re mentally prepared, I think you can enjoy any situation.”
+d126	“{V5430}Y‐{EFe8m9}Yes! {W30}Next time for sure... {W30EF3}I’ll show you I can enjoy the prank!”
+d127	“Yeah, that’s the spirit, Sae‐chan!”
+d128	And so, my prank on Sae‐chan was a total success.
+d129	I didn’t expect her to cry, but after an experience like this, she should be fine now.
+d130	Now, what kind of prank should I pull to surprise Sae‐chan next?

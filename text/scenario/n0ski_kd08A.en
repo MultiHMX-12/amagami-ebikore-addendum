@@ -1,0 +1,373 @@
+d6	Leo
+d8	Wolf
+d9	Pierrot
+d28	“{V0100}It’s finally the last hand, isn’t it, squid! I didn’t think you’d make it this far!”
+d30	“{Mo}...{Mc}”
+d32	“Heh, we’re already more than 20,000 points ahead... The match is as good as settled.”
+d33	“Justice prevails!”
+d38	“{V0101}Squiiiiii‐kakakakaka! {W30}Think it’ll go that smoothly? {W30}Kibinyan is the last dealer, you know.”
+d40	“Heh, we’ll finish this quick.”
+d41	“Here we go!”
+d42	“{V0102}Alright! Kibinyan! Why don’t you roll the dice, squid?”
+d48	“{Mo}...!{Mc}”
+d49	“A two. Squid Man, roll the dice.”
+d53	“{V0103}Squikakakaka... Hmph!”
+d55	“A two!”
+d56	“{V0104}Then let’s begin, shall we... squid...”
+d57	“Yeah, it’s time for evil to fall...”
+d58	“I’m the one who’ll win this!”
+d65	“...”
+d66	“What’s wrong! Kibinyan’s the dealer! Hurry up and discard!”
+d70	“!!”
+d71	“Wha!!”
+d72	“I‐Impossible!!”
+d73	“{V0105}Ohh, it’s a Blessing of Heaven, squid!”
+d74	“N‐No way...”
+d75	“How could this...”
+d76	“{V0106}Well then... that settles it. Are you two ready, squid?”
+d81	“Gwaaaaaaaaaaaah!!”
+d82	“Waaaaaaaaaaah!!”
+d83	“{V0107}Squiiiiiiiiii‐kakakakakaka!”
+d84	“...!!”
+d85	“{V0108}Inago Mask has been defeateeeed!”
+d87	“Man, you really saved me.”
+d89	“{V5700}Hehe, {W30Eo}I’m glad I could help.”
+d90	“Thanks so much for today, Nakata‐san.”
+d91	“{V5701}No, not at all... {W45EF2}I wanted to go shopping for the first time in a while too.”
+d92	“But I never thought you’d know a shop that sells mahjong goods, Nakata‐san.”
+d93	“{V5702}My Papa... {EF7}{EFe6m3}I mean, {W30EF2}my father brought me here once before.”
+d94	“I‐I see.”
+d95	“{V5703}Yes.”
+d96	(Shopping for mahjong goods with her father... Nakata‐san really is a bit unusual.)
+d98	“{V5704}I need to {Ec}thank my father...”
+d99	“Eh? Why?”
+d101	“{V5705}Because... {W30}since my father brought me to the shop, {EFe2}I got to go out with you like this, {Nm}‐senpai{Ec}...”
+d102	“Nakata‐san...”
+d105	“{V5706}Ah! {W45EFe7m4}Um...”
+d106	(She’s really such a kind, good girl... I wish Miya would learn from her...)
+d108	“{V5707Ld}...{Le}”
+d115	(Not learn from her chest, but from her personality... No, still, they really are amazing...)
+d117	“{V5708}...S‐Senpai?”
+d119	“Ah! Yeah! I‐I’m fine!”
+d120	“{V5709}Eh? ...{EFe6}What’s fine?”
+d121	“Um, well... do you still have time?”
+d122	“{V5710}Yes. {EFe3}I do, but...”
+d123	“Then, if you don’t mind, as thanks for coming with me... this time I’ll go wherever you want.”
+d124	“{V5711}N‐No, {EFe6}you don’t have to thank me...”
+d125	“I really want to thank you.”
+d126	“{V5712}But...”
+d127	“Or would you rather go straight home?”
+d128	“{V5713}N‐{EF8}No, not at all! {W15}I want to be with you forever!”
+d129	“Eh? Forever...”
+d130	“{V5714}Ah...”
+d131	“H‐Hahaha...”
+d132	“{V5715}I‐{W15Ec}I’m sorry... {Eo}for saying something weird...”
+d133	(Wanting to be with me forever... That got my heart racing a little...)
+d134	“{V5716}Um...”
+d135	“Hm? What is it?”
+d136	“{V5717}If you don’t mind, Senpai... I’d like to go to Kibito Land.”
+d137	“Kibito Land, huh... Is there some attraction you want to see?”
+d138	“{V5718}Um... {W30EFe9m3}the hero show...”
+d139	“Ah! Inago Mask’s?”
+d140	“{V5719}Y‐Yes... {W30Ec}I want to go see it...”
+d141	(That’s right, Nakata‐san may not look it, but she apparently really likes tokusatsu hero shows...)
+d142	“{V5720}Ah! {EF9}If you can’t, it’s fine...”
+d143	“No, no! Of course I can. Let’s go, then.”
+d145	“{V5721}Okay.”
+d146	“...Still, Nakata‐san.”
+d147	“{V5722}Yes? What is it, Senpai?”
+d148	“You really like Inago Mask, huh.”
+d149	“{V5723}Ehh! {W60EFe6m3}N‐No, not really... {Fm6}J‐{W15}Just a normal amount...”
+d150	“I‐I see...”
+d151	“{LdV5724Mo}Yes{W8Mc}...{Le}”
+d152	(For some reason, she always denies loving it. It’s a mystery...)
+d153	And so, the two of us headed to Kibito Land.
+d154	“{V5725}And so! The next Inago Mask series looks amazing too!”
+d155	“Huh~, really?”
+d156	“{V5726}It’s called Inago Mask Bomber Eel, and it’s super cool.”
+d157	“Bomber Eel... What could that be?”
+d158	And so, Nakata‐san and I got really into talking about Inago Mask the whole way there.
+d159	“Alright! We’re here!”
+d161	“{V5727}Hehe, {W30Eo}that went by fast.”
+d162	“Alright, let’s get tickets...”
+d163	“{V5728}Ah, w‐wait, Senpai. {EFe3}The tickets...”
+d164	“No, Nakata‐san. It’s my thanks for coming with me, so I’ll pay for the tickets...”
+d165	“{V5729}That’s not it, Senpai.”
+d166	“Eh? What do you mean?”
+d167	“{V5730}I have tickets. {W45EF3}Here.”
+d168	“Eh? H‐How come?”
+d169	“{V5731}My father gave me a lot the other day, {Fm2}so I carry a few around with me.”
+d170	“I see... Makes sense.”
+d171	“{V5732}Yes.”
+d172	“...By the way, how many is a lot?”
+d173	“{V5733}Um, {W45EF3}I think {W30}a hundred.”
+d174	“A‐A hundred?! T‐That’s amazing...”
+d175	“{V5734}Yes. {W45EFe7m2}Apparently, {EFe2}he can get them easily now because of work.”
+d176	“Because of work...”
+d177	“{V5735}That’s right. {W45EFe6m2}I don’t know the details, though.”
+d178	(Nakata‐san’s father is the president of a publishing company, right...)
+d179	(That doesn’t seem to have anything to do with amusement park tickets... It’s a mystery...)
+d180	“{V5736}Ah, {EF3}Senpai. {W45}Here’s your ticket.”
+d181	“Thanks, Nakata‐san. I feel kinda bad.”
+d182	“{V5737}N‐Not at all.”
+d183	“Well, shall we go in?”
+d184	“{V5738}Okay!”
+d185	“...Hm?”
+d186	“{V5739}What is it, Senpai?”
+d187	“What’s that? There’s a weird notice posted...”
+d188	“{V5740}Ah, you’re right.”
+d189	“{V5741}Eh?!”
+d190	“Let’s see... Inago Mask Show canceled... Announcing the Hustle Cooking Class.”
+d193	“{V5742}W‐{W30Ec}Why...”
+d194	“...It doesn’t say any reason.”
+d196	“{V5743}...”
+d197	“Looks like something happened all of a sudden.”
+d198	“{V5744}Eh? {W45EFe6}W‐Why do you say that?”
+d199	“Look, this poster looks like it was rewritten in a hurry too, it’s really sloppy...”
+d200	“{V5745}You’re right...”
+d201	“Maybe there was some kind of accident.”
+d202	“{V5746}An accident...”
+d203	“{LdV5747}...{Le}”
+d204	“What do you want to do, Nakata‐san? The hero show’s not on, but we could still...”
+d205	“{V5748}{Nm}‐senpai!”
+d206	“Y‐Yeah. What is it?”
+d207	“{V5749}Let’s go!”
+d208	“Eh? W‐Where...”
+d209	“{V5750}Let’s go ask the staff! {W45EF6}Canceling it without even explaining why{Ec}...”
+d210	“Eh?”
+d211	“{V5751}I can’t accept that!”
+d212	“Ah, okay...”
+d215	“{V5752}C‐{W30}Come on, let’s go!”
+d216	“Ah, okay...”
+d217	...And so, with Nakata‐san unusually assertive, we began questioning people around the amusement park.
+d218	The attraction staff, the restaurant workers, the souvenir shop clerks—we asked all kinds of people, but...
+d219	Nobody would tell an ordinary customer what was going on. ...Well, of course not.
+d222	“Hmm, they won’t tell us anything.”
+d223	“{V5753}...N‐No, they won’t.”
+d224	“I guess it’s tough if you’re not one of the staff...”
+d225	“{V5754}...”
+d226	???
+d227	“Welcooome♪ Welcome♪”
+d228	“Hm?”
+d229	“{V5755}Eh?”
+d230	“The jolly clown gives you balloons♪”
+d231	(What, it’s just a clown...)
+d232	“The know‐it‐all clown will be your guide♪”
+d233	“{V5756}The know‐it‐all clown...”
+d234	“Nakata‐san?”
+d235	“{V5757}I’ll try asking him.”
+d236	“Eh? B‐But...”
+d240	“{V5758}U‐Um... {EF9}excuse me.”
+d241	“Hiii♪ Do you want a floaty balloon, Miss Fluffy‐Puffy?”
+d242	(W‐What is with this clown...)
+d243	“{V5759}N‐No. {W60EFe8}Please tell me {EF9}why the hero show was canceled.”
+d244	“...The hero show? You mean the Inago Mask hero show?”
+d245	“{V5760}Ah, y‐{EFe9}yes...”
+d246	(H‐His tone suddenly changed...)
+d247	“The show will never be held again...”
+d248	“{V5761}W‐Why not?! {W45EF9}That’s not right.”
+d249	“...It’s grown‐up business. Kids shouldn’t stick their noses in.”
+d250	“{V5762}B‐But... {W30EFe8}I can’t accept that!”
+d251	“N‐Nakata‐san...”
+d252	“...Phew.”
+d253	“{V5763}Where is Inago Mask?”
+d254	“What are you going to do if I tell you?”
+d255	“{V5764}I’ll get him... {W30EoFe8}I’ll get him to bring the show back!”
+d256	“{V5765}The kids, {W30Eo}the kids {EFe8}must be waiting! {EFe9}So...”
+d257	“The kids are waiting... huh.”
+d258	“{V5766}What on earth {Fm9}happened?”
+d259	“I can’t tell you that... I value my life.”
+d260	“{V5767}N‐{W30Ec}No way...”
+d261	“Look for the squid... That’s all I can tell you.”
+d262	“Eh? The squid...”
+d263	“{V5768}The squid... {W30EFe9}?”
+d264	“Well, take care!”
+d265	“{V5769}W‐Where should we go...?”
+d266	“Tha~t, I do~n’t know~”
+d267	“Bye‐byeee!”
+d268	“{V5770}T‐{W30EFe3}Thank you very much.”
+d269	“The jolly clown gives you balloons♪ The know‐it‐all clown will be your guide♪”
+d270	(Hmm, what on earth was that clown...)
+d271	(Still, I can’t believe Nakata‐san is being this assertive... It’s kind of hard to believe.)
+d272	“{V5771}Look for the squid... What could that mean?”
+d273	“I wonder... Squid... squid...”
+d274	“{V5772}A restaurant... maybe?”
+d275	“A restaurant... or maybe... Hmm, is there an aquarium nearby?”
+d276	“{V5773}I’m not sure...”
+d277	“Isn’t there a map board somewhere...”
+d278	“{V5774}A map board... Ah! Senpai!”
+d279	“What is it?”
+d280	“{V5775}There’s a place where we can see everything.”
+d281	“Eh... a place where we can see everything...”
+d282	“{V5776}The Ferris wheel! If we ride the Ferris wheel, I’m sure we can look all around!”
+d283	“W‐Well, I think we could see all around, but...”
+d284	“{V5777}C‐{W30Fm9}Come on, let’s go, Senpai.”
+d285	“Ah, no, um...”
+d286	...Dragged along by an unbelievably assertive Nakata‐san, I ended up riding the Ferris wheel.
+d287	This is bad... This is really bad... Me, with my fear of heights, riding a Ferris wheel...
+d290	“{V5778}...”
+d292	(Whoa!! I‐It’s going up! O‐Of course it is, but...)
+d293	“{V5779}Even if they said squid, I have no idea what it means...”
+d294	“Y‐Yeah...”
+d295	(I‐Isn’t this high enough already?! It doesn’t need to go any higher... Whoa! Isn’t this way too high?!)
+d296	“{V5780}Squid... hmm... There aren’t any buildings that look like it...”
+d297	“Y‐Yeah, there’s no way...”
+d298	“{V5781}Eh?”
+d299	“Ah, no, never mind...”
+d300	“{V5782}S‐Senpai, you look pale... and you’re sweating...”
+d301	(T‐Too high! I can’t, I’ve hit my limit!)
+d305	“{V5783}Kya?! Eh...”
+d307	(I‐I can’t... I can’t take it anymore...)
+d308	“{V5784}S‐Senpai, w‐why all of a sudden... {W30}are you hugging me...”
+d309	/{Ti0}          {Ti2}*Squeeeeeze*
+d310	“{V5785}Ah...”
+d311	(Ahh... so soft... So calming...)
+d312	“{V5786}If it’s what you want, Senpai... I...”
+d313	“S‐Sorry... let me stay like this for a while.”
+d314	“{V5787}Okay... of course...”
+d315	“A‐Actually, I can’t handle... heights.”
+d316	“{V5788}Ehh?! Really? I‐I’m so sorry, Senpai!”
+d317	“No, don’t worry about me... Look for the squid...”
+d318	“{V5789}Senpai...”
+d319	“{V5790}B‐But...”
+d320	“It’s okay... As long as I’m hugging you like this, Nakata‐san, it’s a lot better.”
+d321	“{V5791}Ah... um... okay.”
+d322	(Phew... Don’t look outside... Don’t look outside...)
+d323	“{V5792}...”
+d324	“{V5793}...So warm.”
+d325	“{V5794}N‐No! It’s nothing! Um... huh?”
+d326	“W‐What is it?”
+d327	“{V5795}A squid...”
+d328	“Eh?! You found the squid?”
+d329	“{V5796}Yes... It was definitely a squid.”
+d330	“Let me see, where is it... Ugh!! No way! No way!”
+d331	“{V5797}Ah, a‐are you okay, Senpai?!”
+d332	“I‐I can’t look at all... I’m counting on you, Nakata‐san...”
+d333	“{V5798}O‐Okay!”
+d335	...And so, Nakata‐san somehow found information about the squid.
+d336	I was no help at all... But for some reason Nakata‐san was in a good mood, so I’ll call it a win...
+d337	In any case... I’m never riding a Ferris wheel again.
+d338	“{V5799}Are you okay, Senpai?”
+d339	“Y‐Yeah... thanks to you, Nakata‐san, I think I’m a lot better...”
+d340	“{V5800}I‐{EF3}I see...”
+d342	“Yeah. More importantly, where’s the squid?”
+d343	“{V5801}Ah, {W45EFe8m9}yes. This way, Senpai.”
+d344	“Ah, okay.”
+d345	(S‐Still, she’s so assertive...)
+d348	“Eh? Here?”
+d349	“{V5802}Yes. {W30}He was here...”
+d350	“He... the squid?”
+d351	“{V5803}Yes, look. The monster Squid Man and Kibinyan are {EF9}putting on a strange show.”
+d352	“Eh? Ah, y‐you’re right...”
+d355	“{V0109}Squiiii‐kakakakaka! {W45}Let’s get started right away, squid! {W30}Are you re‐a‐dy, squid?”
+d357	“{Mo}!!{Mc}”
+d358	“{V0110}Squid‐Nyan’s Gonna Eat You Whole!!”
+d359	“W‐What is this...”
+d360	“{V5804}I‐I don’t know...”
+d361	“Ah, something’s written over there... Let’s see...”
+d362	A new kind of cooking show brought to you by the monster Squid Man and Kibito Land’s mascot Kibinyan!! ‘Squid‐Nyan’s Gonna Eat You Whole!’
+d363	From Hokkaido in the north to Okinawa in the south, we use squid from all over Japan to bring you innovative new dishes!!
+d364	“W‐Wow, that sounds boring...”
+d365	“{V5805}Senpai, look around.”
+d366	“{V5806}The audience isn’t watching at all...”
+d367	“Y‐You’re right...”
+d368	(Most of the seats are empty to begin with, and the few people here are...)
+d369	(A drunk guy sleeping... and an old man reading a book. That’s it...)
+d370	“{V5807}...”
+d371	“What on earth is this...”
+d372	“{V0111}Well, well! What kind of fascinating squid dish will we make today?”
+d374	“{Mo}...!!{Mc}”
+d375	“{V0112}Alright! Then why don’t we bring out the ingredients right away, squid? Come forth, minions!!”
+d376	Minion A
+d377	“Y‐You called, Lord Squid Man...”
+d378	Minion B
+d379	“...Yeah, yeah, Lord Kibinyan.”
+d380	“S‐Such a lame show, and they still have assistants...”
+d381	“{V5808}...Eh!”
+d382	“{V0113}What’s this, what’s this! You’re slacking! Put more fire into it, squid!”
+d383	“U‐Understood, Lord Squid Man.”
+d384	“Weeeeeee!!”
+d385	“{V5809}Those movements... and those body types...”
+d386	“What is it, Nakata‐san?”
+d387	“{V5810}Senpai... those minions... are Inago Mask.”
+d388	“Ehh?! W‐What do you mean?”
+d389	“{V0114}Alright! Now set it up!”
+d390	“R‐Right away!”
+d391	“Weee...”
+d392	“{V5811}To be precise, they’re the actors who play Inago Mask’s Gold Wolf and Silver Leo.”
+d393	“H‐How can you tell? They’re in full‐body tights... and the minions are wearing masks.”
+d394	“{V5812}That footwork, and the body type that’s a little noticeable around the waist... There’s no doubt.”
+d395	“Footwork... and body type...?”
+d396	“{V5813}Yes.”
+d397	(I‐Is that really a thing?)
+d398	...And so, the mysterious show ended without ever getting exciting.
+d401	“{V0115}Well, well! Let’s hold the autograph session you’ve all been waiting for, squid!”
+d402	“{V0116}This time, as a special treat, we’ll hold it for three hours! Line up and don’t push!”
+d403	“{Ts1}Nobody’s ever come...”
+d404	“{Ts1}I wanna go home already!”
+d405	/{Ti0}        {Ti2}*Siiiiiilence*
+d406	“{V5814}Senpai... let’s go.”
+d407	“O‐Okay.”
+d408	(I feel like it’s better not to get involved... but it’s too late now.)
+d411	“{V5815}E‐Excuse me... do you have a moment?”
+d413	“{V0117}Squika?!”
+d414	“{V0118}What, you want an autograph! I’ll sign for you! Tell me which tentacle you want me to sign with!”
+d415	“{V5816}N‐No...”
+d416	“!?”
+d417	“{V0119}Then... what do you want? A present? Takoyaki? Simmered octopus? Or maybe octopus shabu‐shabu?”
+d418	“{V5817}No... {W30Eo}It’s about the minions from earlier...”
+d419	“{V0120}Ohh! You want to be an assistant?! I see...”
+d420	“{V5818}No!”
+d421	“{V0121}Then...”
+d422	“{V5819}The assistants from earlier {EFe6}were the Inago Mask actors, weren’t they?”
+d423	“{Mo}!?”
+d424	“{V0122}...How do you know that?”
+d426	“{V5820}I‐I can tell just by looking...”
+d427	“{V0123}So what if they are? It’s got nothing to do with you, squid!”
+d428	“{V5821}It might not, but... {W30EFe8m9}why did you stop the hero show?! {W45EF6}Everyone’s waiting...”
+d429	“{V0124}T‐That’s grown‐up business, so I can’t tell you, squid.”
+d430	“{V5822}A‐{W30}Anyway, please let me talk to Inago Mask.”
+d431	“{V0125}Hmmm... talk... you say?”
+d432	(There’s no room for me to get a word in...)
+d433	“{V0126}What will you do after you talk?”
+d434	“{V5823}Ask what happened... {Ec}and then...”
+d435	“{V5824}Ask them to hold the show like before.”
+d436	(She’s really trying so hard... I can’t believe this is the usual Nakata‐san...)
+d437	“{V0127}T‐That would be a bit of a squid‐uation...”
+d438	“{V5825}No way... {Eh}why...”
+d439	“Then why don’t we settle it with a match?”
+d441	“{V5826}Eh?”
+d444	“{V0128}Squid‐squid?!”
+d445	“I just happen to have mahjong tiles on me... And there are four of us here right now.”
+d446	“{V0129}Hohoh~ Mahjong, eh?”
+d447	“If we win, bring back the hero show like it was.”
+d448	“{V0130}I see, I see... With mahjong, eh...”
+d449	“{Mo}...!?{Mc}”
+d450	“{V0131}Challenging the great Squid Man and Kibinyan to mahjong... Ignorance is a scary thing, squid.”
+d451	“{V5827}S‐Senpai...”
+d452	“W‐Well?”
+d453	“{V0132}What if we win?”
+d454	“Eh? W‐Well...”
+d455	“{V0133}If there’s nothing in it for us... it wouldn’t be fair, squid...”
+d456	“{V0134}I know, let’s do this, squid... If we win, that girl...”
+d457	“N‐Nakata‐san...?”
+d458	“{V0135}We’ll remodel her into a Dynamite Milk Bunny and make her our show assistant!”
+d459	“!!!!!”
+d460	“{V5828}M‐{W15EFe6}Milk Bunny...”
+d461	“T‐There’s no way I’ll allow that!”
+d462	“{V0136}Squid‐squid. {W30}We don’t care, you know? We don’t have to play this match at all.”
+d463	“Ngh, how childish...”
+d464	“{V0137}I’m a monster, so I’m not a grown‐up! And Kibinyan’s a mascot, so he’s not a grown‐up either!”
+d465	“You just said it was grown‐up business!!”
+d466	“{V0138}S‐Stop nitpicking, squid! So! Are you doing it or not?”
+d467	“Ngh...”
+d468	“{V5829}I‐I’ll do it...”
+d469	“{V0139}Squid?!”
+d470	“Nakata‐san, are you sure?! Who knows what they’ll make you do!”
+d471	“{V5830}It’s okay... {W60EcF9}I {W30Eo}really want to bring back the hero show.”
+d472	“W‐Why do you care so much...”
+d473	“{V5831}...When I was shy and withdrawn, {Ec}it was my only joy.”
+d475	“{V5832}I didn’t have many friends, and I was always at home...”
+d476	“{V5833}But when I came to the amusement park {EFe9}and watched the hero show... I could shout out loud, and cheer as much as I wanted...”
+d477	“{V5834}So I really want to bring it back. {W45EFe8m9}For the kids who are looking forward to the hero show too!”
+d478	“{V5835}I {W30}won’t lose, no matter what!”

@@ -1,0 +1,93 @@
+d9	“{V0027}Good morning, {Nm}‐kun.”
+d26	“Ah, Hoshino‐san.”
+d27	“{V0028}Good work yesterday.”
+d28	“Thanks for helping out, Hoshino‐san.”
+d30	“{V0029}Oh, you don’t have to thank me so formally.”
+d31	“But thanks to your help, we finished the cleanup faster.”
+d35	“{V0030}Do you {W45EFe6m2}think so...”
+d36	“Yeah.”
+d37	“{V0031}...I’m glad I helped after all. {W30Fm7}Cleaning up the park {W30Fm3}felt really nice.”
+d38	“It definitely felt like a big accomplishment. ...Even if the reason I was there was a little pathetic.”
+d40	“{V0032}Fufu, {W30Eo}that’s true.”
+d42	(...)
+d43	(I wonder if Hoshino‐san has ever played mahjong?)
+d44	(I can’t picture her playing, but would she be surprised if I asked out of nowhere...?)
+d45	“{V0033Nm}‐kun, what’s wrong? You suddenly went quiet...”
+d46	(Alri~ght! I’ll just go for it and ask! It’s nothing compared to asking if she’d ever kissed anyone!)
+d48	“H‐Hoshino‐san, can I ask you something?”
+d49	“{V0034}Eh? W‐What is it?”
+d50	“Um...”
+d51	“Hoshino‐san... have you ever played mahjong?”
+d52	“{V0035}Eh?!”
+d53	“{V0036}W‐Why are you asking that all of a sudden...”
+d54	“Yesterday, you were the first one to realize what those tiles buried in the park were...”
+d55	“So I thought maybe you had some experience...”
+d56	“And so... um... Hahaha, what am I even saying...”
+d57	“{V0037Nm}‐kun...”
+d58	“Sorry for asking something weird! Forget it! I don’t know what came over me!”
+d60	“{V0038Ld}...{Le}”
+d62	“{V0039}...I haven’t.”
+d63	“Eh?”
+d64	“{V0040}I’ve... never played mahjong.”
+d65	“Hoshino‐san...”
+d66	“Hoshino‐san... um... would you like to try playing mahjong with me?”
+d67	“{V0041}Eh...”
+d68	“Ah... Sorry! I said something weird again! You’re probably not that interested, huh...”
+d69	“{V0042}W‐Well, um...”
+d70	(...I blurted out something stupid again without learning my lesson and put Hoshino‐san on the spot.)
+d71	“{V0043}Ah... {Nm}‐kun, don’t make that face.”
+d72	“{V0044}I don’t really know the rules that well. {W30EFe7}I’m sure if I played with you, {EFe6}I’d just be a bother.”
+d73	“That’s not true! I bet you’d pick it up in no time, Hoshino‐san.”
+d74	“{V0045}Really?”
+d75	“Besides... actually, I brought them today. The tiles I found yesterday... See?”
+d76	“{V0046}Eh?! These are...? {W30EFe4m3}Wow, they’re so clean now...”
+d77	“I polished them with my little sister last night.”
+d78	???
+d80	“{V0028}I see, so you didn’t throw those tiles away after all.”
+d85	“Hiiragi...”
+d86	“{V0047}Hiiragi‐kun...”
+d88	“{V0029}But going so far as to bring them to school...”
+d89	“Yeah, I thought I’d play with you, Hiiragi.”
+d90	“{V0030}You seem pretty into this. {W30EFe3}Did it light a fire under your gambler’s soul?”
+d91	“Well, something like that.”
+d92	“{V0031}But {EFe6m3}even if I join in, {EF9}we’re still short of players.”
+d93	“Does anyone else know how to play?”
+d94	Boy A
+d95	Boy B
+d96	Boy C
+d97	“You’re playing mahjong now? Let me in!”
+d98	“If Hoshino‐san’s playing, I want in too!”
+d99	“Then how about I teach Hoshino‐san?”
+d101	/{Ti0}          {Ti2}*Chatter chatter*
+d102	“{V0048}Um, it’s not decided that I’m playing yet...”
+d103	“It’s fine, it’s fine, leave it to us.”
+d104	(This is bad, more and more people are gathering and it’s getting loud...)
+d105	“{V0047}Hey, you all! What’s all this racket?!”
+d109	“{V0048}It may be break time, {Fm8}but there are limits, you know!”
+d110	“S‐Sorry...”
+d111	“Tch, this is why Kuryu’s...”
+d112	(That’s Kuryu‐san for you... She calmed the commotion down with no effort at all.)
+d113	“{V0049Nm}‐kun, those are the tiles from yesterday, aren’t they? {W30EF8}You still haven’t thrown them away?”
+d114	“Y‐Yeah...”
+d115	“{V0050}And you even brought them to school! {EcFm1}Have you lost your mind?!”
+d116	“Ugh...”
+d117	“Hey, hey, just ’cause you can’t play mahjong doesn’t mean you get to say whatever you want, right?”
+d119	“Yeah, yeah!”
+d120	“{V0051}Who said that?! You’re saying I can’t play mahjong?!”
+d121	“K‐Kuryu‐san... you can play mahjong...?”
+d122	“{V0052}Of course I can. {W30EFe8m4}If wimpy boys like you can play, {Fm1}there’s no way I can’t!”
+d123	“Then let’s see you play!”
+d124	“Show us what you’ve got, Kuryu!”
+d125	“{V0053}...{W30}Fine, if I have to.”
+d126	“{V0054}Then the players will be {Nm}‐kun, Hiiragi‐kun, and Hoshino‐san. Is that alright?”
+d127	“{V0049Ts1}K‐Kuryu‐san. {EF9}I never said I’d play...”
+d128	“{V0055}Hm? Hoshino‐san, {EF2}did you say something?”
+d130	“{V0050}N‐Nothing, {W15Ec}never mind...”
+d131	(Hoshino‐san got roped into playing... Maybe I did something bad...)
+d132	“Are you okay, Hoshino‐san? You don’t have to play if you don’t want to...”
+d133	“{V0051}No, it’s okay.”
+d134	“{V0052}I know the bare minimum of the rules, {W15EF3}so I think I’ll manage.”
+d135	“{V0032}Then let’s get started. Oddly enough, it’s the same members as yesterday’s cleanup... {W30EFe8m7}but I won’t go easy on you.”
+d136	“{V0056}I’ll break that confidence of yours right down to the core!”
+d137	“{V0053}I‐I’ll do my best...”
+d138	(Alri~ght, I won’t lose either!)

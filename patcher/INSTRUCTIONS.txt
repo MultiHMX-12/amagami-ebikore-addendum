@@ -1,0 +1,19 @@
+Amagami Ebikore+ Addendum
+=========================
+Translates the Ebikore+-exclusive content left in Japanese by the English patch:
+the six heroine events, both mahjong scenarios, and the mahjong mode menus,
+stage list and opponent profiles.
+
+This is an add-on. Install "Amagami Vita English Patcher v1.2.1" first.
+It changes SCENARIO.CPK and AMAGAMI.IMG.
+
+1. Copy the v1.2.1 SCENARIO.CPK and AMAGAMI.IMG into the "input" folder:
+   - PS Vita:  both files are in ux0:repatch/PCSG00291/
+   - Vita3K:   right-click the game > Open Folder > Application
+2. Run windows.bat or linux.sh.
+3. Install the result:
+   - PS Vita:  copy the "repatch" folder to ux0: and overwrite.
+   - Vita3K:   copy both files from repatch/PCSG00291 into the Application folder and overwrite.
+
+Keep a copy of the v1.2.1 files if you want to update this patch later:
+every version applies to those files, not to already patched ones.

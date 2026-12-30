@@ -1,0 +1,219 @@
+d8	“Phew... I think that’s all the noticeable weeds pulled.”
+d27	“{V5660}Thanks for your hard work, {Nn}~”
+d28	“Weeds are as amazing as ever, growing up even from under the gravel.”
+d29	“{V5661EoFe9}Yeah. {W15}If we don’t tend to it regularly, the garden gets ruined in no time.”
+d30	(I always pictured the Tea Ceremony Club relaxing in their clubroom, but I guess they have to do manual labor like this too...)
+d32	“{V5662Ec}Still, sorry~ {Fm3}for making you help when you’re not even a member.”
+d33	“Nah, this is nothing.”
+d35	“I’m always getting treated in the Tea Ceremony clubroom even though I’m not a member.”
+d36	“{V5663Ec}Oh, that’s true.”
+d37	“Alright, let’s hurry and clean up the weeds we pulled, then relax in the clubroom.”
+d38	“{V5664EoF3}Okay!”
+d46	“{V5665}Ah, by the way, Manaka‐senpai said she wanted to see your mahjong tiles, {Nn}.”
+d47	“My tiles?”
+d48	“{V5666}When I told her they came out of a shark’s belly, {W15}she got super interested...”
+d49	“Hiba‐senpai does seem like she’d be into that kind of thing.”
+d50	“{V5667}Yeah. {W15}So if you don’t mind, show them to Manaka‐senpai later, okay?”
+d51	“Sure, then right after this...”
+d57	“{V9100Ts3}Huh?! {W30}What kind of nonsense are you spouting?!”
+d61	“{V5668}W‐Was that Rukko‐senpai’s voice just now?”
+d62	“Looks like it... Didn’t she sound really angry?”
+d63	“{V5669E}Y‐{W15E}Yeah... {W15}I’ve never heard her yell like that before.”
+d64	“Did something happen inside?”
+d65	“{V5670}L‐Let’s hurry to the clubroom!”
+d66	“O‐Okay!”
+d72	“{V9101}Just because I’m keeping quiet and listening, {W15}you think you can say whatever you want!”
+d73	“{V9100}...You weren’t exactly keeping quiet.”
+d74	“{V9102EFe4m8}Whaaat did you say{Fm4}?!”
+d75	“{V9101Ec}Hmph...”
+d83	“{V5671}A‐{W15}Are you okay?!”
+d85	“Senpai, what’s going on?”
+d86	“{V9103EF4}Huh?!”
+d87	“{V9102Eo}Hm...”
+d91	“{V5672EF5}Eek?!{Ec}”
+d92	“Whoa...”
+d95	(M‐Maybe because they’re angry, they’re way scarier than usual... I’ve never seen them like this.)
+d96	“{V9104EF2}Perfect timing. Rihocchi, you guys say something to this stubborn idiot too!”
+d97	“{V5673}S‐Stubborn idiot...”
+d98	“{V9103Ec}Hmph... {W30}I don’t want to hear that from a blockhead.”
+d99	“{V9105EF4}Whaaat?!”
+d100	“P‐Please calm down. What on earth happened?”
+d101	“{V5674}Y‐{W30EF9m6}Yeah! {W45}Why are you two so angry?”
+d102	“{V9106EcF1}Can’t be helped... {W30Eo}It’s a pain, but I’ll explain.”
+d103	“{V9104Eo}...Disclosure of information authorized.”
+d104	“{V9107}The two of us were just planning the Tea Ceremony Club’s year‐end party.”
+d105	“{V9105EFe1}...The duty of the president and vice president.”
+d106	“Ah, the Tea Ceremony Club is having a year‐end party?”
+d107	“{V5675E}Yeah. It’s a club tradition. {W15}We all eat hot pot together and stuff~”
+d108	(The whole club eating hot pot together... I can’t exactly join a year‐end party, but it sounds fun.)
+d110	“{V9108}You’re counted in the headcount too, {Nm}, so make sure to keep your schedule open.”
+d111	“Eh?”
+d112	“{V9106EcF3}Heh... {W45}a reward for weeding{Eo}.”
+d113	“{V5676EcF3}Ehehehe, {W30Eo}isn’t that great, {Nn}?”
+d114	“T‐Thank you very much!”
+d115	“{V9109Ec}Heh heh heh, {W30Eo}if you’re that happy, {W15}just join the Tea Ceremony Club already.”
+d116	“Ahahaha... I‐I’ll think about it.”
+d117	“{V9107E}Rihocchi would be happy too...”
+d118	“{V5677B80EF5}Ehh?! {W30EF9}W‐What are you saying~”
+d119	“Rihoko would...?”
+d120	“{V5678EF5}S‐{W15}S‐{W30EF9}Speaking of which! {W30EFe9m3}Have you decided on the hot pot for the year‐end party?”
+d122	“{V9110}...{EF4}Ah.”
+d126	“{V9108}...Ngh.”
+d139	“...Eh?”
+d140	“{V5679}Huh?”
+d141	(They were acting normal a second ago, so why all of a sudden...)
+d142	“Could it be... something happened about the hot pot for the year‐end party?”
+d143	“{V9111EcFm1}Hmph, {W15Eo}you’re pretty sharp.”
+d144	(No, anyone could tell with a reaction that obvious...)
+d145	“{V5680EF9}W‐{W15}What on earth happened with the hot pot...”
+d146	“{V9112Ld}...{Le}”
+d147	“{V9109LdEc}...{Le}”
+d148	“{V9113FE3}Hot pot is the main event of the year‐end party, {W30}so as president, I planned to prepare the ultimate hot pot dish.”
+d149	“{V5681}The ultimate hot pot dish?!”
+d151	“{V9114}Yeah, {W30Eo}and what I chose was the king of winter hot pots... {W30EF8}crab hot pot!!”
+d152	“{V5682B70EFe5m3}Ooh?!”
+d153	“I‐I see... Crab hot pot, huh.”
+d155	“{V9115}Gathering good ingredients goes without saying, {W15Eo}but I’m particular about how it’s made too.”
+d156	“{V9116Eo}For the broth, a simple kombu stock that brings out the crab’s flavor to the max. First you put in the vegetables, then the crab.”
+d157	“{V9117EFe4}And to finish, you add the crab innards! {W15}The flavor of the crab innards brings out the crab’s sweetness even more{Ec}!”
+d158	“{V9118}And then, {EoFe1}napa cabbage, shimeji, shiitake, and chrysanthemum greens! {W60EFe8}If you think they’re just side characters, you’re in for a nasty surprise!”
+d159	“{V9119Ec}Vegetables that have soaked up all that crab flavor are basically main characters, {W15}and ponzu does a great job too!”
+d160	“{V9120EoFe4}The fluffy texture of the crab, the crunch of the napa cabbage... and the aroma of chrysanthemum greens rising up through your nose!”
+d161	“{V9121EcFe1}You’ll never taste a perfect harmony of crab and vegetables like that in just any old hot pot{EoFe8}!”
+d162	“{V5683EoFe9m4}*Gulp*{Ld}...{Le}”
+d163	“{V9122}How’s that?! {W30Ec}Crab hot pot is the ultimate hot pot dish{Eo}!”
+d164	“...”
+d165	“{V5684Ld}...{EcFe9m7Le}*Slurp*”
+d166	“{V9123EcFe4m3}Rihocchi... {W15}wipe your drool.”
+d167	“{V5685EoF5}Hawa?! {W30B0EF9}S‐Sorry.”
+d168	(Rihoko totally took a trip to the world of crab hot pot...)
+d169	“Crab hot pot, huh... Listening to that, it definitely makes me want to eat some.”
+d170	“{V9124}Right?! {W30E}I’m great, aren’t I?!”
+d171	“{V5686}B‐But... {W15}if you were fighting about the hot pot, does that mean you don’t want crab hot pot, Manaka‐senpai?”
+d172	“{V9110Ec}Hmph, {W30}naturally. {W30}Boiling extraterrestrial life‐forms is...”
+d173	“Eh? Hiba‐senpai, what did you just say?”
+d174	“{V9111EoF7}Nothing...{Ec}”
+d175	“I‐I see...”
+d176	(I feel like she just said something really intriguing... Maybe I imagined it.)
+d177	“Um, then... Hiba‐senpai, is there some other hot pot you want to eat?”
+d179	“{V9112}The hot pot I desire... {W15}is motsunabe.”
+d180	“{V5687B70EFe5m3}M‐{W15E}Motsunabe?!”
+d181	“{V9113EcFm1}...Motsunabe is the supreme hot pot. {W30Eo}One taste and you’re guaranteed to be hooked.”
+d182	“{V9114E}A salt‐based soup packed with fresh offal, {W15}its divine form adorned with a mountain of cabbage...”
+d183	“{V9115Ec}As it cooks, the mountain shrinks, giving off the pungent aroma of garlic chives and garlic...”
+d184	“{V9116Eh}When you bite into offal with its fat half‐melted, juices flood your mouth...{Ec}”
+d185	“{V5688Ec}Juices flood your mouth...”
+d186	“{V9117Eo}And the spicy kick of the chili peppers {W15}brings out the sweetness of the fat brilliantly.”
+d187	“{V9118E}Furthermore, the plump, chewy texture of the offal {W15}and the crisp texture of the cabbage and burdock can be enjoyed forever by alternating between them.”
+d188	“{V9119Ec}A simple yet never‐boring flavor... {W15Eo}that is why motsunabe is the ultimate hot pot dish.”
+d189	“{V5689Ld}...*Gulp*{Le}”
+d190	“{V9120E}Rihocchi... {W30Ec}d‐r‐o‐o‐l.”
+d191	“{V5690}Auu?! {W15B0EFe9m4}...S‐{W15EcFe9m6}Sorry.”
+d192	(This time she took a trip to the land of motsunabe.)
+d193	“{V9125EcF1}Hmph, {W30Eo}still talking nonsense in your sleep, huh?”
+d194	“{V9121Eo}Bow down before motsunabe like a good girl... {W45}I’ll forgive you if you do it now.”
+d195	“{V9126}I’ve been looking forward to crab hot pot for a whole year! I’m not giving up that easily!”
+d196	“{V9122LdEcF8}...{Le}”
+d197	“{V5691}U‐{W15}Um... so, {W15}the reason you two were fighting was...”
+d198	“You were fighting over what kind of hot pot you want to eat?”
+d199	“{V9127EFe4}Yeah, that’s right! {W30EF8}Is there any reason more important than this?!”
+d200	“{V9123Eo}Those who laugh at hot pot {W15}shall weep at hot pot...”
+d201	(I‐It is important, but I don’t think they need to fight this seriously about it...)
+d202	“{V9128}Ah, {W15EFe1}I know... {W30}Rihocchi, which hot pot do you two want?”
+d203	“{V5692EF4}Eh?”
+d204	“U‐Us?!”
+d205	“{V9129Eh}...Yeah, {Ec}I’m counting on your vote{EoFm2}.”
+d206	“{V9124Ec}...Justice will prevail.”
+d207	(Pushing the choice onto us in this hostile situation... Whichever we choose, we’re going to get yelled at.)
+d208	“{V5693}U‐Um... {W30}what do I do...”
+d209	“E‐Even if you suddenly tell us to choose one...”
+d210	“{V5694EFe9m3}Um, {W30Ec}what about both...”
+d211	“Y‐Yeah! They both sounded delicious.”
+d212	“{V9130EF9}What, {W30EcFm2}you can’t pick between them?”
+d213	“{V9125}Heh... {W30Eo}greedy little things.”
+d214	“{V9131}Of course that’s not allowed!”
+d215	“{V5695EoF5}Eek?!{Ec}”
+d216	“Whoa?!”
+d217	“{V9132E}This world is survival of the fittest! {W15}Only the strong survive!”
+d218	“{V9126Eo}The losers simply fade away...”
+d224	“{V9133EF8}Now, which one do you choose?!”
+d225	“{V9127}...{W15EF8}Now, {W30}which?”
+d226	(N‐No choice... I’ll just have to steel myself and answer honestly.)
+d227	“...Motsu!”
+d228	“{V5696}...{EcFe8m5}Crab!”
+d229	“Huh?”
+d230	“{V5697EoF5}Eh?”
+d233	“{V9134Eo}Heh heh heh... {W30}that’s my Rihocchi. Crab hot pot is the way to go for a year‐end party!”
+d234	“{V5698EFe4}Y‐{W15EFe9m3}Yes!”
+d237	“{V9128Ec}Good boy... {W30Eo}I hereby grant you {W15}special membership in the Hakata Motsunabe Alliance...”
+d238	“T‐Thank you very much.”
+d239	“{V9135Ec}Heh, {W30}who’d have thought it still wouldn’t be decided even with Rihocchi and him added.”
+d240	“{V9129Eh}...Truly, {W15}a fateful showdown.”
+d241	(No, there are only four of us, so there was a pretty good chance we’d split down the middle...)
+d242	“{V9136EoFe9}Still, {W15}we’re getting nowhere like this.”
+d243	“{V9130Ec}This time, it shall be settled...”
+d244	“{V9137EF9}...Can’t be helped. {W15}Then, just one more question.”
+d245	“{V5699EF4}A question like the last one?”
+d246	“{V9138EF2}Yeah. {W15}When it comes to finishing off a hot pot, {W15}I’d say it’s either rice porridge or champon noodles...”
+d247	“{V9131Eo}...Which do you choose?”
+d248	“{V5700EcF3}Rice porridge, obviously.”
+d249	“Champon noodles, obviously.”
+d250	“{V5701EoF5}Eh?”
+d251	“{V9139EcF9}Split down the middle again...”
+d252	“{V9132}This is now... {W45Eo}a showdown of destiny.”
+d254	“{V9140}Still, {W30}Rihocchi really gets it...”
+d255	“{V5702EcF3}Of course!”
+d263	“{V5703B70EoFe7}Rice that’s soaked up all the broth from the hot pot ingredients as much as it possibly can...”
+d264	“{V5704EcFe4}You quickly bind that rice with beaten egg, {EoFe9}and eating it, huffing and puffing, while the egg is still soft‐set is just sooo delicious~{EF7}”
+d266	“{V9141}It’s even better with some mitsuba, nori, and chopped green onions.”
+d267	“{V5705EcFe9m2}Yes!”
+d270	(Ngh... Rice porridge sounds delicious too. Damn you, Rihoko, {W15}you’re pretty good!)
+d271	“Hiba‐senpai! We can’t lose either!”
+d273	“{V9133E}Yeah... {W45Ec}let ’em have it.”
+d274	“Broth that’s been simmered down and concentrated for a long time... It’s no exaggeration to call it the ultimate soup!”
+d275	“You coat champon’s signature thick noodles in plenty of that soup and eat them!”
+d277	“The rich soup that’s been simmered down, and the chewy texture of the champon noodles...”
+d278	“It’s so delicious, you can eat as much as you want even after eating a ton of hot pot!”
+d279	“{V9134Eo}...Truly, a dish of pure bliss.”
+d280	“{V9142EF8}Champon noodles aren’t to be underestimated either, huh.”
+d281	“{V5706EoFe8m5}Uuu~! {W45Nn}, you meanie~”
+d282	“No, meanie...?”
+d283	(...Huh? I was supposed to be stopping the seniors’ fight, so why are we fighting now?)
+d284	(Rihoko’s so caught up in the hot pot talk, she seems to have totally forgotten...)
+d285	(I need to change the subject, even if I have to force it, and calm things down... Ah, that’s it!)
+d286	“S‐Speaking of which, Hiba‐senpai, you wanted to see my mahjong tiles, right?”
+d287	“{V9135E}Hm? {W30E}Mahjong tiles?”
+d288	“Um... here! These are the famous tiles...”
+d289	“{V9143EF9}What are you going on about all of a sudden?”
+d290	“{V5707EFe5}Ah... {W30EFe4}t‐{W15EF3}the other day, when I told you about {Nn}’s tiles, {W15Ec}you said you wanted to see them!”
+d291	“{V9136E}Oh... {W30EF8}s‐so these are the famous tiles.”
+d292	“{V9144EFe2m7}Ahh... {W30}if I remember right, {W15}those are the ones you said came out of a shark’s belly.”
+d293	(A‐Alright... I managed to change the subject!)
+d294	(Now if we can just calmly talk things over...)
+d295	“Hiba‐senpai, what do you think of the tiles?”
+d297	“{V9137EcF3}...A feast for the eyes.”
+d298	(I feel like this is the first time I’ve seen Senpai look this satisfied...)
+d299	“{V9145E}Come to think of it, {W15}you can play mahjong now too, right, Rihocchi?”
+d300	“{V5708Ec}Yes! {W15Nn} taught me.”
+d301	“{V9146EF2}Hmm, {W30}then this is perfect... {W15}Let’s settle the hot pot with mahjong{Ec}!”
+d302	“Eh?! With mahjong?”
+d303	“{V9138EcFe8m3}...Heh, {W15}bring it on.”
+d304	(I meant to change the subject, but it went in an unexpected direction... I guess this works too?)
+d305	“{V9147}What? {W15}Don’t tell me you’re chickening out?”
+d306	“N‐No, it’s not that... Can you two play mahjong?”
+d307	“{V9139}...Heh, {W30Eo}who do you think you’re talking to?”
+d308	“{V9148Ec}If you don’t know about us, {W15}you’re just an amateur after all.”
+d309	(Why are these two so full of confidence about everything...)
+d310	“{V9149EoF9}Well, {W15}Yamaguchi‐senpai drilled it into us because she wanted someone to play with.”
+d311	“{V9140E}...No questions asked.”
+d312	“{V9150Ec}That woman showed no mercy at all, {W15}even to beginners.”
+d313	“{V9141Ec}Rather... {W15}she enjoyed it.”
+d314	“{V5709E}W‐{W15E}What kind of high schooler {W15}was Yamaguchi‐senpai...”
+d315	“...Good thing she’s graduated.”
+d316	“{V9151}...{EF4}Anyway, {W30EF2}never mind about us! Let’s start the mahjong!”
+d317	“{V9142Eo}Now, {W30}the hour of battle...”
+d318	“{V9152Ec}Alright! {EoFe8}I’m definitely eating crab hot pot!”
+d319	“{V5710}Yeaaah!!”
+d320	“{V9143Eh}Let’s go... {Nm}.”
+d321	“Y‐Yes!”
+d322	(Alright! In that case, I’m going to win and eat motsunabe!)

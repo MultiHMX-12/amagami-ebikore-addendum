@@ -1,0 +1,441 @@
+d10	A few days after the match over graduating from Iwao... Nana hasn’t done anything about it, and Iwao is still lying in her room.
+d13	I watched over her for a while, but finally decided it was time to have her decide what to do with Iwao.
+d17	“Heeey, Nana, can I come in?”
+d18	“{V0195}...Okay.”
+d34	“Nana...”
+d36	“{LdV0196}...{Le}”
+d37	(She’s still down... She must be worrying about Iwao.)
+d39	“{V0197}What is it? {Fm6}Onii‐chan...”
+d40	“...It’s about Iwao.”
+d42	“{V0198}...Okay.”
+d43	“...You decided to graduate, so I think it’s about time to make a clean break with Iwao.”
+d45	“{V0199}A clean break?”
+d46	“In other words... this is hard to say, but... it means letting go of Iwao.”
+d47	“{V0200}Letting go...”
+d48	“Yeah...”
+d49	“{V0201}I see, {W45Eh}you’re right... Nana’s graduating, after all...”
+d50	“...”
+d52	“{V0202}Nana has to say goodbye properly, huh.”
+d53	“That’s right...”
+d55	“{V0203}Hey, Onii‐chan, how do you think Nana should say goodbye?”
+d56	“Eh? Let’s see... For example...”
+d57	・Put him out with the burnable trash
+d58	・Sell him at a flea market
+d59	・Have family keep him in their room
+d61	“How about putting him out with the burnable trash?”
+d63	“{V0204}Ehh?! Burnable trash?!”
+d64	“Yeah. How about just going for it and sending Iwao back to heaven as ashes?”
+d65	“{V0205}Don’t ‘how about’ me! {W30EF8}Treating Iwao like garbage! You {Ec}dummy, dummy, Onii‐chan!”
+d66	“R‐Right, sorry.”
+d67	“{V0206}Geez! {EFe9}Think about it more seriously~”
+d68	(Hmm, treating him like burnable trash was definitely a bad idea.)
+d69	“How about selling him at a flea market?”
+d70	“{V0207}Ehh?! Sell him?!”
+d71	“Yeah. I’m sure a new owner will take good care of him.”
+d72	“{V0208}It’d be nice if that happened, but...”
+d73	“What’s wrong?”
+d74	“{V0209}If nobody buys him, Iwao will feel so sad...”
+d75	“Ah... I see...”
+d76	(It’s true, he’s pretty well‐worn, so he might not sell...)
+d77	“How about having family keep him?”
+d78	“{V0210}...Having family keep him?”
+d79	“Yeah.”
+d80	“{V0211}You’d keep him, Onii‐chan?”
+d81	“Just as an example.”
+d82	“{V0212}No way... {Eo}If he’s that close by, {EFe9}Nana would worry about him so much~~”
+d83	“Hmm, I see...”
+d84	(Well, it’s true, that wouldn’t be a complete graduation...)
+d88	“{V0213}...”
+d89	“Hmm, isn’t there some good idea...”
+d90	“{V0214}...Um, {Fm6}Onii‐chan.”
+d91	“Hm?”
+d92	“{V0215}A while ago, {W30EFe6}Naru‐chan’s grandpa told me...”
+d93	“{V0216}In Kibinan... there’s an old custom where you float a Kibinan frog doll out to sea and pray to the gods.”
+d94	“Huh... That’s the first I’ve heard of it.”
+d95	“{V0217}Apparently it’s to pray for children to grow up healthy.”
+d96	(I didn’t know there was a custom like that... But why bring it up now... Ah!)
+d97	“Nana, could it be... you’re planning to float Iwao out to sea?”
+d101	“{V0218}Yeah. {W45Eo}Ever since I remembered it, {W30}I’ve been thinking about it... {W60Fm6}So I wanted to ask you, Onii‐chan...”
+d102	“I see... Praying for a child to grow up...”
+d103	“{V0219}What do you think?”
+d104	“...I think it’s a really good idea. It’s a prayer for you to grow up... and it’ll be a send‐off for Iwao too!”
+d105	“{V0220}A send‐off... {W45EFe9m3}Yeah, you’re right.”
+d106	“Alright! Let’s see Iwao off on his journey.”
+d108	“{V0221}Okay! {W45Eo}...And, {EFe9}there’s just one thing Nana wants to ask you, Onii‐chan.”
+d109	“Sure, if there’s anything I can do, I’ll do it!”
+d110	“{LdV0222}Ngh... {LeEcFe6}Okay.”
+d112	“So what do you want me to do?”
+d113	“{V0223}Um... {Eo}Nana wants you to put the mahjong tiles you found in a bottle and float them out with Iwao.”
+d114	“Eh?! W‐Why?”
+d115	“{V0224}Iwao loved mahjong... {EFe6m4}So Nana thought, wherever he washes up, {Fm3}he could play mahjong right away{Ec}...”
+d116	“Hmm...”
+d117	“{V0225}Nana thinks that would make Iwao happy. {W30EF9}Please! Onii‐chan!”
+d118	(She’s even thinking about Iwao’s future... You’ve really grown, Nana.)
+d119	(The mahjong tiles, huh... I’ve already had plenty of fun with mahjong...)
+d120	“Alright. For Iwao’s sake, we’ll float the tiles out with him!”
+d121	“{V0226}Really?! {W30EcFe2}Thank you, {W30Eo}Onii‐chan!”
+d122	“Alright, let’s start getting ready to send him off!”
+d123	“{V0227}Okay! {W45Eo}Then Nana’s going to go clean Iwao up now!”
+d127	That night, Nana washed Iwao in water to purify him.
+d128	But maybe that was a mistake, because the next morning, Iwao had shrunk.
+d134	“{V0228}Waaaaah! Iwao... Iwao got smaller~~ uuu~~”
+d135	“...You shouldn’t have soaked him in water.”
+d136	(Well, it made him easier to fit in a bottle, so I guess it all worked out?)
+d138	A few days later, Nana and I headed to the beach to float Iwao out to sea.
+d139	Even on the way there, Nana held Iwao tight and never let go of him for a second...
+d141	“Hey, Nana... If floating Iwao away is too hard, do you want me to do it for you?”
+d142	“{V0229}No, it’s okay... Nana will float Iwao herself...”
+d143	“I see...”
+d144	(It’s the first time I’ve seen her look this hurt... No wonder... They’ve been together since she was little.)
+d147	“Phew, we finally made it.”
+d148	“{V0230}Yeah...”
+d149	“{V0231}Ah?! {W15EFe4}Onii‐chan, look over there!”
+d150	“Hm? ...Ah!”
+d151	(Hoshino‐san and Sakino‐san?! And Narumi‐chan and everyone else too... W‐Why are they here?)
+d152	“{V0232}Onii‐chan, {EFe9}Nana’s going to go talk to Naru‐chan for a bit.”
+d153	“Okay...”
+d155	“{V0169}Hi, {Nm}‐kun. I heard there was an event today, {Ec}so I came to hang out.”
+d156	“Eh?! A‐An event?”
+d159	“{V0051}Don’t be a stranger, {Nm}. If you’re getting an event ready, let me help.”
+d160	“Hiiragi?! Why are you here too...?”
+d162	“{V0298}Geez, {Nn}! {Fm9}If there’s an event, why didn’t you invite me~?”
+d163	“M‐Mao‐neechan too!”
+d164	(Don’t tell me the event they’re talking about is floating Iwao away? If so...)
+d165	“Um... Sorry to disappoint you if you were looking forward to it, but today isn’t a fun event. We’re floating Iwao and the mahjong tiles out to sea.”
+d167	“{V0052}Floating them... {Fm4}that stuffed animal? And the mahjong tiles too... {W45EF3}That’s bold of you, {Nm}.”
+d168	“{V0299}Ehh~?! {W30EFe9m6}Wait, why are you floating Iwao away?! Poor Nana‐chan!”
+d169	“{V0170}I see. {W30Eo}So the graduation from Iwao you mentioned the other day {EFe8}is happening today.”
+d170	“{V0300}Graduation? {W45EFe9}She’s graduating from Iwao?!”
+d171	“{V0053}Now that I think about it... {EFe3m7}I heard the Kibinan area has a custom of floating frog dolls out to sea to pray for children to grow up... {EF4}Is that what you’re going to do?”
+d172	“Yeah. This is something Nana and I talked over and decided on... for Nana to grow up.”
+d173	“{V0301}I see...”
+d174	“{V0171Nm}‐kun...”
+d175	“{V0054}Sending a frog out into the great ocean, huh...”
+d176	“{V0055}Oh well... It’s a shame about the tiles, but if you’ve made up your mind, {Ec}it can’t be helped. {W15EoF3}Let’s give them a grand send‐off.”
+d177	“Thanks, Hiiragi.”
+d178	“{V0056}Maybe {EFe6}someone will find these tiles again {W30EF3}and play mahjong with them.”
+d179	“{V0172}That’s true... When that happens, {EFe3}I’m sure Iwao will get to play mahjong too.”
+d180	“{V0302}I’m {EFe9m3}going to go say goodbye to Iwao.”
+d181	“{V0173}Ah, {EF2}I’ll come too~”
+d182	“{V0057}...{EF3}Oh, that’s right, {Nm}.”
+d183	“Hm? What is it?”
+d184	“{V0058}Yeah, could you wait a bit? {EF3}I’ve got something fun.”
+d185	“Fun? What are you planning?”
+d186	“{V0059}With this many people here, it’s something we can all enjoy.”
+d187	(Enjoy? ...What is he scheming?)
+d189	“{V0176}Hello, {Nm}‐kun.”
+d190	“{V0168}Mas{EF4}... {W30EFe7m3}I mean, {W45EFe3Nm}‐san, hello.”
+d191	“Hoshino‐san, Gijou‐san, what are you doing here?”
+d192	“{V0169}I heard a traditional ritual was being held here, {W30EF3}so I thought I’d come watch.”
+d193	“Eh? A‐A ritual?”
+d194	“{V0177}I read a book about Kibinan’s folklore and culture too, {EF2}and I got interested in the custom of floating frog dolls, so I came to watch.”
+d195	“Ah, I see.”
+d196	“{V0178}Yeah, {Fm3}sorry... {Fm9}for showing up out of nowhere.”
+d197	“{V0170}...Cherishing tradition {Ec}is wonderful.”
+d198	(The two of them actually know about the custom of floating frog dolls... That makes it easier.)
+d199	“{V0198}Fufu... I hear you’re starting something interesting.”
+d202	“Futami‐san... Could it be you came to watch too?”
+d203	“{V0199}Yes. I just happened to be reading a folklore paper {W30}on traditional folk practices. {EFe8}And then I heard {Nm} was going to perform one.”
+d204	“I‐It’s not that big of a deal... haha.”
+d205	“{V0200}I’ll be the judge of that.”
+d206	(I feel like word of this has gotten blown way out of proportion...)
+d207	“{V0179Nm}‐kun... are you going to float that stuffed animal away?”
+d208	“{V0201}Oh, that’s...”
+d209	“{LdV0171Mo}My...{W15McLe}”
+d210	“Yeah, it’s my sister’s most precious stuffed animal... But for both of them, it’s a goodbye and a new journey at the same time.”
+d211	“{V0180}A goodbye... and a journey... {Ec}huh...”
+d212	“Hoshino‐san? What’s wrong?”
+d213	“{V0181}Ah... {EF9}no, {Fm3}it’s nothing.”
+d214	“...I see.”
+d215	“{V0172}Nana‐chan must be going through {W30}a really hard time right now...”
+d216	“{V0173}Parting with someone irreplaceable to you... {W30}I could {Ec}never do it...”
+d217	“Gijou‐san...”
+d218	“{V0202}...Wait a moment.”
+d219	“F‐Futami‐san? What is it?”
+d222	“{V0203Nm}... Before you float that away, {EFe8m3}could you leave it with me for a while?”
+d223	“Eh?! W‐What’s wrong?”
+d224	“{V0204}I’ve been curious about that stuffed animal for a while now. {W30EFe8m3}I’d like to check what’s inside.”
+d225	“Eh?! No, it’s just an ordinary stuffed animal... I think.”
+d226	“{V0205}Then there’s no problem, right? ...{EFe8}I just want to check what’s inside.”
+d227	(Futami‐san... why is she so fixated on Iwao...? But I can’t back down in front of Nana!)
+d228	“Futami‐san... that’s my sister’s treasure... So I can’t hand it over.”
+d229	“{V0206}Oh, {W30Eh}so you won’t cooperate with me... {W30Ec}Fine, then...”
+d230	“F‐Futami‐san!”
+d231	(...)
+d232	(I think I put her in a bad mood. I’ll need to smooth things over later...)
+d233	“{V0182}...It looks like there’s still a lot of preparation left, {EF2}so we’ll be over there.”
+d234	“{V0174}See you later, then...”
+d235	“Okay, see you later.”
+d241	“{V0140Nm}‐senpai~! {W30Eo}I’m here~!”
+d242	“Narumi‐chan. Did you hear about today from Nana?”
+d243	“{V0141}Yes! {W30EoFm4}I heard it was Nana‐chan’s graduation ceremony from Iwao and that you’d be here, {Nm}‐senpai, {Fm2}so I invited everyone too!”
+d244	“So that’s what happened... T‐Thanks.”
+d245	(I see, so Narumi‐chan invited everyone.)
+d246	“{V0142}But... Nana‐chan is really down, {W30EFe9}and I {W30}don’t know what to do{Ec}...”
+d247	“Narumi‐chan... thanks for worrying about Nana.”
+d248	“{V0143}She’s my friend, so of course.”
+d249	“I see...”
+d250	“{V0144}By the way, {W30EF2Nm}‐senpai, you played mahjong with Iwao, right?”
+d251	“Ah, yeah.”
+d252	“{V0145}I’ve played with him too, {EF9}but no matter how many times I tried, I couldn’t win. He’s super strong, isn’t he!”
+d253	“Yeah. It surprised me too. ...Even though he’s a stuffed animal.”
+d256	“{V0235}Honestly... {W45Eo}gathering in such a big group...”
+d257	“K‐Kuryu‐san! You came too...”
+d258	“{V0236}As a member of the disciplinary committee, {W30Fm8}I came to keep watch so you don’t cause any trouble, {Nm}‐kun!”
+d259	“Well... thanks a lot.”
+d260	“{V0237}What do you mean, ‘thanks’... {Fm8}What on earth are you planning to do?!”
+d261	“Ah, well... how do I put it...”
+d262	“{V0238}D‐Don’t tell me it’s something {EF8}impure you can’t tell anyone about...”
+d263	“N‐No! Of course not!”
+d264	“{V0060}Fireworks.”
+d265	“{V0239}Eh?”
+d266	“H‐Hiiragi.”
+d267	“{V0061}We’re all going to set off fireworks together. Would you like to join us, Kuryu‐san?”
+d268	“Ah...”
+d269	(So the fun thing Hiiragi was talking about earlier was fireworks...)
+d270	“{V0240}Trying to win me over like that won’t work!”
+d271	“{V0062}That’s not my intention, though.”
+d272	“Since you’re here, set off fireworks with us, Kuryu‐san. I’m sure it’ll be a good memory.”
+d275	“{V0241Nm}‐kun...”
+d276	“{V0242}F‐{W45}Fine! But if you’re setting off fireworks on the beach, make sure you clean up properly afterward! {EF8}I won’t tolerate bad manners!”
+d277	“{V0063}Yeah, yeah... {W45F9Eo}Now then, {EF3}I guess I’ll get a little more ready.”
+d278	“{V0243}Where are you setting up?”
+d279	“{V0064}Over there. Let’s go.”
+d280	“{V0244}Okay.”
+d281	“{V0146}Kuryu‐senpai is as strict as ever~ {W30EF7}Maybe {W30EF9}even stricter than my grandpa...”
+d282	“Hahaha... Who knows.”
+d283	“{V0147}...{Nm}‐senpai, I’m going {EF3}to go check on Nana‐chan again.”
+d284	“{V0117}Hello, {Nm}‐kun.”
+d285	“Ah, hello, Kawada‐sensei. Are you here to watch too?”
+d286	“{V0118}No. {W30F3}Kuryu‐san asked me to supervise you all.”
+d287	“Is that so... Sorry.”
+d288	“{V0119}It’s fine. {W30EFe3}Thanks to that, I got to feel the sea breeze for the first time in a while. ...{Ec}It feels nice.”
+d289	“It does.”
+d290	“{V0120}By the way, {Nm}‐kun, I heard from Satonaka‐san... {Fm6}Is it really okay to float a stuffed animal out to sea?”
+d291	“Ah, this is... I‐It’s a time‐honored ritual passed down in the Kibinan area since long ago.”
+d292	“{V0121}Eh?! I‐Is that so?”
+d293	“Yes. Apparently it’s a prayer for children to grow up healthy.”
+d294	“{V0122}For them to grow up...”
+d295	“Yes.”
+d296	“{V0123}I didn’t know... So that’s what it is. {W45}...{Ec}Alright. {W45EF3Eo}Understood.”
+d297	“T‐Thank you very much.”
+d298	(...Looks like she was convinced, somehow.)
+d299	“{V0124}Then don’t do anything too reckless.”
+d300	“Yes!”
+d302	“...Alright, let’s put Iwao and the mahjong tiles in the bottle.”
+d303	“{V0233}Okay...”
+d304	“Hup... Phew, now we just need to close the bottle... Nana, hand me that cap over there.”
+d305	“{V0234}...”
+d307	“...Nana?”
+d308	“{V0235}Ah! {W45EF9}S‐Sorry, what?”
+d309	“Nana... are you okay?”
+d310	“{V0236}...{Ec}Yeah.”
+d311	“{V0237}It’s just... I was remembering old times...”
+d312	“...Old times?”
+d313	“{V0238}Playing with you and Iwao every day... {Ec}it was so much fun... {W30EoF9}So many things happened...”
+d316	“Happy birthday, Nana. Here, this is a present from me.”
+d317	“{V0239}Wow~, it’s so big! Thank you, Onii‐chan!”
+d318	“Yeah, go ahead and open it.”
+d319	{Ti0}/          {Ti2}*Rustle rustle*
+d321	“{V0240}What could it be~... Ah, it’s a stuffed frog~!!”
+d322	“Hahaha, take good care of it.”
+d323	“{V0241}Okay!”
+d324	“Nana, you brought Iwao again?!”
+d325	“{V0242}But Nana wants to play outside with Iwao!”
+d326	“{V0243}...Ehehe, and so, today at school with Onii‐chan, this happened...”
+d328	“{V0244}...Huh?! Iwao’s gone! He was right here a second ago... Could it be... he got kidnapped?!”
+d330	“{V0245}Iwaooo! Where are youuu?!”
+d333	“{V0246}Ah! Someone’s taking Iwao away over there! Waaait! Give Iwao back~~!!”
+d337	({V0247}Hang on, Iwao! I’m coming to save you!!)
+d338	“{V0248}...Eh? This? These are mahjong tiles. Iwao... are you interested in mahjong?”
+d339	“...!”
+d341	“{V0249}Then Nana will teach you mahjong! Come over here!”
+d345	“{LdV0250}...{Le}”
+d346	“Nana, are you okay?”
+d347	“{V0251}Yeah...”
+d348	“{V0252}...Onii‐chan, Nana’s okay now... Give Nana the bottle.”
+d349	“Okay... Here, hold it carefully.”
+d351	“Nana... can you float it by yourself?”
+d352	“{V0253}Yeah, {Eo}I’m fine... {W45Fm3}Thank you, Onii‐chan. ...Okay, Nana’s going to float Iwao out to sea...”
+d354	“{V0254}...Goodbye... *sniff*... Iwao... {W30}Thank you... for everything...”
+d355	(The bottle with Iwao inside leaves Nana’s hands and drifts away on the waves...)
+d358	“{V0303}Iwao... he’s gone, huh.”
+d359	“{V0304}Next year, I’ll be the one {EF9m3}getting seen off by you, {Nn}...”
+d360	“That’s right, it’s coming up soon...”
+d361	“{V0305}So I get a good send‐off, {EcFe7}I’ll have to work hard too...”
+d362	“Mao‐neechan.”
+d363	“{V0306}...Nana‐chan worked hard, {W30EF3}so you have to work hard too, {Nn}!”
+d364	“Eh?”
+d365	“{V0307}At all sorts of things.”
+d366	“...Yeah... I’ll give it everything I’ve got so I don’t lose to Nana!”
+d367	“{V0308}Alri~ght, {W45Eo}then I’ll go help get the fireworks ready.”
+d368	(There’s not much time left to spend with Mao‐neechan at school... I need to cherish it.)
+d369	“{V0175}Master... good work.”
+d370	“Gijou‐san.”
+d371	“{V0176}Mr. Iwao... {EoF9}I hope he makes it safely to a new land.”
+d372	“Me too.”
+d373	“{V0177}Will everyone {EF9}set off on a journey like this someday?”
+d374	“Eh?”
+d375	“{V0178}When I think that I might leave home someday too, {W15}{W60EF6m3}it makes me {EcFm6}feel a little uneasy...”
+d376	“It’s definitely unsettling... But...”
+d377	“{V0179}But?”
+d378	“I’m sure the people you meet in a new place will make your life even richer, Gijou‐san.”
+d379	“{V0180}Richer...”
+d380	“{V0181}I’m sure that’s true... {W30EFe9}But I’m still a little uneasy.”
+d381	“Well, that’s understandable.”
+d382	“{V0182}But if I’m with you, Master... {W30EFe3}if it’s the two of us, {W30}I’m sure it will be alright...”
+d383	“G‐Gijou‐san...”
+d384	“{V0183}So if you ever go somewhere new, {W30EF3}please take me with you.”
+d385	“...S‐Sure.”
+d386	“{V0184}Ah, {W45EF9B100}what am I saying all of a sudden... {Ec}E‐Excuse me!”
+d387	(...If you want, Gijou‐san, I’ll definitely take you with me. As long as we’re together, we’re sure to have wonderful encounters...)
+d388	“{V0245Nm}‐kun, are you done with what you wanted to do?”
+d389	“{V0246}So you finally let go of those mahjong tiles... {EF9m3}Though you floated away a stuffed animal along with them.”
+d390	“Hahaha...”
+d391	“{V0247}...Wait, {Fm4}the stuffed animal is a custom, so fine, {W30Fm8}but is it really okay to throw mahjong tiles into the sea?!”
+d392	(Ehh?! D‐Don’t tell me she’s going to tell me to go fetch them...)
+d393	“T‐This isn’t just for Nana. It’s a ritual I need, as a man, to set off on a new journey!”
+d394	“{V0248}Eh?! A‐As a man?”
+d395	“That’s right! Nana is graduating from stuffed animals to become an adult woman, and I’m graduating from mahjong to aim to become a true man!”
+d396	“{V0249}I‐I see... {Ec}Then I suppose it can’t be helped... {W30}right?”
+d397	“Thanks. I knew you’d understand, Kuryu‐san.”
+d398	“{V0250}O‐Of course I do!”
+d399	“{V0251}So you’re seriously thinking about your future and taking action too, {Nm}‐kun... {Ec}I’m impressed.”
+d400	“T‐Thanks... hahaha.”
+d401	“{V0252}If you’re getting serious, {Nm}‐kun, then I can’t lose either...”
+d402	“Yeah... do your best, Kuryu‐san.”
+d403	“{V0253}Don’t forget how you feel today, {Ec}{Nm}‐kun.”
+d404	(Kuryu‐san... I’ll try my best not to be late, but... if I do end up late, I hope you’ll go easy on me...)
+d405	“{V0174Nm}‐kun. Good work.”
+d406	“Sakino‐san!”
+d407	“{V0175}Iwao... {Fm3}he’s already drifted pretty far, huh.”
+d408	“{V0176}Hey, {W15EFe8}if he drifts all the way to Europe, {W30EFe3}do you think I’ll see him again when I go abroad to play someday?”
+d409	“In Europe, huh... I wonder.”
+d410	“{LdV0177}Fufu, {W45LeEoFm3}but it’d be wonderful if I did.”
+d411	“{LdV0178}...{Le}”
+d412	“Sakino‐san?”
+d413	“{V0179}Ah, {W15Fe8m9}yeah...”
+d414	“What’s wrong?”
+d415	“{V0180}I was just thinking Nana‐chan graduated so admirably...”
+d416	“{V0181}And I was wondering if {W15Ec}someday the time will come for me to graduate from soccer too...”
+d417	“Graduate from soccer?”
+d418	“{V0182}Well, I guess I mean retire?”
+d419	“Retire, huh... I think every player retires someday, but...”
+d420	“{V0183}That’s true...”
+d421	“...But I’m sure you’ll have a soccer career with no regrets, Sakino‐san.”
+d422	“{LdV0184Nm}‐kun...{Le}”
+d423	“That’s what I believe.”
+d424	“{V0185}You’re right... {W45EoF8m2}Okay, it’s decided! {W30}I’m {W30}absolutely not retiring from soccer until I play in the Italian league!”
+d425	“That’s the spirit!”
+d426	“{V0186}Ahh~, I can’t just sit here! {W30EF2}I’m gonna go for a run!”
+d427	“Ah, Sakino‐san!”
+d428	(I’ll be cheering for you from the sidelines so you can play in the Italian league someday, Sakino‐san.)
+d429	“{V0207}...”
+d430	“Futami‐san...”
+d431	“{V0208}What a shame... {EF8m3}It was such a valuable test subject.”
+d432	“T‐Test subject...”
+d433	“{V0209}Well, whatever. There’s an even more interesting test subject right here.”
+d434	“Eh? Right here... don’t tell me, you mean me?!”
+d436	“{V0210}Who else would I mean?”
+d437	“{V0211}Once you leave the bottle and go out into the world... {Fm3}there are new possibilities and discoveries waiting.”
+d438	“Eh? Out into the world...”
+d439	“{V0212}What will you {W15EcW4Eo}show me next, {Nm}? {W30EcF2}Fufu.”
+d440	“Hahaha... I wonder.”
+d441	“{V0213}I’ll be waiting, without expectations.”
+d442	“...Yeah!”
+d444	(Futami‐san’s vibe has really changed... She’s gotten close to everyone too... I hope there are lots of new discoveries and encounters ahead for her.)
+d445	“{V0148Nm}‐senpai~!”
+d446	“Narumi‐chan!”
+d447	“{V0149}Good work, Senpai~”
+d448	“Thanks.”
+d449	“{V0150}Nana‐chan really graduated, huh~”
+d450	“{V0151Ts1}Nana‐chan graduated from Iwao, but I... {Ec}could never graduate...”
+d451	“Hm? Narumi‐chan, graduate from what?”
+d452	“{V0152}Eh? {Nm}‐senpai?! {W30EF5}...N‐{Ec}Nothing at a~ll!!”
+d453	“Ah, Narumi‐chan!”
+d454	(What is it she can’t graduate from...? ...I hope she doesn’t push herself and stays the same energetic Narumi‐chan as always.)
+d455	“{V0125Nm}‐kun. I watched the ritual.”
+d456	“Ah, yes.”
+d457	“{V0126}...Partings help people grow, don’t they.”
+d458	“...Yes.”
+d459	“{V0127}The year after next, {W30EFe6}a parting called graduation will come for us too...”
+d460	“{V0128}Until then, {W30}I want you to learn a lot of things. {EFe3}...I’m already looking forward to seeing how you all grow {W30}and leave the nest.”
+d461	“...Yes! I’ll work hard to live up to your expectations, Kawada‐sensei!”
+d462	“{LdV0129}Fufu, {W30LeEoF9}but {W30}don’t put too much pressure on yourself. {W30EF3}If there’s anything you want to talk about, come to me anytime.”
+d463	(I’m really glad my teacher is someone as understanding as Kawada‐sensei... I’ll be counting on you from now on, too.)
+d464	“{V0255}Iwao... uuu... *sniff*...”
+d465	“{V0256}He’s gone... {Ec}Iwao’s gone.”
+d467	“{V0257}Uuu... {Ec}I’m lonely, Onii‐chan...”
+d468	(Nana...)
+d472	{Ti0}/           {Ti2}*Smooch*
+d473	“It’s okay, Nana.”
+d474	“{V0258}Ah... a forehead kiss...”
+d475	“I’ll always be by your side, so when things are hard, you can lean on me.”
+d476	“{V0259}Onii‐chan...”
+d477	“{V0260}...That’s right, {W30Eo}you’ve always watched over Nana, Onii‐chan.”
+d478	“And I always will...”
+d479	“{V0261}...Iwao, {EFm3}Nana has Onii‐chan, {Ec}so don’t worry... {W45Eo}Stay healthy in your new home...”
+d480	“...Are you okay now?”
+d481	“{V0262}Yeah... {Eo}Thank you, Onii‐chan.”
+d482	“Hang in there, Nana... Someday you’ll graduate from me too and become a fine adult woman!”
+d483	“{LdV0263Mo}Ehhh~~?!{W15McLe}”
+d484	“{LdV0264W60}...{LeW45}Nana is never graduating {Ec}from Onii‐cha~n!”
+d485	“Hey?! Nana!”
+d486	(She’s not graduating from me... Geez... Well... no matter how old she gets, Nana will always be my little sister...)
+d487	“{V0183}Today was a lot, huh. {EcFe3}Good work, {Nm}‐kun. {Eo}I learned a lot too.”
+d488	“Hoshino‐san... I’m glad to hear that.”
+d489	“{V0184Nm}‐kun... I’m sure Nana‐chan {W30EF3}will live up to your expectations.”
+d490	“Yeah... thanks.”
+d491	“{V0185}If only someone would see me off like this...”
+d492	(Hoshino‐san looks down... Did she remember something painful...)
+d493	“Hoshino‐san, are you okay? Did something happen?”
+d494	“{V0186}No, {EFm2}it’s not that. {W60}It’s just... when I think that after we graduate, we might never see each other again, {W30EF6}it makes me lonely...”
+d495	(Hoshino‐san...)
+d496	“...It’ll be okay, Hoshino‐san.”
+d497	“{V0187}Eh?”
+d498	“Even if we graduate and end up apart, it’s not like we’ll never see each other again!”
+d500	“{V0188Nm}‐kun...”
+d501	“As long as we want to see each other... we can meet anytime.”
+d502	“{LdV0189}...{W30Le}You’ll come see me?”
+d503	“Of course... I want you to teach me about all kinds of books! There are still tons of books I haven’t read.”
+d504	“{V0190}...Yeah. {W30}I want to recommend more books to you too, {Nm}‐kun... {W60EFe3}I want {W30}to see you again...”
+d505	“Hoshino‐san...”
+d506	(Hoshino‐san... Even if we end up far apart... I’ll definitely come to see you.)
+d507	“{V0065}Alright, I’m going to hand out fireworks to everyone now.”
+d508	“{V0254}Everyone, make sure you clean up properly after the fireworks!”
+d509	{Ti0}/        {Ti1}*Whiiiiiiistle*...
+d513	{Ti0}/          {Ts3}*Bang!*
+d514	“{V0187}Ta~maya~! Wow... it’s so pretty~”
+d515	“{V0309}Don’t you have any flashier aerial fireworks?”
+d516	“This is the best you can do for home fireworks...”
+d517	“{V0185}So pretty... I didn’t know you could buy such splendid aerial fireworks in a store.”
+d518	“{V0191}Yes, there are all kinds these days.”
+d519	“{V0214}Fufu... Bottle rockets could be useful for experiments. {W30}{Nm}, {W30}why don’t we strap one to a paper airplane and measure how far it flies?”
+d520	“No, I don’t think launching test papers with bottle rockets is a good idea... Ah! Futami‐san, don’t point that at people!”
+d521	“{V0153}Nana‐chan, let’s do ground spinners together~!”
+d522	“{V0265}Yeah, let’s~!”
+d523	“{V0130}Fireworks on the beach at night are nice too.”
+d524	“{V0255}Hey! Why does everyone else get normal sparklers, but mine is shaped like a dragon?!”
+d525	“Ah, I thought you’d like it, Kuryu‐san.”
+d526	“{V0256}Why?!”
+d527	...On the beach where I was until a moment ago, colorful lights are flickering. Small lights flash on and off, as if sending me some kind of signal.
+d528	Each time the fireworks flashed, I could faintly see the girl who called me Iwao.
+d529	Inside this cramped bottle where I am now, her scent, soaked into my body, fills the air.
+d530	As long as that sweet scent envelops this body, I will never forget the days I spent with her.
+d531	An especially large firework, bigger than any before, went up. It was as if it were a final farewell to me...
+d532	...The light of that firework was kindled in the darkness, illuminating the path ahead of me.
+d534	Even with her eyes red and swollen from crying, Nana’s profile as she sees Iwao off looks more grown‐up than yesterday...
+d535	Looking at the profile of my sister, one year younger than me, I thought about the mahjong tiles that started all this.
+d536	The mahjong tiles I happened to pick up in the park that day... Thinking back on it now, I feel like it wasn’t a coincidence.
+d537	I just can’t believe I’m overthinking it. Because picking up those mahjong tiles really led to so many things...
+d538	Nana being able to graduate from Iwao was one of them, but it also gave us the chance to make so many wonderful memories together.
+d539	From the bottom of my heart, I really think... someone buried them in the park so that we would find them.
+d540	And now the mahjong tiles have left our hands and set off on a journey...
+d541	I’m sure they’ll make all kinds of memories with their new owner...
+d542	What kind of person will find them, and what kind of mahjong will they play...
+d543	As I thought about that in the darkness, the light of a big aerial firework shone and lit up the sea.
+d544	And then, wrapped in deep darkness once more, the silent sea told us that summer was over.
+d545	The summer is coming to an end... But we’ll never forget this summer as long as we live.
+d546	No matter how old we get, whenever we look back on the memories of this summer, we’ll remember the precious people we spent it with.
+d547	That’s what I think...
+d548	...And so, Nana’s graduation ceremony came to a safe end.

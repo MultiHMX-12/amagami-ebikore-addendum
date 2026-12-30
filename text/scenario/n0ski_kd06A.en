@@ -1,0 +1,212 @@
+d7	“Sorry, I kept you waiting, didn’t I?”
+d26	“{V5605EF2}I‐{W45Ec}It’s okay! {W45EoFe6m3}Um... {W30}I just got here too.”
+d27	“I see, that’s good. Then let’s head home.”
+d28	“{V5606EcF2}Okay!”
+d31	(...So, where should I stop by with Nakata‐san on the way home today?)
+d32	(We’ve been to a lot of places, so I think Nakata‐san knows Kibito pretty well by now...)
+d33	(Places I haven’t shown her yet... like that hidden spot that sells rare treasure books...)
+d34	(N‐No, no! I can’t take Nakata‐san to a place like that...)
+d35	“{V5607}Um... S‐Senpai.”
+d36	“...Hm?”
+d40	First‐Year
+d42	“{V5608}Um... {W30}this coming weekend, {W30}do you have any plans?”
+d43	“Hm? I don’t think I have anything in particular.”
+d44	“{V5609EFe4}T‐{W15}Then, {W30EF6}um... {W60Ec}if it’s okay, would you like to go with me...”
+d45	“S‐Sorry! I have somewhere to be, excuse me!”
+d46	???
+d47	“{V0900}W‐Wait a moment!”
+d48	“{V5610EoF4}Eh?”
+d49	“Hm?”
+d57	“{V0901}Just listen to me for a little bit...”
+d58	“E‐Excuse me!”
+d67	“{V0902}Ah...”
+d74	“Is that... Tsukahara‐senpai?”
+d75	“{V5611}It looked like she was talking to her really earnestly...”
+d76	(The other girl seems to have run off, and she looks kind of down. What happened?)
+d77	“Sorry, Nakata‐san, mind if I talk to Tsukahara‐senpai for a bit?”
+d78	“{V5612EFe3}Ah... {W15EF3}o‐okay.”
+d81	“Tsukahara‐senpai?”
+d82	“{V0903EF7}Eh?! {W45EF1}Ah... {Nm}‐kun.”
+d84	“{V5613}...H‐Hello.”
+d85	“{V0904EF3}Oh, {W30}Nakata‐san... {W30Ec}hello. {W60Eo}Are you two heading home together?”
+d86	“{V5614B90EF4}Ah... {W30EFe9m3}y‐yes.”
+d87	“{V0905Ec}Fufu, {W30}I see.”
+d88	“Um... Tsukahara‐senpai, what are you doing here?”
+d89	“{V0906SpEoF6}W‐{W15}Well... {W30}that is...{Sd}”
+d90	“{V5615B0Fm4}I‐{W15}It looked like {W30}you were talking to a first‐year...”
+d91	“{V0907Ec}Sigh... {W75Eo}looks like you saw that.”
+d92	“Yes, and I was a little curious... Did something happen?”
+d93	“{V0908Fm3}Not really... {W45}the moment she saw my face, she ran off without even listening.”
+d94	“{V5616EF4}Eh?”
+d95	“{V0909EF3}I was only trying to recruit her for the swim club.”
+d96	“I‐I see...”
+d97	(W‐Well, Tsukahara‐senpai approaching you with a serious face is pretty intimidating.)
+d98	“But why are you recruiting for a club at this time of year?”
+d99	“{V0910EF1}Because it’s this time of year.”
+d101	“{V0911EoF6}...Only Nanasaki.”
+d102	“{V5617EF4}Eh?”
+d103	“{V0912Ec}The only person who joined the swim club {W15EoF1}because I recruited her is Nanasaki.”
+d104	“I‐Is that so?”
+d105	“{V0913EFe6m3}I’ve talked to more people than I can count {Ec}up to now...”
+d106	(If all those countless people ran away from her like that girl just now...)
+d108	(Uuu... Just imagining it, Tsukahara‐senpai is way too pitiful.)
+d109	“{V0914EFe3m6}So before I graduate, {W15Fm3}I want to get at least one more person to join.”
+d110	“{V5618EF9}I‐{W30}I see...”
+d111	“Still, why did you suddenly decide to do this?”
+d112	“{V0915EF6}Ugh...”
+d113	(H‐Huh? Could it be I asked something I shouldn’t have?)
+d114	“{V0916}...{Eo}Haruka teased me.”
+d115	“Morishima‐senpai did?”
+d116	“{V0917EF1}At first I was just telling Haruka that Nanasaki’s time had improved...”
+d118	“{V5619}Ai‐chan’s {W45}working hard{Ec}...”
+d119	“Yeah, Nanasaki’s as amazing as ever.”
+d120	“{V0918EF3}She is. {W30}Nanasaki works harder than others, {W15}and thanks to swimming since she was little, she picks things up fast.”
+d121	(Because she’s kept working hard at swimming for so long, Nanasaki gets called the promising rookie...)
+d122	“{V0919}...{E}So I told Haruka that Nanasaki had planned to join the swim club in high school from the very start.”
+d123	“{V0920EF6}And then Haruka said... {W45}‘So, does that mean not a single person has joined because you recruited them, Hibiki?’”
+d124	“{V5620EFe9m4}Ah...”
+d125	“{V0921Ec}After that, {W45}she bragged to me about the girls who joined the swim club because she recruited them...”
+d126	(M‐Morishima‐senpai, she didn’t have to go out of her way to say that!)
+d127	(She’s always getting teased by Tsukahara‐senpai, so she took the chance to get her back...)
+d128	“{V0922EoFm7}As a result, {W60}this happened.”
+d129	“{V5621EF9}I‐{W30}I see.”
+d130	“{V0923}Yes...”
+d131	(Normally, Tsukahara‐senpai would brush off whatever anyone said to her...)
+d133	(But maybe with Morishima‐senpai, she just can’t help getting worked up.)
+d134	“{V0924EF3}By the way... {W90}Nakata‐san, you’re not in a club, are you?”
+d135	“{V5622EF4}N‐{W30EF3}No...”
+d139	“{V0925}Would you be {W30Ec}interested in swimming?”
+d144	“{V5623EF4}Eh?”
+d148	“{V0926Eo}If you’d like... {W30}why don’t you come to the pool to watch now{Ec}?”
+d150	“{V5624EFe5}Ehh?!”
+d151	“W‐Wait, Tsukahara‐senpai?!”
+d152	“{V9181}Hey, you there! {W30}If you’re going to join something, why not the Computer Club?!”
+d153	“{V0927EoF7}Hm?”
+d154	“{V5625EFe3}Eh?”
+d158	“Kanae‐san?!”
+d159	“{V0928}...{E}W‐{W30E}What?”
+d160	“{V9182}If you’re thinking of joining a club, {W15Ec}I think the Computer Club would be better.”
+d161	“{V5626EF4}Eh?”
+d162	“{V9183Eo}You don’t look like you’re good at sports, right? {W15}Then you should join a culture club.”
+d164	“{V5627}Auu...”
+d165	“{V9184E}In the Computer Club, you just work leisurely indoors, {W30EF3}so even people who are bad at sports are sure to enjoy it.”
+d167	“{V0929EF1}...Wait a moment. {W30}I have a lot of questions, but {W15}do we even have a Computer Club?”
+d168	“This is the first I’ve heard of it too...”
+d169	“{V9185EFe9}Well, {W30}it was only just formed. {W45Ec}It’s no surprise you didn’t know.”
+d170	“{V9186EoFe8}But just watch! {W30}By the time I graduate, I’ll make it a first‐rate club in both reputation and achievements!”
+d171	“T‐That’s some confidence.”
+d172	“{V5628Fm4}Y‐{W30}Yes...”
+d173	“{V0930E}Are you the president, by any chance?”
+d174	“{V9187EcF3}Yes! {W45Eo}Sorry for not introducing myself sooner. I’m Ito Kanae, president of the Computer Club.”
+d175	“{V0931E}I’m Tsukahara Hibiki, president of the swim club...”
+d176	“{V9188EFe4}Yes, {W30EF3}of course I know who you are, Senpai.”
+d177	“{V9189Ec}And {W15}you’re Nakata‐san, right?”
+d178	“{V5927}Eh?”
+d179	“Huh? You know Nakata‐san?”
+d180	“{V9190Eo}I’ve heard the rumors a lot. {W45EFe8}That a company president’s daughter with a knockout body transferred in.”
+d183	“{V5629EFe5}Ehh?!”
+d184	(W‐Well, it’s not wrong, but when did a rumor like that start...)
+d185	“{V9191EF3}So anyway, {W30Ec}how about it, Nakata‐san? {W30}Would you like to join the Computer Club?”
+d186	“{V5630EF9}I‐{W30EF6}I {W15}don’t know how to use computers...”
+d187	“{V9192EoF9}Hmm... {W45EF4}Ah, I know. {W45EF3}Your father’s publishing company puts out a computer magazine, right?”
+d188	“{V5631EF9}Y‐{W45}Yes...”
+d189	“{V9193Ec}I read it all the time and it’s helped me a lot, so I know...”
+d190	“{V9194EoFe9}If you learned how to use computers, Nakata‐san... {W30}don’t you think your father would be happy?”
+d191	“{V5632EF4}Ah...”
+d192	“{V9195EF3}The magazine even has a little corner called ‘President’s Check!’, so I think he’d be happy if you could talk about it together{Ec}.”
+d193	(It’s true, being able to talk about his hobby with his own daughter would make her dad happy...)
+d194	“{V9196Eo}So, anyway, {W15}even if you don’t know anything about computers, you’re more than welcome.”
+d195	“{V5633EFe9m3}O‐{W45}Okay...”
+d196	“{V9197EF9}So, how about it? You can start with a trial membership.”
+d197	“{V0932Ec}Excuse me?”
+d198	“{V9198EFe3m4}Hm? {W15}What is it?”
+d199	“{V0933Eo}I’m the one who tried to recruit Nakata‐san first.”
+d200	“{V9199EF4}Ah...”
+d201	(S‐So Tsukahara‐senpai really did mean to get Nakata‐san to join.)
+d209	“{V0934}Say, Nakata‐san. I didn’t get to say it earlier, but would you be interested in joining the swim club?”
+d210	“{V5634}...T‐The swim club?”
+d211	“{V0935EoFe6}Nanasaki and I are in the swim club, {W45EFe3}so I think you’d be more comfortable there than in other clubs.”
+d212	“{V5635Ld}...{LeFm3}T‐That’s true.”
+d216	“{V9200}T‐Then if you join the Computer Club, you can eat as many snacks as you want!”
+d217	“{V0936Ec}If the goal is eating snacks, wouldn’t it be better to join the Tea Ceremony Club?{Eo}”
+d218	“{V5636}I‐{W30}Is that so?”
+d219	(Tsukahara‐senpai thinks the Tea Ceremony Club is a club for eating snacks?! W‐Well... she’s not wrong.)
+d220	“{V9201EoFe8m4}No, the Tea Ceremony Club is no good! {W45}This girl named Sakurai eats all the snacks in the clubroom by herself!”
+d221	“{V5637}Ehh?!”
+d222	“{V0937EF6}I‐I see... I didn’t know that.”
+d223	(K‐Kanae‐san... Rihoko may be a big eater, but if she heard that, she’d cry.)
+d224	“{V0938EF3}But {W30}snacks have nothing to do with the Computer Club in the first place, do they?”
+d225	“{V9202EF4}W‐{W15EFe8m4}Well, that’s true, but!”
+d227	(They’re both so caught up in recruiting her that they don’t notice Nakata‐san is scared.)
+d228	(If I leave this alone, Nakata‐san might end up even more afraid of older girls...)
+d229	“B‐Both of you, please calm down a little! You’re scaring Nakata‐san.”
+d230	“{V5638E}{Nm}‐senpai...”
+d231	“{V0939}Ah...”
+d232	“{V9203}...{EF9}S‐Sorry. I got a little worked up.”
+d233	“What do you think, Nakata‐san? Do you want to try either club?”
+d235	“{V5639F6}I‐{W15}I, um...”
+d236	“{V9204}...{Fm8}Please, Nakata‐san! For the future of the Computer Club!”
+d237	“{V5640Eh}Ugh...”
+d238	“{V0940}...Nakata‐san, {W30}let me settle my one regret before I graduate.”
+d239	“{V5641}Auu...”
+d240	“{V9205EF9}Nakata‐san!”
+d241	“{V0941}...{Ec}Nakata‐san.”
+d242	“{V5642Eh}Uuu...”
+d243	(A‐At this rate, she’s going to get swept up and join both clubs!)
+d244	(Neither of them looks like they’ll back down. I need to think of a good solution...)
+d245	“{V9206EFe8m4}In that case, Tsukahara‐senpai, {W30}why don’t we settle this with a fair match, with Nakata‐san on the line?”
+d246	“A‐A match?!”
+d247	“{V0942}...Fine, I accept.”
+d248	“{V5643}Ehh?!”
+d249	“{V9207EF7}Then for the match... {W60EF3}how about a typing speed contest? {W45Ec}We can do it right now.”
+d250	“{V0943EFe6m3}That’s not bad, but... {W45EFe3}competing to see how long we can hold our breath underwater would be easy to understand {W30}and good too{Ec}, wouldn’t it?”
+d251	(B‐Both of their contests are already anything but fair...)
+d252	(And Nakata‐san’s being left behind again. I want to make it a little easier for Nakata‐san to speak up...)
+d253	“Ah... I know! Nakata‐san, can you play mahjong?”
+d254	“{V5644E}E‐Except for calculating scores, {EFe6m3}sort of...”
+d255	“{V0944EoF7}Oh, {W45}that’s unexpected... {W30}Nakata‐san can play mahjong?”
+d256	“{V5645E}W‐{W45}Well... {W60}when I was little, my dad and I {W30}used to play Ponjara of an anime I loved, {W30}and that led to mahjong too...”
+d257	“{V9208EF3}Ahh... {W30}I see. {W45}People who played Ponjara as kids {W15}pick up mahjong quickly.”
+d258	(Come to think of it... Rihoko learned the rules of mahjong easily, maybe thanks to playing Ponjara.)
+d259	“Tsukahara‐senpai, you can play mahjong, right?”
+d260	“{V0945E}Yes, {W15}I can, but... {W15}how do you know that, {Nm}‐kun?”
+d261	“When I played with Nanasaki, she told me you taught her at training camp.”
+d262	“{V0946EF7}Ah, {W30}so you’ve played with Nanasaki.”
+d263	“Did you learn at a high school training camp too, Senpai?”
+d264	“{V0947EcFe1m3}No, {W45Eo}an upperclassman taught me at a swim club training camp in middle school.”
+d265	“{V9209EFe8m3}If you’ve been playing since middle school... {W30}you must be pretty skilled.”
+d266	“{V0948Ec}Well, {W30}who knows?”
+d267	“{V0949EoF7}More importantly... {W30}why did you suddenly bring up mahjong?”
+d268	“Well... why don’t we make the match over Nakata‐san’s trial membership a mahjong game?”
+d269	“{V5646LdEF4}...{Le}Eh?”
+d270	“Look, there are four of us right now, and for Kanae‐san from a culture club and Tsukahara‐senpai from a sports club to have an even match, mahjong’s the best!”
+d271	“{V9210Ec}I see... {W30Eo}Mahjong might be fair, it’s true.”
+d272	“{V0950EF3}...True.”
+d273	“And if Nakata‐san wins, she can decide whether or not to try out a club however she likes, right?”
+d274	“{V5647EFe6m3}{Nm}‐senpai, {W30}for my sake...”
+d275	“{V0951E}Yes, {W15}that’s fine. {W45}But {W15}do you have the tiles?”
+d276	“Yes, that’s no problem! I always carry them, like this!”
+d277	“{V0952SpEF1}...Why do you carry mahjong tiles around{Sd}?”
+d278	“{V9211EFe9m3}You really do always have them, huh.”
+d279	“Alright, let’s get started!”
+d280	“{V9212EF4}Ah, wait a sec.”
+d281	“{V0953EF7}...What is it?”
+d282	“{V9213}There’s no need for you to play, {Nm}‐kun, is there?”
+d283	“Huh?”
+d284	“{V0954E}...Now that you mention it, that’s true. {W30}{Nm}‐kun has no reason to play.”
+d285	“W‐Well...”
+d286	(C‐Crap... I took it for granted that I’d play, so I didn’t think of a reason at all.)
+d287	“Then, unfortunately, this game will be three‐player...”
+d288	“{V5648EF9}{Nm}‐senpai...”
+d289	(Ugh... When she looks at me with eyes like that, I can’t just leave her!)
+d290	(Think... think, {Nn}! There’s got to be some reason for me to join this game!)
+d291	(Tsukahara‐senpai, president of the swim club, and Kanae‐san, president of the Computer Club... To compete with those two... That’s it!)
+d292	“I’m joining this game too!”
+d293	“{V5649EF4}S‐{W30EcF2}Senpai!”
+d294	“I... am joining this game as president of the Go‐Home Club!”
+d295	“{V0955EF6}P‐{W15}President of the Go‐Home Club?”
+d296	“{V9214EcF3}Ahahahaha, {W15}what is that? {W45Eo}That’s {Nm}‐kun for you.”
+d297	“{V0956EF1}Then {W30}if you win, {Nm}‐kun, {W30}Nakata‐san will do a trial membership in the Go‐Home Club?”
+d298	“Y‐Yes! Of course!”
+d299	“{V9215Ec}Fufu, {W15}this is getting interesting{Eo}.”
+d300	(A‐Alright! Now that I’ve called myself president of the Go‐Home Club, I can’t lose this match!)

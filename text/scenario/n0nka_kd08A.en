@@ -1,0 +1,99 @@
+d12	(After lunch on a sunny day, the roof is the place to be. The breeze is just right, too. I feel so refreshed.)
+d17	(Huh? Isn’t that...)
+d25	(Yup, it’s Kuryu‐san. And it looks like Gijou‐san and Narumi‐chan are with her too. What are they doing over there?)
+d26	(The three of them are making some funny movements together. Let’s go say hi.)
+d43	“{V0096}Ah! {W30}It’s {Nm}‐senpai! {W30Ec}Hello~{Eo}”
+d44	“{V0135EcFe2m3}Hello, {W30}Mas... {W30EoFe5m4W45EFe9m2}I mean, {W30Nm}‐san.”
+d45	“Hi. Nice weather today, huh.”
+d47	“{V0150EF1Nm}‐kun. What are you doing here?”
+d48	“Ahaha... I should be asking you that. What are you three doing here? That’s an unusual group.”
+d50	“{V0151}I was teaching them self‐defense.{Ec}”
+d51	“S‐Self‐defense? Why all of a sudden?”
+d53	“{V0097Ec}Ehehe, {W30Eo}apparently we’re a little lacking in caution or something...”
+d54	“{V0136EFe6}So that we can protect ourselves.”
+d55	“{V0152}Satonaka‐san might get harassed by drunks at the shop, {W30EFe9m2}and Gijou‐san might get targeted by kidnappers.”
+d56	“{V0153}So {W30Ec}we’re using free time like this to practice.”
+d57	(Drunks aside, I don’t think basic self‐defense would work against kidnappers... But I’ll keep quiet so she doesn’t get mad.)
+d58	“I‐I see. So those weird, funny movements earlier were self‐defense practice.”
+d59	“{V0154}F‐{W30EcF8}Funny, you say...{Eo}?”
+d60	(H‐Huh? Is she already mad...?)
+d61	“{V0155EFm1}We can’t actually use the techniques on each other, so I was just teaching them the forms like that...”
+d62	“{V0156EcF8}And you’re going to say something that makes fun of us...?”
+d63	“Eh? Ah, no...”
+d64	“{V0157}I’m sure someone as carefree as you can’t understand {W30Eo}how important it is for a girl to protect herself.{Fm1}”
+d65	“I‐I’m sorry...”
+d66	“{V0098Nm}‐senpai! {W30Ec}I‐{W15}I {Eo}don’t mind at all!”
+d67	“{V0137EFe9m3}I {W30}don’t mind at all either.”
+d68	“Thanks, both of you... I didn’t mean anything by it, but I’ll reflect on it.”
+d69	“{V0158EFe9m6}Honestly, {W45}you two are way too soft on {Nm}‐kun.”
+d70	“{V0138}A‐{W30EFe9m6}Are we{Ec}?”
+d71	“{V0099EFe9m4}Hmm, {W30}I never really thought about it.”
+d72	“{V0159Ld}...{Le}That’s it. {W30EFe8m1}While we’re at it, {Fm2}maybe I’ll have you reflect in a way we can actually see.”
+d73	“A way you can see?”
+d74	“{V0160EcFm1}That’s right. {W30EoFm2}Starting now, {Nm}‐kun, you’ll play the pervert and be our test dummy for self‐defense.”
+d75	“P‐Play the pervert?!”
+d76	(Could this mean I get to touch Gijou‐san and Narumi‐chan as much as I want?!)
+d77	“{V0161EFe9m1}Why are you getting excited about just the ‘pervert’ part? {W45}You’re just there to get thrown.”
+d78	“Eh! A‐Ahaha... I know.”
+d79	“{V0100}Um, {W30Fm2}so we get to throw Senpai{Ec}?”
+d80	“{V0162EF2}That’s right. {W30}But since we’re at it, I’ll have {Nm}‐kun actually come at you like he’s attacking.”
+d81	“{V0101EoF4}Ehh~! {W35B80EFe9}{Nm}‐senpai’s going to attack us?!”
+d82	“Isn’t that going beyond playing a pervert...”
+d83	“{V0139}I‐{W30Ec}I’m not confident...{Eo}”
+d84	“I’m not too keen on pretending to attack girls either, even if it’s just acting.”
+d85	“{V0163}Then I’ll be your opponent first. {W45}If it’s me, you don’t have to hold back, {W30}and I can show these two an example.”
+d86	“Hmm, if that’s the case, I guess I’ll give it a try.”
+d87	“{V0164EcFm3}Yes, {W30Eo}come at me whenever you’re ready.”
+d88	“{V0102EcF2Nm}‐senpai, good luck~! {W45}...{EoF9}Wait, {W30}it’s weird to cheer for you, huh.”
+d89	“{V0140}Please be careful not to get hurt, both of you.”
+d90	“Alright, here I come!”
+d92	(Sure, it’s mostly my fault, but Kuryu‐san always beats me up, so maybe I’ll give her a little scare.)
+d99	“Uoooooooooooooooh!”
+d107	{Ti0}/{Ts2}         {Ti2Ts3}*SLAM*{As0b0}!
+d108	“Gweh!”
+d119	“Owwww~~!”
+d120	“{V0165}How naive. {W45}Did you think you could manage with nothing but strength and momentum?”
+d121	(W‐What just happened? The next thing I knew, I was looking at the sky...)
+d122	“{V0141Nm}‐san! A‐{W15}Are you alright?!”
+d123	“{V0103Nm}‐senpai!”
+d131	“O‐Ow ow... What happened to me?”
+d132	“{V0166Ec}You got thrown by me. {W45Eo}And since you had a lot of momentum, you got thrown with a lot of momentum.”
+d133	“{V0104}You were totally flying through the air!”
+d134	“I‐Is that so, ahaha...”
+d135	“{V0142}Are you hurt... {W45EhFm3}It doesn’t look like it. {W30Ec}Thank goodness...”
+d136	“{V0167EcF1Nm}‐kun, {W30Eo}you came at me pretty seriously just now, didn’t you?”
+d137	“Y‐Yeah.”
+d138	“{V0168EF3}Do you two understand? {W45}Since it was {Nm}‐kun, it might not feel convincing, {W30}but that works even against opponents who are much stronger than you.”
+d139	“{V0105}Amazi~ng! {W45EF3}I want to throw drunks around all cool like that too!”
+d140	“{V0143EFm2}I‐{W30}It’s a little scary...”
+d141	(I feel like she’s indirectly calling me a weakling. It’s frustrating to let her have her way like this...)
+d142	“I‐I’ll admit you’re stronger than me, Kuryu‐san, but what about mental strength?”
+d143	“{V0169EFe8m1}What do you mean?”
+d144	“You said once that you want to become a police officer in the future, right, Kuryu‐san?”
+d145	“{V0170Eh}Yes, but... {W30EcW4Eo}what about it?”
+d146	“I think police officers need patience. You’re always getting mad, so maybe you have less patience than me?”
+d147	“{V0171}...So {W30Eo}you’re saying you’re mentally stronger than me, {Nm}‐kun?”
+d148	“I’m confident about it.”
+d149	“{V0106EF7}I see~, {W30EFe3m2}so that’s why {Nm}‐senpai has so many girl friends, it’s thanks to his patience{EcF2}!”
+d151	“N‐Narumi‐chan, that’s not it...”
+d153	“{V0172EcW4Eo}Well, fine. {W30}If that’s how it is, let’s settle who’s mentally stronger too.”
+d154	“That’s what I like to hear!”
+d155	“{V0144}But {W30Fm3}how do you compete in mental strength?”
+d156	“{V0173EFe9m1}Good point...”
+d157	“Let’s have a mahjong match!”
+d158	“{V0174}M‐{W30EFe8m1}Mahjong?”
+d159	“{V0107}You can tell mental strength through mahjong?”
+d160	“In mahjong, you don’t just get information from the tiles, but also from your opponents’ expressions and gestures. The psychological mind games are really important too.”
+d161	“{V0175}But {W30}we’ve played mahjong before.”
+d162	“True, but you’ve never played mahjong while being conscious of that, right?”
+d163	“{V0176EFm4}That’s... {W45EcFe8m1}true.”
+d164	“In the end, there’s an element of luck too, but let’s settle it with no hard feelings, luck included!”
+d165	“{V0177EoFm3}I suppose I have no choice. {W45Fm1}I’ve been challenged, so whatever the contest, I accept.”
+d166	“{V0108}Um... {W45EFe9m2}could it be that Gijou‐senpai and I are part of the mahjong lineup too...?”
+d167	“{V0178Eh}Of course. {W45EcW4Eo}Otherwise we won’t have enough people.”
+d169	“A‐Ahaha... Sorry, both of you. But I don’t think it’ll be a waste.”
+d171	“{V0145EcF2}Fufu, {W30EoF3}I don’t mind.”
+d172	“{V0179EFe9m3}Well, {W15}you two might end up playing mahjong once you’re out in the real world, too.”
+d173	“{V0109}Hmm, {W30EcFe8}alright. {W45Eo}I’ll play too!”
+d174	“Alright, let’s get started!”
+d175	(I absolutely want to win this match...! Losing to Kuryu‐san at everything would be pathetic for a man!)

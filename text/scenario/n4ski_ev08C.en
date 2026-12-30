@@ -1,0 +1,100 @@
+d10	(I should pull my next prank on Sae‐chan soon...)
+d14	(...But I just haven’t been able to come up with a good idea since then.)
+d15	(Isn’t there some kind of high‐impact prank that would make her scream without thinking...)
+d18	(Well, I’ll think about it on my way home. Let me hurry up and change my shoes...)
+d19	/{Ti0}          *Clack*
+d21	“...Eh?”
+d22	(W‐What’s this? There’s a photo in my shoe locker.)
+d23	(I’d get it if it were a letter... What is this a photo of?)
+d24	/{Ti0}           *Flip*
+d25	“Eh...”
+d32	“{Ts3}Eeeeeeeh?!”
+d33	(S‐Sae‐chan is walking hand in hand with some guy I don’t know?!)
+d34	(And she looks like she’s having so much fun... I’ve never even seen her smile like that!)
+d35	(No way... Sae‐chan...)
+d36	(How did it come to this...)
+d37	(No... I’ve made Sae‐chan feel anxious over and over until now...)
+d38	(Someone like me... Of course she’d get fed up with me.)
+d39	(Haha... And besides... the guy in this photo...)
+d40	(His face is hidden by his hair, but... he’s about as tall as Sae‐chan. They make a cute couple.)
+d41	(He’s a much better match for Sae‐chan... than someone like me.)
+d42	(Much better than someone like me...)
+d43	(Now, let’s go home... And sleep soundly in my closet.)
+d44	(Sae‐chan... Please forget all about me and be happy...)
+d45	/{Ti0}       {Ti2}*Thunk*... *Thunk*...
+d46	(Hm? That’s weird... My vision’s all blurry, and I can’t put my indoor shoes in the shoe locker right...)
+d47	(I can’t get my feet in my outdoor shoes either... What’s wrong with me?)
+d48	(No, it doesn’t matter anymore... I can get home without shoes.)
+d49	“*Sniff*... Uuu...”
+d50	(Huh? That’s strange... For some reason, tears are coming out...)
+d51	“Ugh... Uuu...”
+d53	“Waaaaaahhhhh!!”
+d54	???
+d56	“{V8000}Ah?! Onii‐chan ran away!”
+d57	“{V5431}P‐Please wait, Senpai!”
+d58	(Eeh?! W‐Why are Sae‐chan and Miya chasing after me?!)
+d60	“{V5432}S‐Senpai, it’s a misunderstanding~!”
+d61	“{V8001}Listen to us~! Stupid Nii‐Nii!”
+d63	“Just leave me alone~!”
+d64	“{V5433}Y‐You’ve got it wrong, Senpai~~i!”
+d80	“Eh? S‐So what does that mean?”
+d82	“{LdV8002Mo}Like {W10McW8Mo}I {W10McW8Mo}said, {W30McLeFm6}that photo was taken by me and Sae‐chan together!”
+d83	“Eeh?! T‐Then that photo was fake?”
+d84	“{V5434}Y‐{W30Fm3}Yes...”
+d85	“That can’t be... It didn’t look doctored at all!”
+d86	“{V8003}That’s {Ec}’cause it’s not doctored.”
+d87	“Huh?”
+d88	“{V5435}Ah, {W30EFe6m2}the photo itself is real, but what’s in it is a lie...”
+d90	“{V8004}The boy in the picture with her {Ec}is me!”
+d91	“Eh... B‐But what about that uniform?!”
+d93	“{V8005}I borrowed it from a boy, obviously.”
+d95	“{V5436}Fufu, {W30Eo}it really suited you.”
+d96	(I‐I see... With Miya’s figure, if she switched uniforms, you really couldn’t tell if she was a boy or a girl.)
+d97	“{V8006}...What?”
+d98	“N‐No, nothing.”
+d99	“{V5437}I‐{W30Ec}I’m sorry about this. {W60Eo}I {W30}never thought you’d be this shocked, {Nm}‐senpai...”
+d100	“D‐Don’t worry about it! I never thought someone would pull a prank on me, so I let my guard down.”
+d104	“{V8007}Nishishi, {W30Eo}you were seriously shocked, huh~”
+d106	“Ugh... Huh? Come to think of it, why is Miya in on the prank?”
+d107	“{V5438}W‐{W30}Well, {W30}after the last prank, {W45EFe9}Miya‐chan found the photo you gave me, Senpai...”
+d108	“Eh?! That treasure... The doctored photo from the figure‐drawing book?!”
+d109	“{V5439}No, {W30EFe9}it was the photo after that one...”
+d110	“Huh? After that?”
+d111	(W‐What does she mean, after that? I haven’t done anything yet...)
+d112	“{V8008}If you two are playing such a fun game, {Fm6}you should’ve invited me from the start~”
+d113	“{V5440}Y‐Yeah, {W30EFe9}sorry, Miya‐chan.”
+d114	(Ah, I see... We’re keeping it a secret that we’re going out, so she told Miya it’s a game.)
+d115	“{V8009}Anyway, {W30}this prank was a huge success, {Ec}huh, Sae‐chan?”
+d116	“{V5441}Fufu, {W30EoF3}it’s all thanks to you, Miya‐chan.”
+d117	“{V8010}I never thought I’d even get to see Nii‐Nii’s crying face.”
+d118	“Ugh...”
+d119	“{V5442}Ah... {EF3}I brought your shoes too, {Nm}‐senpai.”
+d120	“Ah?! M‐My shoes...”
+d121	(T‐That’s right... I was so out of it I forgot, but I ran out without even putting my shoes on.)
+d122	“T‐Thanks, Sae‐chan.”
+d125	“{V5443}N‐No, it was nothing...”
+d126	(I see... So they were watching the whole thing, from the shoe locker on...)
+d127	(I can’t believe the two of them saw me in such an embarrassing state...)
+d128	“{V5444}B‐But I’m glad we caught up to you. {W45EF6}If you had run off like that, Senpai...”
+d129	“Heh... Heheh...”
+d130	“{V5445}...Eh?”
+d131	“Hahahahaha! Honestly, what are you two talking about?”
+d132	“{V8011}W‐What’s gotten into you all of a sudden?”
+d133	“I was going to keep quiet until the end, but if you’re going to say all that, I have no choice...”
+d134	“I knew this was a prank from the very beginning!”
+d136	“{V5446}...”
+d138	“{LdV8012}...{Le}”
+d139	“{V5447}I‐Is that so...”
+d140	“{V8013}...Sae‐chan, being nice like that just makes Onii‐chan look even more pathetic.”
+d141	“Wha?! W‐What do you mean, pathetic?!”
+d142	“{V8014}Then {W15Fm6}how’d you figure out it was a prank~?”
+d143	“W‐Well... The moment I saw the boy in the photo, it clicked right away!”
+d144	“{V5448}The boy... you mean Miya‐chan?”
+d145	“Even for a short guy, nobody but Miya has a body that flat and kiddy...”
+d149	“{LdV8015}......{Le}”
+d150	“Ha?! I‐I didn’t mean it, Miya! T‐That was a joke...”
+d194	“{V8016}You stupid Nii‐Nii! Go cry for the rest of your life!”
+d196	“Gyaaaaaaaaaaaah!!”
+d197	A‐And so... the three of us had a fun walk home.
+d198	Still, I never thought someone would pull a prank on me...
+d199	Sae‐chan’s pretty good at this.

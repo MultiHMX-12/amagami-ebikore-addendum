@@ -1,0 +1,110 @@
+d6	Masa
+d12	“Hey, {Nm}.”
+d14	“W‐What’s with the serious face?”
+d16	“I’ve decided... I’m gonna become a makeup artist.”
+d17	“...Huh?”
+d18	“The truth is, I’ve been thinking about it for a long time... About how I can get girls to like me.”
+d19	“No, I already knew that.”
+d20	“And then it hit me... If I get a job where I deal with girls a lot, my chances of getting popular go up!”
+d21	(So that’s why a makeup artist... Masa’s as simple‐minded as ever.)
+d22	“But Masa, do you even have the skills or the sense for that in the first place?”
+d23	“Heh... I knew you’d say that.”
+d24	“That’s why today, I borrowed my mom’s makeup kit!”
+d25	“Ohh?!”
+d26	(He went this far to prepare... Could Masa actually be serious about this?)
+d27	“I’m gonna make you into a total stud right now, {Nm}, and prove what I can do!”
+d28	“A stud?! R‐Really?!”
+d29	(W‐Well, I have been curious about makeup for a while... Could this be my chance?)
+d30	“So, what’ll it be, {Nm}?”
+d31	“...Alright, fine. But in exchange, you’d better make me an absolute stud.”
+d32	“Leave that to me! Now, keep your eyes closed for a while.”
+d33	“Okay...”
+d42	“...Can I open my eyes now?”
+d43	“Yeah, there’s a mirror here at the sinks, so you can check for yourself, right?”
+d44	“Alright... Here I go, opening my eyes.”
+d45	(Now! Just how much of a stud have I...)
+d53	“Hm? {W30}...Waaaaaaaah?! W‐What is this face?!”
+d55	(W‐Why are there fake eyelashes stuck to the tip of my chin?!)
+d56	(Did he curl my nose hairs with an eyelash curler?! If you noticed them, just cut them already!)
+d57	(And he put mascara around my mouth, so half my face is pitch black like I chugged a bottle of ink!)
+d58	(W‐What the hell is this... This is just graffiti!)
+d59	“Hey! Masa... Huh? He’s gone... He ran away?!”
+d60	(What am I supposed to do with this face... The more I look at it, the grosser it gets.)
+d61	(...Hm? What’s this? Is something written on my forehead?)
+d62	(It’s hard to read in the mirror... Let’s see... ‘S‐O‐R‐R‐Y’)
+d63	(...)
+d64	(If you’re going to apologize, you should’ve stopped halfway through! And don’t use my face to apologize!)
+d65	/{Ti0}        {Ti2}*Splash splash*
+d66	(Eeyikes, it’s cold! Even if it’s to wash the graffiti off my face, tap water this time of year is brutal!)
+d68	(Phew... After washing this much, the graffiti’s got to be gone.)
+d69	“{V5400}Huh, {Nm}‐senpai?”
+d70	“Fweh?”
+d83	“Ah, Nanasaki.”
+d85	“{V5401}I thought it was you, Senpai... {W45EF4}Why are you washing your face so much?”
+d86	“The truth is, I helped out a classmate who wants to be a makeup artist, and this is what happened.”
+d87	“{V5402}In other words, someone messed with your face.”
+d89	“{V5403}Sigh... {W45Eo}If you’d thought about it for a second, {W30EF9}I think you could’ve avoided that.”
+d90	“No, this is, um...”
+d92	“{V5404}Ah... {EF1}Before you make excuses, please dry your face properly.”
+d93	“{V5405}Look, water’s dripping from your chin. Turn this way a little...”
+d94	“Eh?”
+d102	“{V5406}Honestly... {EoF9}Having someone else wipe your face for you... {Fm3}You’re just like Ikuo.”
+d103	(Ohh... After the cold tap water, Nanasaki’s handkerchief, warm from her body heat, feels amazing on my face.)
+d104	(And Nanasaki’s handkerchief smells really, really good...)
+d106	“{V5407}...Hehe.”
+d107	“Eh? W‐What is it?”
+d109	“{V5408}Nothing, {W30EF7m3}I was just remembering that something like this happened before.”
+d110	“I‐It did?”
+d111	“{V5409}Yes. {W45EFe9}You came to school with Miya‐chan’s doodles all over your face, {W30}remember?”
+d112	“Ah, now that you mention it...”
+d113	(Back when I’d only just met Nanasaki, that did happen...)
+d114	“{V5410}When I remember your face back then, Senpai, {Ec}it’s just so funny...”
+d115	“P‐Please forget about that already.”
+d116	(Well, I do feel like that’s what helped me get close to Nanasaki, though...)
+d117	(Come to think of it, Nanasaki’s vibe has really changed compared to back then.)
+d118	(Last time, she just lent me a towel, but now she’s wiping my face with her handkerchief...)
+d119	“{V5411}There, you’re all set.”
+d120	“T‐Thanks.”
+d122	“{V5412}Still... {W30EFe9}Getting doodled on when you’re already in high school.”
+d123	“Ugh...”
+d124	“{V5413}The person who drew on you is a problem too, {W30EF8}but you need to get it together too, Senpai. Okay?”
+d125	“Y‐Yeah. I’ll be careful from now on.”
+d126	(I’ve thought this for a while, but Nanasaki’s balance of strictness and kindness is perfect.)
+d127	(I guess you could call it motherly... I totally get why her little brother wants to be spoiled by her.)
+d128	(At this point, isn’t Nanasaki more than good enough to be a mom, not just a big sister? No, actually, if I had a mom like this...)
+d129	“{V5414}Is something wrong, Senpai?”
+d130	“Nah, I was just thinking you’d make the ideal mom, Nanasaki~”
+d131	“{V5415}Eh? T‐The ideal mom?”
+d132	“Yeah. You’re really responsible, so I kind of got that feeling.”
+d133	“Besides, if you were my mom, even if I got my face drawn on like today, you’d take care of me nicely like this.”
+d134	“{V5416}No, if I were your mom, I wouldn’t be at school in the first place.”
+d135	“But you can do housework and you’re great at taking care of people. You really are the ideal mom.”
+d138	“{V5417}O‐Oh, stop...”
+d139	“You’re already more than good enough... In the future, you could even become the world champion of moms!”
+d140	“{V5418}I’m happy you’re praising me, but to become a mom, first... {EF7}I‐I’d have to become someone’s wife.”
+d141	“Ah, that’s true... But you’d be the best wife too, Nanasaki.”
+d142	“{V5419}I‐{EF3}Is that so?”
+d143	“Yeah, of course! If I had a wife like you at home, I wouldn’t want to take a single step outside!”
+d144	“{V5420Nm}‐senpai... {Ec}But {W30EoFm7}you’d still have to go to work properly.”
+d145	“Y‐Yes, ma’am...”
+d146	“That’s the thing... I’ve got such an unreliable personality, so I have a lot of worries about the future.”
+d147	“{V5421}I don’t think that’s true... {EF4}You’re already worried about something?”
+d148	“With the way Miya and I are, I think my wife would have to be someone responsible like you, Nanasaki.”
+d149	“{V5422}Someone like... me?”
+d150	“No, wait. If my wife were someone responsible...”
+d151	“Wouldn’t she get fed up with someone like me in three days?!”
+d152	“{V5423}You’re already worrying about that?”
+d153	“No, would anyone even marry me in the first place?!”
+d154	“{V5424}That’s... {EcF6}certainly true.”
+d155	“No way... I thought even someone like me would be able to get married someday once I got older.”
+d156	“{V5425}S‐Senpai, please don’t look at me with those eyes.”
+d158	“{V5426Nm}‐senpai... I’m sure you’ll be fine.”
+d159	“Eh? What did you just say...”
+d160	“{V5427}N‐{EFe8}Nothing!”
+d161	“B‐But...”
+d162	“{V5428}Ah... {EF9m3}Class is about to start, so I’m going back to my classroom.”
+d164	“N‐Nanasaki?! Don’t abandon me~!”
+d165	“{V5429}E‐Excuse me!”
+d167	(Ahh... She left.)
+d168	(But when I said she could become the world champion of moms, Nanasaki looked a little happy...)
+d169	...And so, by praising Nanasaki’s motherliness, I feel like her motherliness grew even stronger.

@@ -1,0 +1,174 @@
+d8	???
+d10	(...How long has it been since then?)
+d13	(In this darkness that goes on forever, her lingering scent, my only comfort, faded away long ago...)
+d14	(I can no longer even tell whether my eyes are looking at the backs of my eyelids... or staring into the darkness.)
+d15	(I have spent a span of time that even the word ‘eternity’ cannot describe, up until today.)
+d22	{Ti0}/       {Ts1i2}...*Mumble*...{W60} *mumble mumble*...
+d23	(Yes... up until today...)
+d26	{Ti0}/      {Ts1i2}...Here{W45}... the belly{W60}... cut it open...
+d27	(The glass world enclosing me amplifies the vibrations from outside...)
+d28	{Ti0}/{Ts1}        {Ti2}Hold... it down{W45}... that’s it...
+d29	(Even a tiny change like this has never happened before...)
+d33	{Ti0}/       {Ti2}*Shhk*...{W60} *shhhk*...
+d34	(What... is happening?)
+d35	{Ti0}/      {Ti2}*Shhhk*...{W45ti1} *shhhhhk*...
+d37	Fisherman A
+d38	Fisherman B
+d39	Umehara’s dad
+d47	“...Man, who’d have thought the day would come when shark oil gets made into cosmetics.”
+d48	“Yeah, back in the day, the fins were the only thing that sold.”
+d49	(Human... voices?)
+d50	“More importantly, how’s it look? Anything in there?”
+d51	“Hang on a sec. Hup... Almost got it out.”
+d52	{Ti0}/        {Ti2}*Shhhhhk*...
+d58	(Could this be... light?!)
+d61	{Ti0}/        {Ti2}*Chatter chatter chatter*
+d65	“Whoa?! What the heck is this... There’s a glass bottle in this shark’s belly.”
+d66	“What the hell was this shark eating?”
+d67	“I figured its belly was weirdly swollen, but I didn’t think there’d be something like this in it...”
+d68	“Hmm... And this here’s a message in a bottle.”
+d69	“Whoever threw it in the sea sure didn’t expect it to go drifting in a shark’s belly.”
+d70	“Hahaha, that’s for sure.”
+d71	(A shark’s... belly? I see, so it was a shark that dragged me into the world of darkness...)
+d72	(And at last... I have returned to this world.)
+d73	“Hey there, working hard, I see! How’s it going over there?!”
+d74	“Oh, if it isn’t the boss of Higashi Sushi.”
+d75	“I know it’s a fishing port, but seeing this many sharks lined up is kinda creepy. It’s giving me goosebumps.”
+d76	“Boss, shouldn’t that be shark skin, not goosebumps?”
+d77	“That’s a good one! If I got shark skin, I wouldn’t even need a wasabi grater!”
+d78	“Hahahaha! That would be handy.”
+d79	“More importantly, Boss, take a look at this.”
+d80	“Hmm? What’s this? Pretty filthy glass bottle...”
+d81	“It’s a message in a bottle, and get this, it came out of a shark’s belly.”
+d82	“Its belly?! What the heck was it doing in there...”
+d83	“We were just about to check what’s inside. Want to have a look too, Boss?”
+d84	“You bet! Sounds like fun.”
+d85	“Alright, here goes. Nngh... This thing’s tight...”
+d89	{Ti0}/         *POP!!*
+d90	“Oh! Well, well? What’s inside?”
+d91	“Don’t rush me... Hm?”
+d92	“Is this... a stuffed animal?”
+d93	“Yeah, why would there be a stuffed animal in a message in a bottle?”
+d94	“Hey, hey, it’s a message in a bottle, so shouldn’t there be, like... a letter from a cute girl in the tropics or something?!”
+d95	“Boss, what on earth are you expecting...”
+d96	“Hm? There’s still something else in here.”
+d97	“Ohh?! What is it, what is it?”
+d98	{Ti0}/          {Ti2}*Clatter*
+d99	“...”
+d100	“Why would these... be in here with a stuffed animal?”
+d101	“Beats me. I don’t have a clue.”
+d105	“Why... why... {W30}would these be in here?!”
+d110	“Nnngh...”
+d111	(I totally underestimated it... I was going to sneer and make fun of it, but I never thought I’d get this absorbed.)
+d112	“‘Beaver Three Kingdoms’ is terrifying!”
+d113	(Man, I really didn’t think I’d get this hooked.)
+d114	(The scene I just read where the hero, ‘Beaverou,’ takes down the shark that attacked him had my palms sweating.)
+d115	(He was at a totally overwhelming disadvantage, and nobody could’ve ever come up with a way to slice the shark in half like that.)
+d116	(So doing the Cossack dance in the village was all foreshadowing for this...)
+d117	(What’s going to happen next? I’m dying to know!)
+d118	{Ti0}/        {Ti2}*Flip*...{W60} *flip*...
+d119	(Hm? He sees something shining inside the shark’s belly...)
+d120	(Ahh?! Isn’t that the legendary sword ‘Red Shark Blade’ that Beaverou’s been searching for all this time?!)
+d121	(Amazing, this is amazing! This twist, right here... How hyped is this manga going to get me?!)
+d122	(Yes... and then Beaverou grips the sword he’s been searching for with trembling hands, raises it high, and shouts!)
+d127	“‘Red Shark Blade! Nunununuuuh! I am invinciiiible~~!’”
+d128	“............”
+d129	“...Ha?!”
+d130	(I‐I got way too emotionally invested and turned into Beaverou without thinking.)
+d131	(Phew... I need to calm down before I read more, or I’ll end up shouting again.)
+d132	(Still... Beaverou finally got the Red Shark Blade, so the story’s going to pick up even more from here.)
+d133	(Looks like his feud with his rival beaver ‘Beabanri’ is finally going to be settled too.)
+d134	(Hmm... I really want to know what happens next, but if I keep reading, I bet the sun’s going to come up.)
+d135	(...Oh well. I’ll read the rest tomorrow.)
+d137	(In the end... I was still so pumped from Beaver Three Kingdoms that I hardly slept.)
+d138	(Sigh... I don’t think I’ll be able to focus in class today. I want to hurry home and read more.)
+d139	“{V9100}Heeey, {Nm}!”
+d140	“Hm?”
+d151	“{V9101}Hey, hey, did you see the news yesterday?!”
+d153	“No, after I got home yesterday, I was reading manga the whole time, so I didn’t watch TV...”
+d154	“{V9102}Tahhah! {W30EF9}Missing today’s hottest topic... {W30EFe6m3}You’re out of luck{Ec}, man.”
+d155	“Eh? D‐Did something happen?”
+d160	“{V5600}Sigh... {Eo}That’s why you’re always behind on everything trendy, {Nn}.”
+d161	“Kaoru?! And Tanaka‐san too...”
+d163	“{V9103}Oh! You know about it, Tanamachi?”
+d164	“{V5601}Yeah, of course! {W30Fm3}I was just talking about it with Keiko.”
+d165	“{V400}I saw footage of the fight on the news this morning... {W30EFe9m3}It was super scary, wasn’t it?”
+d166	“{V9104}It really was a life‐or‐death battle.”
+d167	(A life‐or‐death battle?! What happened in Kibito while I was reading Beaver Three Kingdoms?!)
+d168	(Don’t tell me a monster attacked or something?! No, but there wasn’t an earthquake or anything...)
+d169	“{V401}The fishermen fighting were so cool! I want to be filmed doing something heroic on TV like that too.”
+d170	“{V5602}You, Keiko? {W30EF2}If you were shark bait or a decoy, {Ec}I’m sure you’d be a huge hit.”
+d172	“{V402}I‐I don’t want to be a hit like that...”
+d173	“Fishermen and sharks? What on earth happened in Kibito?”
+d174	“{V9105}Huh, so you really don’t know...”
+d176	“{V9106}Actually, yesterday in Kibito Bay, there was a big shark cull.”
+d177	“A shark cull?! That’s the first I’ve heard of it.”
+d178	“{V9107}Well, it’s not something they do very often, {Fm3}so it made the news.”
+d179	“Why did they suddenly do something like that?”
+d180	“{V9108}The sharks in Kibito Bay multiplied, {W45}and they’ve been chowing down on valuable fish... {W30EF6}It’s been a big problem lately.”
+d181	“I see...”
+d182	“{V9109}Well... {W30EFe6}I feel bad for the sharks, {W30EFe9}but we’re desperate to keep our business going too.”
+d183	(Hmm, I can’t believe something like that happened in Kibito yesterday...)
+d184	“...Hm? So, Umehara, you came to tell me about the news?”
+d185	“{V9110}Ah! {EF3}Right... {EFe8m3}Here’s the main point.”
+d186	“{V9111}Yesterday, my old man went to the fishing port to watch them butcher the culled sharks...”
+d187	“{V5603}Huh~, they butcher them that quickly?”
+d188	“{V9112}Sharks go bad fast... {EFe1m3}So they butcher them while they’re fresh and quickly collect the fins and whatever else they can use.”
+d189	“{V403}Oh, I see.”
+d190	“So... did something happen at the butchering site?”
+d191	“{V9113}Yeah, it did! {W45EFe8m1}Get this, out of the stomach of one of the sharks they were cutting up, {EFe2m3}came a message in a bottle.”
+d192	“A message in a bottle in a shark’s stomach?! That’s definitely amazing...”
+d193	“{V5604}I’m surprised it didn’t get digested.”
+d195	“{V9114}Yeah, {W45EoFe8m3}and I brought {EF2}what was inside that bottle here today!”
+d196	“Eh?! You have it on you now?!”
+d197	“{V5605}Hey, hey! {EFe8m4}Stop teasing us and show us already!”
+d198	“{V9115}Heh heh heh... {W45EoF2}Ta‐da! Get this, it had these mahjong tiles inside!”
+d199	“M‐Mahjong tiles?”
+d200	“{V9116}H‐Huh? {W30EF9}What’s with this lukewarm reaction...”
+d201	“{V5606}Ugh... {W45EoF9}What a letdown. {Fm4}There’s no way a message in a bottle would have mahjong tiles in it.”
+d202	“{V404}Yeah, {Eo}and I got my hopes up...”
+d203	“{V9117}I‐I’m not lying! It’s true! {W30EFe9m8}Hey, {Nm}, you believe me, right?!”
+d204	(Mahjong tiles from inside a shark’s belly...)
+d205	(When Beaverou defeated a shark, a legendary sword came out of its belly.)
+d206	(So these mahjong tiles, which also came out of a shark’s belly...)
+d207	“Could they be... legendary mahjong tiles?!”
+d208	“{V5607}Huh? What are you talking about?”
+d209	“{V9118}I mean, they’re definitely rare {Ec}tiles... {EoFm3}but I don’t think they’re anything legendary.”
+d210	“{V405}Yeah, sorry, but I don’t think so either... {W30EF4}Huh?”
+d211	(N‐No way... I thought running into these tiles at this exact moment had to be fate...)
+d212	“{V5608}Ahh, {W45EoFm7}what a waste of time. {W30Fm9}Let’s hurry back to class... {W30EF4}Keiko?”
+d214	“{V406}Hmmm...”
+d215	“{V9119}What’s wrong, Tanaka‐san? Glaring at these tiles... {W30EF5}I‐I’m not lying, okay?!”
+d216	“{V407}Yeah, {W30Eo}I didn’t notice at first, but... I can feel an amazing aura coming from those tiles.”
+d217	“An aura?”
+d218	“{V408}Hey, Umehara‐kun. If it’s okay, can I use these tiles for fortune‐telling sometime?”
+d219	“{V9120}S‐Sure... I don’t mind.”
+d220	(Tanaka‐san sensing something extraordinary from these tiles...)
+d221	(This has got to mean these tiles have some kind of special power, right?!)
+d222	(Just like Beaverou’s life changed dramatically when he got the Red Shark Blade...)
+d223	(If I get these tiles, I feel like my life is going to change dramatically!)
+d224	“Hey, Umehara... if it’s okay, would you give me those tiles?”
+d225	“{V9121}These? {W45EF9}What’s gotten into you all of a sudden, {Nm}?”
+d226	“How do I put it... I feel like playing with rare tiles like these would bring good luck.”
+d227	“{V9122}No, good luck or not... {W30EF6}I’m scared there might be some kind of shark curse on them.”
+d228	“T‐There’s no way, right?”
+d229	“Um... Look! Like those ‘Lucky Stones’ in the ads in manga magazines, I’m sure they’ll bring me happiness!”
+d230	“{V9123}Riiight...”
+d231	“What’s with that lukewarm reaction?! They even print the test results, don’t they?!”
+d232	“{V9124}Well, it’s up to you whether you believe it or not...”
+d233	“W‐What’s that supposed to mean?!”
+d234	“{V409Nm}‐kun, you’re so innocent.”
+d235	“{V5609}Not innocent, {Ec}just simple‐minded.”
+d237	“{V9125}...Fine, Boss. I may have just found them, but they’re a rare item. {W30EFe1m3}Try to take good care of them.”
+d238	“Yeah! Starting today, these tiles will be a family heirloom of the {Nm} family, cherished for generations!”
+d239	“{V9126}No, you don’t have to cherish them that much...”
+d240	“{V5610}If you leave something like that as an heirloom, your descendants are going to have a hard time!”
+d241	“I‐Is that so?”
+d242	(That’s weird... If it were me, I’d be overjoyed and thank my ancestors.)
+d244	“{V9127}...Well, guess we’ll head back to class. {W45Fm4}Ah, {W30Fm3}invite me when you play mahjong. {W45Ec}I’ll gladly join in.”
+d245	“{V5611}Ah, {W30EF3}count me in too when that happens. {W30EFe8m3}I haven’t seen you guys cry in a while, {Nn}.”
+d246	“Yeah! Bring it on!”
+d248	(Now that I’ve got these tiles, my luck is definitely going to shoot through the roof!)
+d249	(I bet in a little while, I’ll be super popular with all the girls in school and rolling in money.)
+d250	(And then I’ll... make my name known around the world as the Mahjong Tile Millionaire!)
+d251	(...Yeah. By meeting these tiles today, my life is going to change dramatically!)

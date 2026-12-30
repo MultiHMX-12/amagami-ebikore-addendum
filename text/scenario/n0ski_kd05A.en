@@ -1,0 +1,237 @@
+d9	“What?! Because I’m a weirdo?!”
+d11	“{V5672}Like I keep telling you, yes.”
+d13	“W‐Wait a minute.”
+d14	“{V5673}What’s with you? Getting all worked up out of nowhere... {W30}Did my charms turn you on?”
+d29	“No! I’m not turned on!”
+d30	“{V5674Ec}You don’t have to hide it, you know? {W45EoFe9}We’re close like that, {Nn}...”
+d31	“I’m not hiding it! More importantly, what do you mean?”
+d32	“{V5675EF4}Like I said earlier.”
+d33	“Tell me one more time.”
+d34	“{V5676EcFe9m7}You’re so demanding... {W30EoFm3}Fine.”
+d37	“{V5677}The other day, {W30Eo}I lost at billiards {EFe9m3}to this kinda eccentric foreigner. {W45EF3}So {W30Ec}today’s my revenge.”
+d38	“I get that! The problem is why you brought me!”
+d39	“{V5678EoF7}Because you’re a weirdo{EF3}?”
+d40	“...”
+d41	“{V5679LdEF2}...{Le}”
+d42	“...Well, setting aside whether or not I’m a weirdo for now...”
+d43	“{V5680EFm7}You don’t have to set it aside, you know? {W30EcFm2}It’s a fact.”
+d44	“S‐Shut up! Set it aside!”
+d45	“{V5681EoFe9}Yeah, yeah, {W15}set aside. {W45EFe3m2}And?”
+d46	“Why do you need a weirdo for billiards revenge?”
+d47	“{V5682}You’re so {EF9}slow on the uptake, {W30Ec}honestly.”
+d48	(H‐How am I supposed to pick up on that...)
+d49	“{V5683Eo}Like I said, the foreigner who beat me is just plain weird. The way he talks, the way he acts.”
+d50	“Okay.”
+d51	“{V5684}Because of that, he threw off my rhythm, and I just kept losing{Ec}.”
+d52	“And?”
+d53	“{V5685EoFe8}If I have you, {Nn}, {W15}who’s just as weird as that foreigner, {W45EF2}it’ll be an even match{Ec}, right?”
+d54	“What do you mean, even match?! What’s even about it, anyway?!”
+d55	“{V5686EoF4}The weirdness level.”
+d56	“D‐Don’t mess with me!”
+d57	“{V5687EFe8m9}I’m totally serious. {W45Fm2}Come on, {W30Ec}let’s go already.”
+d66	“H‐Hey, don’t pull me.”
+d67	“{V5688}Just come on!”
+d68	“I haven’t agreed to thiiis!”
+d74	“{V5689}Alri~ght, {W30Ec}I wonder if he’s here today~?”
+d75	“Eh? Don’t tell me you didn’t make plans with him?”
+d76	“{V5690EoF8}Obviously not! We’re going to attack all at once while he’s off guard!”
+d77	“What if he’s not here?”
+d78	“{V5691EF4}Eh?”
+d79	“‘Eh’... You didn’t make plans, right?”
+d80	“{V5692EF3}Of course not. {W30}If I made plans, it wouldn’t be a surprise attack. {W30EF9}Are you an idiot?”
+d81	“You’re the idiot!”
+d82	“{V5693EF8}Why?! How rude!”
+d83	“Sigh... Is this guy here every day?”
+d84	“{V5694EF4}Dunno? {W30}Is he?”
+d85	“Don’t ask me! And don’t answer a question with a question!”
+d86	“{V5695EF9}You’re so noisy... {W15}seriously.”
+d87	(Geez, she’s running purely on momentum as always...)
+d88	???
+d90	“{V5600}Huh? Is that you, {Nm}‐kun?”
+d91	“Eh?”
+d92	“{V5696EF4}Eh?”
+d96	“{V5601}It is you, {Nm}‐kun. {W45Ec}Fufu, what a coincidence{Eo}.”
+d97	“Ah, Morishima‐senpai!”
+d101	“{V5602}What brings you here today? {W15}Did you come to see me?”
+d102	“Ah, no, there are some circumstances...”
+d103	“{V5603EF4}Ah, {W30EF3}are you on a date with your girlfriend? {W30Ec}She’s lovely~, you sly dog, you{Eo}.”
+d104	“{V5697B80E}Eh...”
+d105	“N‐No, she’s not my girlfriend. She’s just someone I can’t get rid of.”
+d106	“{V5698B0EFe8m9}Hey~. {W30}That’s cold.”
+d107	“{V5604}Fufu, {W30Eo}you two make a good pair, huh? {W30}{Nm}‐kun and {W30Fm4}um...”
+d108	“Ah, this is Tanamachi Kaoru, from my class.”
+d109	“{V5699EF3}Um, {W15Fm2}nice to meet you, Morishima‐senpai. {W45Ec}But I’ve heard a lot about you.”
+d110	“{V5605EcF3}Wow! {W30Eo}You know about me?”
+d111	“{V5700Eo}Yes, {W30}my friend talks about you a lot.”
+d112	“{V5606}Really~? {W30EF7}Is it someone I know{EF3}?”
+d113	“{V5701EFe9m3}No, she’s quiet and doesn’t stand out, so you probably don’t.”
+d114	“{V5607EFe9}I see~, too bad. {W45EFe6m4}I’d like to meet her.”
+d115	(Could her friend be Tanaka‐san? They’re totally different types, so I can’t even imagine what would happen...)
+d117	“By the way, Morishima‐senpai, are you alone today?”
+d118	“{V5608EF4}Ah, {W15EF3}yeah. {W30}I was actually supposed to come with Hibiki‐chan.”
+d119	“{V5609EFe9}But halfway here, one of her juniors from the swim club called her away, {W30EcFe8m4}geez~. {W45EoFm9}And it was supposed to be our date~”
+d120	“That’s too bad.”
+d121	“{V5610EF3}Yeah. {W30}So {W30Ec}I was playing Shisen‐sho! {W45EoFe4}And it turned out to be really fun!”
+d122	“Eh? S‐Shisen‐sho?”
+d123	“{V5611EF4}Huh, you don’t know it? Shisen‐sho? {W45EFe9m3}It’s a solitaire game you play with mahjong tiles.”
+d124	“N‐No, I know it, but why...”
+d125	(W‐Why Shisen‐sho... Isn’t that way too out of nowhere?! Do I lose if I let it bother me?!)
+d126	“{V5702}Ah, Morishima‐senpai, {W30EF3}you can take these.”
+d127	“{V5612EF4}Wow{Fm3}! {W30EcF3}Thanks, Tanamachi‐san!”
+d128	“{V5613Eo}That makes it way easier~ {W30EFe8}You’re good, Tanamachi‐san!”
+d129	“{V5703Ec}No problem, you’re welcome.”
+d130	“{V5704}...{EoFe8m7}Looks like there are more{EcW4Eh}.”
+d131	“{V5614LdEFe3m4}...{Le}”
+d132	(Am I the only one who thinks this is weird?! Is a mahjong table in a darts bar even a thing?)
+d133	“{V5705EcW4EoF4}Ah, {W30EF9}this one doesn’t work...”
+d136	“{V5615Nm}‐kun. {W15}Got a sec?”
+d137	“Eh? Y‐Yes...”
+d141	“W‐What is it, Senpai?”
+d142	“{V5616}Well...”
+d143	(W‐What could it be...)
+d144	“{V5617E}I have {W30EF6}a little favor to ask...”
+d145	“A‐A favor...”
+d146	“{V5618EF9}Yeah...”
+d147	(Uuu, Morishima‐senpai is so close...)
+d150	“{V5619B80EF6}Um... I want you to listen without being shocked.”
+d151	“O‐Okay...”
+d152	“{V5620EF9}...{W30}I really... {W15}want to touch it.”
+d153	“Eh? T‐Touch what...”
+d154	“{V5621LdEF7}...{Le}”
+d155	(What is it, Senpai?! D‐Don’t tell me it’s something you can’t say out loud...)
+d156	“{V5622EF6}Ta...”
+d158	“Ta!!”
+d159	“{V5623EFe9m3}Tanamachi‐san’s hair...”
+d160	“Huh?”
+d161	“{V5624EFe8m1}Like I said, I want to touch Tanamachi‐san’s hair.”
+d162	“Kaoru’s... hair?”
+d163	“{V5625E}Yeah.”
+d164	“W‐Why her hair, of all things?”
+d165	“{V5626EF9}Because it looks exactly like this cute foreign kitty I saw in a picture the other day!”
+d166	“A cat... Kaoru’s hair... does?”
+d167	“{V5627EFe4m3}Yeah! {EFe9}Like a long‐haired breed, all fluffy~, {W30Ec}it looks super soft{Eo}.”
+d168	“Fluffy and soft... I see...”
+d169	“{V5628B0EF9}So, {W30Ec}please! {W30Eo}Could you ask her for me, {Nm}‐kun?”
+d170	“E‐Even if you say that...”
+d171	(A request like this would definitely... make her mad. Mad... yeah, she’s guaranteed to go ballistic.)
+d172	(What would she do to me...)
+d173	“{V5629E}No good?”
+d174	“Please wait a moment.”
+d175	“{V5630EcF3}Okay! I’ll wait, I’ll wait!”
+d176	(F‐For now, let’s change the subject...)
+d177	“{V5706Ld}...{Le}”
+d180	“S‐Speaking of which, why are there mahjong tiles and a table in a darts bar?”
+d181	“{V5631EF4}I don’t know... {W45EF3}How about you, Tanamachi‐san?”
+d182	“{V5707}I don’t know either. {W45EF7}It wasn’t here last time I came, {EFe9m3}so it must be recent...”
+d183	“Hmm, it’s a mystery...”
+d184	“{V0200}Me asked for it.”
+d185	“Eh?”
+d189	“{V0201}Hello! Everybody! Hahhah! Today is a goody day!”
+d190	“Ah...”
+d191	“{V5632}Oh, {W15}Mike‐san... {W30EF3}right?”
+d192	“{V0202}Yeeeees! Call me Mike! {W45}Everyone doing fine? {W30Ec}Hooh!!”
+d193	“{V5633Ec}Yes, {W15}doing fine~{Eo}”
+d194	(The suspicious guy who had a darts match with Morishima‐senpai before... I can’t believe we’re meeting him again...)
+d195	“{V5708LdE}...{Le}”
+d196	“{V0203B80EoF3}We meet again, {W15}Tough Guy...”
+d197	“L‐Long time no see.”
+d198	“{V0204Eh}You are nice guy as always...”
+d199	“H‐Haha... I‐Is that so...”
+d200	“{V5634EFe3m4}So, Mike‐san. {W30}Did you {W15}set up this mahjong set?”
+d201	“{V0205B0EcW4EoFe4m2}Yeeeees!”
+d202	“{V0206EF2}A business partner me see a lot lately taught me! Very exciting!”
+d203	“{V0207Ec}It is so fun, so me forced the nice guy master to do it.”
+d204	“{V5635EF3}Huh~, {W30}that’s a nice story.”
+d206	“I‐Is it?”
+d207	“{V5709Eh}{Nn}, hey...”
+d208	“Hm, what is it, Kaoru?”
+d210	“{V5710EW3EoFe8m4}This guy.”
+d211	“Hm, what about him?”
+d212	“{V5711EF8}Today’s revenge opponent! {W30EF7}You know! {W45EFe8m9}The one who’s as much of a weirdo as you, {Nn}.”
+d213	“Eh? Ah! Is that so?! And quit calling me a weirdo.”
+d214	“{V5712EFe9m3}Yeah, yeah, {W15}fine.”
+d215	“But I see... So it was Mike‐san.”
+d216	(Yeah... I couldn’t believe Kaoru got overwhelmed, but with Mike‐san, I kind of get it...)
+d217	“{V5713EFe8m9}He’s totally overwhelming me today too... I hate to admit it.”
+d218	“So, was it like this last time too?”
+d219	“{V5714Eh}Yeah. {W30}It makes me mad just remembering it, {W15}but I got crushed...”
+d220	“I see.”
+d221	“{V5715EcFe4m2}But {W30}it won’t go like that today. {W45EoF2}After all, I’ve got you, {Nn}.”
+d222	“I’m not confident I can live up to that...”
+d223	“{V5716EF8}What are you talking about?! {W30}It’ll be a breeze for you, {Nn}.”
+d224	“A breeze... Just how weird am I in your head, Kaoru?”
+d225	“{V5717Fm2}Remember when the two of us went to the amusement park!”
+d226	“Eh? The amusement park...”
+d235	“{Ts3}Yahooooooo~!”
+d237	“{Ts3}A‐muse‐ment park! A‐muse‐ment park!”
+d240	“H‐How’s that...”
+d243	“{V4559}Ugh...”
+d248	“What’s with that reaction?”
+d249	“No, no! You can’t expect that from me every time!”
+d250	“{V5718EoF8}I don’t want it every time either. {W45Fm2}Anyway, today, bring that same energy!{EF2}”
+d251	(Even if she says that... surpassing Mike‐san...)
+d258	“{V0208Ld}...{LeEF3}Nfu.”
+d259	“{V0209EF2}Oh{EE} yeah...”
+d260	(I‐I really don’t feel like I can win...)
+d274	“{V5719}Hey! {W30Fm9}Don’t let him overwhelm you. {W45EcW4Eh}Go at him hard!”
+d275	“Ow! That hurts! Don’t slap my back...”
+d276	“{V5720Ec}Hiii! {W30Eo}I’m here for a revenge match.”
+d277	“{V0210EF4}Revenge? {W45EF3}Ahh! {W30EF2}Billiards revenge, yes?”
+d278	“{V5721E}Yeah, {W15}I’m feeling confident today~”
+d279	“{V0211Ec}Wooow! {W30EoFe3}Me looks forward to it... {W30EF2}OK! Let’s do it.”
+d280	“{V5722Ec}That’s what I like to hear!”
+d281	“{V0212EF4}Wait, wait! {EF3}Today is not billiards, {Ec}we battle with mahjong!”
+d282	“{V5723EoF4}Eh? {W30}M‐Mahjong?”
+d283	“{V0213EoF2}Yes! {W30E}Enjoy mahjong!”
+d284	“Mahjong means... who are the players?”
+d285	“{V0214EF4}There are just four people, no?”
+d286	“You mean Morishima‐senpai too?”
+d287	“{V5636EF4}Eh? Me too?”
+d288	“{V0215EF2}Yes! {W30EcF3}Fufufu, {W30}me wants revenge on her too, after all.”
+d289	(Come to think of it, they had a darts match.)
+d290	“Um, Morishima‐senpai, can you play mahjong...”
+d291	“{V5637}Um, {W30EF3}I can, sort of.”
+d292	“Really?”
+d293	(That’s kind of unexpected...)
+d294	“{V5638EcFe4}I played a lot at home when I was little~ {W30EoF3}My big brother taught me.”
+d295	“Ah, family mahjong... That sounds really heartwarming.”
+d296	“{V5724Fm3}Yeah...”
+d297	“{V5639EFe8}The rule was whenever you dealt in, you took off one piece of clothing, and we’d strip each other naked! {W45EcF3}It was so fun~”
+d298	“{V0216EFe6m4}What?”
+d300	“{V5725}S‐{W30}Strip each other naked?”
+d301	“{V5640Eo}Yeah. {W45EF4}Huh? {W30}Isn’t that how everyone plays?”
+d302	“{V0217B90Ec}Ohh... {W60EoFm3}A very exciting family.”
+d303	“{V5726}T‐{W30}That’s something...”
+d304	“{V5641EF3}You think so?”
+d305	“Y‐Yeah...”
+d306	(Senpai getting stripped naked...)
+d308	(Getting stripped naked means... the way she was when she was born...)
+d309	(Not just a wardrobe malfunction... totally exposed...)
+d310	(Totally exposed, birthday suit...)
+d312	(...)
+d314	“{V5727}Hey, {Nn}... {W15EcW3Eo}if you went outside right now with that face, you’d definitely get arrested.”
+d315	“{V5642}Yeah, yeah. {W30}A shockingly awful face!”
+d316	“N‐No way...”
+d317	“{V0218B0EF2}Yes! {W15}That was nice guy.”
+d318	“I‐I’ll be careful...”
+d319	“{V0219EF3}Now, {W30}that leaves only you...”
+d320	“{V5728}I’m Tanamachi Kaoru. {W30}Of course I can play mahjong.”
+d321	“{V0220EcF3}Wonderful... {W45Eo}Now there is no problem nothing. {W45Eh}So, right away... {W30EcW4EoFe4m2}Mahjong, staaaaart{EcF2}!”
+d322	“{V5643EF4}Ah, wait a sec. {W30EF8}Stay!”
+d323	“{V0221EoF4}What?! {W30EFe6}Why?”
+d324	“{V5729}What is it, Morishima‐senpai?”
+d325	“{V5644Fm4}I’m almost done with my Shisen‐sho, so please don’t use these tiles yet.”
+d326	“But then... Ah, I know! Want to use the tiles I brought?”
+d327	“{V5730EF4}Eh? {W30}You carry mahjong tiles around, {Nn}?”
+d328	“W‐Well, yeah.”
+d329	“{V5645EF3}That’s {Nm}‐kun for you. {W30}I don’t think there are many people who carry their own mahjong tiles around.”
+d330	“It’s nothing...”
+d331	“{V5731EcFe8m3}That’s the weirdo I picked out. {W30Eo}So reliable.”
+d332	“S‐Shut up!”
+d333	“{V0222}Okay, okay! {W15Eo}Anyway, now {EF2}enjoy mahjong!”
+d334	“{V5646Ec}I’ll do my best~”
+d335	“{V5732EcF3}I’m counting on you, {Nn}.”
+d336	“I’ll try...”
+d337	(Energy that surpasses Mike‐san’s...)
+d338	(This is going to be pretty hard...)
+d339	(Well, I’ll just give it my best shot.)

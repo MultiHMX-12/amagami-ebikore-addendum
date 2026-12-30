@@ -1,0 +1,83 @@
+d26	“{V5650}I‐{W60}I won.”
+d28	“That’s amazing, Nakata‐san!”
+d30	“{V9216Ec}Oh noo~{Eo} I lost.”
+d31	“{V0957Ec}Sigh... too bad.”
+d33	(Luck had something to do with it, but I’m amazed Nakata‐san beat those two...)
+d34	(No, but now Nakata‐san doesn’t have to force herself to try out a club, so that’s great!)
+d35	“{V0958EoFe1m3}Well then, Nakata‐san, {W45}just to ask, is there a club you’d like to try out?”
+d36	“{V5651EF9}W‐{W30}Well...”
+d37	“{V9217EcF3}Fufu, {W30Eo}don’t hold back. {W30}You can say no if you don’t want to.”
+d39	“{V5652}I‐{W30}I...”
+d40	“Hm? What is it, Nakata‐san?”
+d41	“{V5653Ec}I... {W90EoF8}want to try out the Go‐Home Club!”
+d42	“Ehh?!”
+d43	“{V9218}I see... {W30Ec}So that’s how it is.”
+d44	“{V0959EcF3}Fufu, {W15}I see{Eo}.”
+d45	“{V5654EF6}...I‐{W15}Is that not okay?”
+d46	“No, it’s not that it’s not okay...”
+d47	(W‐What do I do? I never imagined she’d want to try out the Go‐Home Club.)
+d48	“{V0960}Well then, {W30}I’ll go back to recruiting. {W30}Good luck with the Go‐Home Club, {Nm}‐kun.”
+d49	“Eh?!”
+d50	“{V9219}Nakata‐san, {W30}you can come to the Computer Club anytime{Ec}!”
+d51	“{V5655Fm3}...T‐{W30}Thank you very much.”
+d55	“...”
+d56	“{V5656LdE}...{Le}”
+d57	“W‐Well then! Let’s start your Go‐Home Club trial!”
+d58	“{V5657EFe6m2}I‐{W30}I’ll be in your care!”
+d59	(W‐What do I do?! If we’re actually doing Go‐Home Club activities... what am I supposed to do?!)
+d60	(It’s the Go‐Home Club, so going home like usual is a given.)
+d61	(Hm? Now that I think about it...)
+d62	“U‐Um, Nakata‐san. Things got kind of hectic and it’s a little late, but...”
+d63	“Want to walk home together today like we planned?”
+d64	“{V5658EF4}Eh?”
+d65	“If there’s somewhere you want to stop by, we can take a detour on the way home too.”
+d66	“{V5659}{Nm}‐senpai...”
+d67	“If the two of us have fun walking home together, I think that’s plenty for the Go‐Home Club.”
+d68	“{V5660EFe2m3}T‐{W30}That’s true...”
+d69	“Alright, let’s head home.”
+d70	“{V5661EcFm2}Okay!”
+d75	(Hmm, Nakata‐san seems to be having fun, so maybe this is fine, but...)
+d76	(Since she chose the Go‐Home Club, I want to do something Go‐Home‐Club‐ish for her.)
+d77	(Something Go‐Home‐Club‐ish...)
+d79	“{V5662}{Nm}‐senpai, {W60Fm4}is something wrong?”
+d80	“...Yeah, I’ve decided, Nakata‐san.”
+d81	“{V5663EF4}Eh? D‐Decided what?”
+d82	“First... from now on, Nakata‐san, you’re to call me President!”
+d83	“{V5664E}P‐{W30}President... {W30}?”
+d84	“That’s right!”
+d85	“Now I, the president of the Go‐Home Club, will teach you how a proper Go‐Home Club member goes home!”
+d86	“{V5665EFe2m1}Y‐{W60EF2}Yes! {W45Ec}I’ll be in your care!”
+d87	“Alright... First, the Go‐Home Club is a club for enjoying the changing seasons along the way home from school.”
+d89	“{V5666}Enjoying the seasons... {Ec}I see. {W60Eo}What an elegant club.”
+d90	“Yeah! For example, this time of year...”
+d91	“You could walk home eating something warm while enjoying the snowy scenery.”
+d92	“{V5667EF4}I‐{W30}I see... {W60EF3}How refined.”
+d93	“Unfortunately, it’s not snowing today, but let’s at least eat something warm on the way home.”
+d94	“{V5668EFe2m4}Y‐{W30EcF2}Yes, President!”
+d95	“{V5669}What are we going to eat on the way home today?”
+d96	“Hmm, let’s see... Meat buns or roasted sweet potatoes would be good too... Hm?”
+d97	(That food truck coming this way... N‐No doubt about it!)
+d98	“Nakata‐san! We’re lucky to run into this truck at this exact moment!”
+d99	“{V5670EF4}Huh? {W15EFe9m7}W‐What do you...”
+d100	Food Truck
+d102	{Ti0Ts1}/{Ts2}        {Ti2}...*Vroooooom*
+d103	“Gyo~za~, gyo~za~♪”
+d104	“Super juicy meat gyoza, zingy spicy curry gyoza, light and healthy burdock gyoza♪”
+d105	{Ti0Ts1}/{Ts2}        {Ti2}*Vroooooom*...
+d107	“{V5671}W‐{W30}What was that...”
+d108	“Heh, surprised? Let’s buy some of that on the way home today!”
+d109	“{V5672}T‐{W15}That truck just now... {W90EFe8}was a gyoza food truck?!”
+d110	“Yeah, every once in a while it comes down this road.”
+d111	“{V5673EF3}I’ve never seen a gyoza food truck before.”
+d112	“I was surprised the first time I saw it too, but now I think it’s an essential sight this time of year.”
+d113	“They cook the gyoza right there, so they’re fresh off the grill and really delicious.”
+d114	“{V5674EF9}U‐Um...”
+d115	“I recommend every flavor, so you should try them all at least once!”
+d116	“{V5675}P‐{W30Fm8}President!”
+d117	“Hm? What is it?”
+d118	“{V5676EFe6m7}U‐{W30}Um... {W90}if we don’t stop the truck soon, {W15}it’s going to get farther and farther away.”
+d119	“Ahh?! C‐Crap! Let’s hurry and chase the truck, Nakata‐san!”
+d120	“{V5677EF4}Y‐{W45EF8}Yes!”
+d124	“{V5678}Mister Gyoza~, please waaait!”
+d125	“Heeeey! Wait up~!”
+d126	...And so, to make our Go‐Home Club trip home a fulfilling one, Nakata‐san and I chased after the gyoza truck together.

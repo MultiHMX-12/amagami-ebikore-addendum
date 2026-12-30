@@ -1,0 +1,148 @@
+d7	(...Phew, I think that’s all the stuff Ayatsuji‐san asked me to carry.)
+d10	(Now I need to hurry back to the classroom and report to Ayatsuji‐san.)
+d11	(If I’m slow getting back, she’ll think I’m slacking off and chew me out, no questions asked...)
+d12	???
+d14	“{V0410Nm}‐kun, wait a sec!”
+d15	“Eh?”
+d32	“{V0411}Thank goodness... I ran into you at just the right time, {Nm}‐kun.”
+d33	“Tanaka‐san, what’s up?”
+d37	“{V0412}Well, I was about to do a fortune‐telling, but I don’t have enough players...”
+d38	“Eh? Players for fortune‐telling?”
+d39	“{V0413}Ah, {EFe9m3}it’s called ‘Tile Record Divination.’ {EFe3}You tell fortunes based on a mahjong game record.”
+d40	“Huh~, there’s a kind of fortune‐telling like that?”
+d45	“{V0414}Yeah! {W30}...{W15EoFe9m3B100}I‐I came up with it myself, though.”
+d46	“I‐I see... But it actually gives results, right?”
+d52	“{V0415}O‐Of course! {W30Fm3}The one‐of‐a‐kind game record born from a serious match {EFe3}reveals that person’s destiny!”
+d53	(S‐Somehow Tanaka‐san seems way more lively than usual when she’s talking about fortune‐telling...)
+d54	“Huh? If you can read game records... does that mean you can play mahjong, Tanaka‐san?”
+d55	“{V0416}Yeah, I can, but... {EFe4}why?”
+d56	“Well, I never imagined you playing mahjong, Tanaka‐san, so it surprised me. Where did you learn?”
+d58	“{V0417}Ehehehe, {W30Eo}actually, in middle school, {W30}I learned by reading mahjong manga I borrowed from my big brother.”
+d59	“Really?! I learned from manga too. What manga was it, by the way?”
+d60	“{V0418}Um, it was about beavers with nicknames that were names of vegetables...”
+d61	“Eh! Could that be... ‘Beaver! Vegetable Tile Battles’?!”
+d62	“{V0419}Eh?! {W45EF3}You too, {Nm}‐kun?”
+d63	“Yeah! I read it so much in middle school to learn mahjong that I memorized it!”
+d64	“{V0420}Really?! {W45EFe3}Then, then, do you remember the hero’s catchphrase?”
+d65	“Yeah, of course!”
+d66	“...‘Everyone, your backs are all covered in soot!’ Right?!”
+d67	“{V0421}Yes, yes! {Eo}The dumbfounded look on the enemy’s face the moment he says that line is {Ec}the best.”
+d68	“That was really satisfying.”
+d70	“{V0422}It’s a line that only gets you hyped because the hero has the power of precognition.”
+d71	“Yeah, my sister and I used to imitate it all the time.”
+d72	“Still, I’m amazed we both learned mahjong by reading the same manga.”
+d73	“{V0423}Yeah! {W45Eo}Thanks to that manga, I learned you can tell people’s destinies through mahjong.”
+d74	“O‐Oh~... I see.”
+d75	(Just from reading that manga, she can actually tell fortunes with mahjong...)
+d76	(Could it be... Tanaka‐san is actually amazing?)
+d77	“{V0424}And so, the ‘Tile Record Divination’ I’m doing this time was originally... {W30EF4}Ah, {EF3}that’s right!”
+d78	“Hm? What is it?”
+d79	“{V0425}Um... {EF3}could I borrow the tiles you have, {Nm}‐kun?”
+d80	“My tiles?”
+d81	“{V0426}The ones Umehara‐kun brought, the ones that came out of a shark’s belly...”
+d82	“Ah... you mean these?”
+d84	“{V0427}Whoa?! {W45EFe3m4}Y‐You carry them around?”
+d85	“Yeah, I carry them around like this so I can play a game anytime.”
+d86	“{V0428}Could I borrow those tiles? {Fm6}I think if I use them, {Fm3}I can do a more accurate fortune than usual.”
+d87	(Come to think of it... when Tanaka‐san first saw these tiles, she said she could feel an aura.)
+d88	(Maybe that has something to do with fortune‐telling?)
+d89	“Sure, okay. If these tiles are good enough, I’ll lend them to you.”
+d90	“{V0429}Really?! {EcF3}Thank you, {Nm}‐kun.”
+d91	“But who are you telling a fortune for this time? I doubt it’s Kaoru.”
+d93	“{V0430}Ah, well... {W30EFe6m4}um...”
+d94	“{V9100}It’s alright, Tanaka‐san... I’ll explain that myself.”
+d98	“T‐Takahashi‐sensei?! Don’t tell me the person Tanaka‐san is telling a fortune for is...”
+d100	“{V9101}Sh‐{W30EF9}Shh, you’re being a little loud.”
+d103	“{V9102}...{W30Eo}That’s right. {W30Fm3}I asked Tanaka‐san {W30}to tell my fortune.”
+d104	“Why would you want a fortune told, Sensei...”
+d108	“{V9103}Sigh... {W60Eo}The truth is, {W45Fm3}a new ‘Mahjong Club’ is going to be formed soon, but...”
+d110	“{V9104}The boys in the club asked me to be their advisor.”
+d111	“T‐Takahashi‐sensei as advisor?!”
+d112	(Out of all the teachers at school, they picked Takahashi‐sensei... They’ve got pretty good taste.)
+d113	(The Mahjong Club... Seems like they’re not to be underestimated.)
+d114	“{V9105}But {W30}I don’t know the rules of mahjong, {W30EF6}and I’m not even interested in mahjong {Ec}itself...”
+d115	“Then can’t you just turn them down?”
+d116	“{V9106}It’s not that simple. {W30Fm9}If I’m not advising at least one club, {W30EF6}the other teachers start giving me looks...”
+d117	“I‐Is that so?”
+d118	“{V0431}The adult world {EF9}is so tough...”
+d119	“{V9107}I read a book and learned the rules to try it out, {EF6}but I’m not confident I can be their advisor...”
+d120	“Could it be, that’s why you asked Tanaka‐san for a fortune?”
+d121	“{V9108}Yes. {W30Eo}It’s pathetic, but {W30Fm3}I just can’t decide on my own.”
+d122	“{V0432}I‐{EFe9m8}It’s not pathetic at all!”
+d123	(Even Takahashi‐sensei has things she worries about...)
+d124	(Well... it does seem like a hard thing to decide, so maybe relying on fortune‐telling is fine.)
+d126	“{V5600}Oh, {Nm}‐kun. So thi~s is where you were.”
+d127	“Eh?”
+d130	“A‐Ayatsuji‐san!”
+d131	“{V5601}Fufu, {W30EoF3}you never came back no matter how long I waited, so I had to come looking for you.”
+d132	(C‐Crap... I was in the middle of helping Ayatsuji‐san with her work!)
+d133	“S‐Sorry! I was talking with Sensei for a bit.”
+d134	“{V5602}Oh, {EF3}is that so... {EFe5m2}I was sure you’d forgotten all about me.”
+d135	“Ahahaha... O‐Of course not.”
+d136	“{V5603}Fufu, {W45Ec}of course not.”
+d137	(T‐This is bad... Ayatsuji‐san is absolutely furious.)
+d138	“{V0433}S‐Sorry, {W30}Ayatsuji‐san. {W45}I’m the one who stopped {Nm}‐kun...”
+d139	“{V5604}Oh, is that so?”
+d140	“{V9109}Yes, and he was just listening to my problem.”
+d141	“{V5605}Your problem, {EFe9}Takahashi‐sensei?”
+d143	“{V5606}I see... {W45EoFe9m3}So you’re torn over whether to accept the advisor position.”
+d144	“{V9110}Yes... {W30EoF3m7}So I’m going to listen to the results of Tanaka‐san’s fortune {W30EFe9m3}and decide what to do.”
+d145	“{V5607}Based on the results of a fortune... {W45EcFe7m6}I see.”
+d146	(Yikes... Ayatsuji‐san is definitely irritated.)
+d147	(Knowing her personality... she probably can’t stand someone in a position of responsibility deciding things by fortune‐telling.)
+d148	(At this rate, who knows what she’ll do to me when we’re alone... I need to get on her good side now!)
+d149	“S‐Speaking of which... can you play mahjong, Ayatsuji‐san?”
+d150	“{V5608}Only a little...”
+d151	“Really?! Wow, that’s amazing... You’re good at studying and sports, and you can even play mahjong. That’s Ayatsuji‐san for you!”
+d152	“{V0434}It really is~ {EFe9m3}I’m so jealous...”
+d153	“{V5609}Fufu, {W30Eo}it’s nothing.”
+d154	“{V9111}I’ve only barely learned the rules. {EFe3}When did you learn mahjong, Ayatsuji‐san?”
+d155	“{V5610}I learned from family mahjong.”
+d156	“Eh? With your family?”
+d157	“{V9112}Huh~ {EFe3}Playing mahjong as a family... {Ec}You must have a close family, Ayatsuji‐san.”
+d158	“{V5611}Yes, {Ec}we are.”
+d159	(Ayatsuji‐san playing mahjong with her family? I‐I can’t really believe it...)
+d160	“R‐Really?”
+d161	“{V5612}Yes... {W45EoFe8m4}that’s what I just said, isn’t it?”
+d167	(Eek?!{As0b0} C‐Crap... I got curious and pried way too far.)
+d168	“{V9113}Hey, if you can play mahjong too, Ayatsuji‐san, could you help with the fortune?”
+d169	“{V0435}Ah, {W45EF8}p‐please, I’d really appreciate it!”
+d170	“{V5613}Help? {W30EF4}With the fortune?”
+d171	“{V0436}Well... to do the ‘Tile Record Divination,’ Sensei and I don’t have enough players by ourselves...”
+d172	“So they asked me to join as one of the mahjong players.”
+d173	“{V5614}I see...”
+d176	“{V5615}Geez...”
+d177	“Whoa?!”
+d178	(I‐If she sighs right next to my ear like that, her breath gets in my ear...)
+d180	“{V5616}Getting dragged into a pain in the neck is nothing new for you, {Nm}‐kun, but...”
+d181	“N‐Nothing new? Come on...”
+d183	“{V5617}Could you not drag me into your pain in the neck too?”
+d184	“S‐Sorry...”
+d185	“{LdV5618Mo}Sigh...{McW4Le5} Honestly...”
+d186	“Ooh?!”
+d187	“{V5619}...What’s with you? {W60}I haven’t done anything yet, you know?”
+d188	“W‐Well...”
+d189	“{V5620}What? Spit it out already.”
+d190	“Y‐Your breath on my ear, Ayatsuji‐san... it feels good...”
+d194	“{V5621}Ngh...?!”
+d200	“{V5622}When I’m this angry, {Fm2}you’ve got some nerve...”
+d201	“C‐Calm down, Ayatsuji‐san!”
+d202	“{V0437}W‐What’s wrong, you two?”
+d203	“{V9114}Um... {W30EF6}if you don’t want to, {EFe9m3}you don’t have to force yourself to help.”
+d204	“{V5623}Ah, {W15EFe2m3}no, {Ec}it’s nothing. {EoFe9}There was some dirt on {Nm}‐kun’s shoulder.”
+d205	“Y‐Yeah. Thanks, Ayatsuji‐san.”
+d206	“{V5624}Sure, {W45Eo}don’t mention it.”
+d207	“{V0438}Fufu, {W45Eo}Ayatsuji‐san is so kind. {EFe9}I wish I could be like Ayatsuji‐san.”
+d209	(No, please, Tanaka‐san, stay just the way you are...)
+d210	“{V9115}So... {Nm}‐kun, Ayatsuji‐san, {W30EFe9}would you be willing to help with the fortune?”
+d211	“{V5625}...Yes, understood. {EoFe2}We’ll be glad to help.”
+d212	“Eh?!”
+d213	“{V0439}Really?! {W30Ec}Yaaay~”
+d214	“{V9116}Thank you, Ayatsuji‐san. {W30EFe9}I’m sorry I always ask you for help.”
+d215	“{V5626}Not at all, {EoF9}it happens all the time.”
+d216	“A‐Ahahahaha...”
+d218	“{V5627}...We’re finishing this quickly and going home.”
+d219	“Y‐Yes, ma’am...”
+d222	“{V5628}Well then, Tanaka‐san... {W60Ec}shall we start the fortune right away?”
+d223	“{V0440}Yeah!”
+d224	(A‐Alright! Now that I’m doing this, I won’t lose!)

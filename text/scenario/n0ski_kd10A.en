@@ -1,0 +1,622 @@
+d11	(Alri~ght! It’s Saturday, so that’s it for classes today.)
+d14	(Now I need to hurry and get ready to go! Because today, I’m...)
+d15	(...hosting a curry party!)
+d18	(Okay, let’s hurry and go shopping! Everyone’s skipping lunch and coming hungry, so I need to make the curry fast.)
+d19	(I’ve got the curry roux I traded for when I took the treasure books at home to the recycle shop a week ago...)
+d20	(They had this nostalgic reissue roux, so I traded my treasure books for roux.)
+d21	(Well, I never imagined back then that it would come in handy like this.)
+d22	(I was able to burn the treasure books at school in the incinerator, but there was nowhere to burn them at home...)
+d23	(So in the end, I went to the recycle shop.)
+d24	(Besides the roux, I need to get the vegetables and meat on this shopping trip...)
+d25	(Still, how much am I going to need?)
+d26	(I invited people I’m always causing trouble for or who are always helping me out...)
+d27	(That alone is more than ten people. I’m going to need a lot, aren’t I?)
+d33	“{V9290}W‐Wait! {Nm}‐kun!”
+d35	“Eh?”
+d52	“{V9291Mo}Huff...{McW10Mo} huff...{Mc}”
+d53	“Ah... Kamizaki‐san, what’s the big hurry?”
+d55	“{V9292}I saw you, {Nm}‐kun... rushing out of the classroom...”
+d56	“Did you come after me?”
+d59	“{V9293}Y‐Yeah... {W30EF9}You’re going shopping {W30Fm3}for the party now, right?”
+d60	“Y‐Yeah, I am, but...”
+d62	“{V9294}W‐Well... {EFe9}if it’s okay, {W45EcF8}please let me help too!”
+d63	“Eh?!”
+d65	“{V9295}I‐I really... {EFe8}want this party to be a success too.”
+d66	“I‐I see...”
+d67	“But with your thin arms, Kamizaki‐san, carrying the heavy shopping bags will be tough, you know?”
+d68	“{V9296}I‐{W15EcFm8}I’ll be fine! {EoFe8m7}I’ll do my best!”
+d69	(Kamizaki‐san... her eyes are really serious...)
+d70	“{V9297}I‐Is that... no good?”
+d71	“No, actually, I wanted some help. Could you help me out?”
+d72	“{V9298}Y‐{W30}Yes! {W30Ec}Of course!”
+d73	“Alright, let’s go shopping right away!”
+d75	...And so, Kamizaki‐san and I went shopping.
+d76	Thanks to Kamizaki‐san knowing a lot about cooking, the shopping went smoothly, but...
+d86	“K‐Kamizaki‐san, are you okay?”
+d92	“{LdV9299}Hnngh!! {W45LeEo}I‐I’m fine! I c‐can carry this much {Ec}by myself!”
+d93	(It’s ingredients for more than ten people... It really was an insane amount.)
+d94	(My hands are full too, so I can’t help Kamizaki‐san...)
+d95	“The hilltop park where we’re holding it is just a little farther, so hang in there, Kamizaki‐san!”
+d98	“{LdV9300Mo}Huff...{McW10Mo} huff...{McW45LeEoF8} Y‐Yes!”
+d104	“{V9301}W‐We made it~{Ec}...”
+d105	“Phew~... Good work, Kamizaki‐san. You really saved me.”
+d106	“{V9302}Y‐Yeah... good work{Ec}...”
+d107	(Kamizaki‐san’s palms... they’re bright red from the plastic bag handles digging in...)
+d108	(She really... worked so hard.)
+d110	“{V5726}Ah... good work, {Nm}‐senpai. Everything’s ready over here~”
+d111	“{V5908}G‐Good work~”
+d112	“Oh! Looks like everyone’s already gathering.”
+d113	“{V9303}Ah, you’re right...”
+d114	(Kamizaki‐san worked this hard... I can’t lose either!)
+d115	“Alri~ght! Today, I’m going to make the most delicious curry of my life!”
+d124	/{Ti0}       {Ti2}*Bubble bubble bubble bubble*...
+d125	(Hmm, it’s simmering nicely.)
+d126	“Heeey, Nanasaki.”
+d127	“{V5727}Yes?”
+d130	“The curry’s almost done. Could you taste it for me?”
+d131	“{V5728}Sure, {W30Fm2}okay.”
+d138	“{LdV5729Mo}Fuu...{McW10Mo} fuu...{McW30LeFm6} Nom...”
+d139	“H‐How is it?”
+d142	“{LdV5730}...{Mo}Yes, {W10McW45LeEo}it’s very delicious.”
+d143	“R‐Really?! Thank goodness~ If I got an okay from you, Nanasaki, I can relax.”
+d144	“{V5731}You’re exaggerating. {EFe6}I just gave my honest opinion.”
+d145	“No, but it’s thanks to your help that I was able to make it this delicious, Nanasaki.”
+d146	“{V5732}No, {W30EF3}it’s the result of your effort, Senpai.”
+d147	“{V5733}All I did was watch you cook from beside you.”
+d148	“But without your advice, Nanasaki, who knows what would’ve happened...”
+d149	“I’m sure you’ll make a great wife, Nanasaki.”
+d151	“{V5734}N‐No, not me...”
+d153	“{V5735}Y‐{W30}You looked wonderful cooking too, Senpai, {W45EFe6m4}so I’m sure you’ll be a wonderful husband too...”
+d154	“Hm?”
+d155	“{V5736}N‐Nothing! {W45EFe9m3B0}More importantly, look, {EFe3}if the curry’s done, {Ec}the rice is next.”
+d156	“Ah, y‐yeah, you’re right.”
+d157	“{V5737}Nakata‐san, how’s the mess tin coming along?”
+d158	“{V5909}O‐Okay! I’m just opening the lid now... Ow, hot!”
+d159	“{V5738}Come on, Senpai, {W45EFe9}go help her.”
+d160	“Yeah, I will!”
+d161	“Nakata‐san, are you okay?”
+d162	“{V5910}Nnngh~... hyah!”
+d163	/{Ti0}          *Pop!*
+d164	“Whoa?! T‐That’s a lot of steam!”
+d165	“{V5911}Y‐Yes... but it smells of sweeeet rice.”
+d172	“{V5912}Look, {Nm}‐senpai! {W45EF2}It cooked up so fluffy and glossy.”
+d173	“You’re right... Still, Nakata‐san, it’s amazing that you can cook rice in a mess tin by yourself.”
+d175	“{V5913}Ehehe, {W30Eo}there’s a little trick to opening the lid of the mess tin.”
+d176	“Yeah, yeah! If you don’t know it, you have a hard time.”
+d177	“Well, let’s pour the curry over the fluffy rice you cooked, Nakata‐san.”
+d178	“{V5914}Okay, I’ll leave it to you!”
+d179	“First, the rice... We need to put it on these paper plates I brought.”
+d180	“{V5915}Those plates... are made of paper?”
+d181	“Yup! Paper plates are the only way to go for eating outdoors.”
+d182	“{V5916}I‐{W30}Is that so... {W45EF9}Don’t they tear?”
+d183	“Well, look, even if I pour the curry on like this...”
+d184	“{V5917}Wow... it doesn’t tear.”
+d185	(When she’s impressed so genuinely, even just pouring curry starts to feel kind of fun.)
+d186	“Okay, Nakata‐san! I’m ready, so keep the rice coming!”
+d187	“{V5918}O‐{Ec}Okay!”
+d188	(Alri~ght! Everyone must be tired of waiting by now...)
+d189	(I need to keep pouring curry over the rice Nakata‐san dishes up!)
+d192	“{V5873}Hellooo, {Nn}! {W30Eo}How’s it going?”
+d193	“{V481}Wow~ {Ec}The curry smells so good~”
+d194	“Ah, Kaoru, Tanaka‐san. The rice is just done, and I’ve started dishing it up.”
+d195	“{V5874}Good. {W45EF3}Everyone’s so hungry they’re starting to look like wolves.”
+d196	“{V482}I’m starving too~”
+d197	“Ahahaha, sorry to keep you waiting.”
+d198	“{V5875}If Keiko goes back to everyone now, {EFe8m2}they might gobble her right up, you know?”
+d199	“{V483}Ehhh?! {W45EF9}W‐What do I do...”
+d200	“No need to worry about that! Here, take the plates that are ready and keep carrying them over!”
+d201	“{V5876}Roger! {W45EoFe8}Leave the rest to us!”
+d202	“{V484}O‐Okay, {W30Ec}leave it to us!”
+d203	“Yeah! Especially you, Kaoru, show off all that efficiency you’ve honed at your part‐time job.”
+d204	“{V5877}Okay, Keiko, you serve from the tables in the back! I’ll attack from the front.”
+d205	“{V485}R‐Roger!”
+d208	“Tanaka‐san’s really fired up too~”
+d209	“{LdV5878}Nfufu, {W30LeEoFe8}behold the beautiful teamwork of Keiko and me!”
+d210	“...”
+d211	“{LdV5879}...{Le}”
+d214	“{V5880}Our cu‐rry‐ous teamwork...”
+d215	“You don’t have to say it twice!”
+d220	“{V486}Huh? Kaoru... where were the spoons again?”
+d221	“{V5881}Ah... sorry! {W30EFe9m3}I forgot to give them to you.”
+d224	(What worrying teamwork...)
+d225	“{V487}Ehehehe, {W30Eo}we’re all good now.”
+d226	“{V5882}Yeah! This time for real, {Ec}off you go!”
+d227	“{V488}Kaoru~, take the carrots out of mine~”
+d228	“{V5883}Okay! {W45EFe8}But if you mess up, you’re getting carrots only!”
+d229	“{V489}Ehhhh?! ...Kya! S‐Sorry!”
+d230	“{V5884}Geez... she never stops making me worry.”
+d231	“...That’s your fault.”
+d232	“{V5885}Now then, {W15EFe8}I guess it’s about time I headed to the front lines too.”
+d233	“Yeah, I’m counting on you.”
+d234	“{V5886}Ah... by the way, {W30EF4}why did you decide to throw a curry party?”
+d235	“Eh? Why...”
+d236	“{V5887}You’re paying for everything, right, {Nn}? {W45EFe9}That’s pretty generous.”
+d237	“Ah, well, how do I put it... I wanted to repay everyone, even a little.”
+d238	“{V5888}...Repay?”
+d246	“Just hypothetically...”
+d247	“If I could overwrite a place that has sad memories with happy memories... would I stop feeling sad?”
+d248	“{V5816}Eh... overwrite memories?”
+d249	“{V9304}Ah...”
+d250	“Every time I go to that place, my chest always tightens up and I feel sad...”
+d251	“But since I’ve decided to change myself... even if I go to that place, I want to be able to smile.”
+d252	“{V9420}Nii‐Nii...”
+d253	“{V9305}{Nm}‐kun...”
+d254	“{V5817}Yeah, {W30EFe7}overwriting it with happy memories {EFe3}sounds like a really good idea!”
+d255	“R‐Really?”
+d256	“{V5818}Yes! {W30EFe3}If there’s anything I can do to help, just say the word.”
+d257	“Morishima‐senpai... thank you.”
+d258	“{V9306}I‐I want to help too... {Ec}no, {W45F8m6Eo}please let me help!”
+d259	“K‐Kamizaki‐san?”
+d260	“{V9307}If there’s anything I can do, {W30F9Eo}I want to do it... {W30F8Ec}please!”
+d261	“...Thank you, Kamizaki‐san.”
+d262	“{V9421}Oh, fine~ {Eo}As a special favor, Miya will help too.”
+d263	“Yeah, thanks, Miya!”
+d264	(I’m really lucky... There are people who’ll help this much, for someone like me.)
+d265	“{V5819}Hey, hey, {EFe7}if you want to make happy memories, {EFe3}how about having a party at that place?”
+d266	“A‐A party?”
+d267	“{V5820}Yes! {W30EoEFe7}If we all eat delicious food and talk together, {W15EFe3}I’m sure it’ll become a happy memory!”
+d268	“{V9422}Ah! {W30EF2}If we’re having a party, should Miya grill some steak?!”
+d269	“W‐We definitely don’t have the budget for that...”
+d270	“{V9423}Ehh~! {W45EFe8m6}Onii‐chan, you cheapskate~”
+d271	“{V9308}Even if steak’s not possible, {W30EFe2}having a party sounds fun.”
+d272	(A party outdoors means it’d have to be some kind of dish a big group can eat...)
+d273	(Ah, come to think of it, yesterday I traded the treasure books at home for curry roux at the recycle shop...)
+d274	(That’s it... how about curry? When a big group eats outdoors, curry is the classic!)
+d275	“Just an idea... but how about a curry party?”
+d276	(Ugh... was curry a little iffy?)
+d277	“{V5821}A curry party... {W45EcF3}Yeah, {W45Eo}that sounds super fun!”
+d278	“{V9424}Nishishi, {W45Eo}Miya wants curry too!”
+d279	“{V9309}I get to eat your cooking, {Nm}‐kun... {W30EF3}I‐I think it’s a really great idea too!”
+d280	(Alri~ght! After school this Saturday, it’s a curry party!)
+d281	(Since I’m at it, maybe I’ll invite the people who always help me out too.)
+d284	“...And that’s how it happened.”
+d285	“{V5889}Huh~ {EF2}So that’s how it was.”
+d286	“{LdV9186}Kuuuh~... {W10LeEoFe9m3}I never thought you were trying to overcome a painful past, {Nm}!”
+d287	“Wait, Umehara?! And Rihoko?!”
+d288	“{V5744}I only heard I could eat curry for free, {EFe9m3}so I’m surprised...”
+d289	“No, I explained it to you properly, Rihoko.”
+d290	“{V5745}...H‐{W30EF9}Huh? Did you?!”
+d291	“{V5890}The impact of the curry must have been really strong.”
+d292	“{V9187}It’s a little lonely that you graduated from treasure books... {Eo}{EF1}but as your best friend, {W30EF2}I couldn’t be happier!”
+d293	(I‐I’m glad he’s happy for me, but... please don’t say ‘treasure books’ so loudly!)
+d296	{V5746}/{Ti0}         *Grrrrrrrumble*
+d298	“{V5891}...”
+d299	“{V9188}...”
+d300	“{V5747}S‐Smelling something this good, {Ec}I can’t hold back anymore~!”
+d301	“Ahahaha, I know, right.”
+d304	“{V5892}Here, {W30Ec}sorry for the wait~ {Eo}This is the ‘Slightly Bittersweet Hilltop Curry’~”
+d305	“{V5748}Eh? I‐I get the first one?!”
+d306	“Yeah, I wanted you to be the first to eat it, Rihoko.”
+d307	“{V5749}N‐No way...”
+d308	“Come on, if you don’t eat it soon, it’ll get cold, right?”
+d311	“{V5750}O‐Okay... {EF3}then, thanks for the {Ec}foo~d.”
+d312	“{V9189}Ooh, {W15Fm3}that really looks delicious...”
+d316	“{V5751}Ahfu... {EF4}nom... {W30EoFe7}munch... munch...”
+d317	“{V5752Ld}Mmmmmmmm! {W45LeEoFe4m3}Delicioooous! {W45EFe3}I’ve never had curry like this before!”
+d318	“Really?!”
+d319	“{V5753}This deliciousness is... {EcF2}at least 1.2 million Yums!”
+d320	“That much?! That’s a new record!”
+d321	“{V5754}It has a really deep flavor. {W30Fm3}Hidden behind the aroma of spices rising through your nose, {W15Ec}there’s a soft hint of seafood...”
+d322	“{V9190}Heh... {W30Eo}that’s Sakurai‐san for you. {W45EFe3}Noticing that flavor takes some serious skill, you know?”
+d323	“{V5755}Umehara‐kun?! {W45EF8}What is this flavor...”
+d324	“{V9191}That flavor comes from the secret ingredient I had him use: {EFe3}‘squid guts.’”
+d325	“{V5756}S‐Squid guts?!”
+d326	“Yeah, Umehara went out of his way to bring them from home for this curry.”
+d327	“{V5757}I see~... {EF2}That’s why it has a seafood flavor.”
+d329	“{V5758}Nom... {W30}munch munch... {F3Ld}Nfufufu, {W15Le}it’s really so delicious~{Fm7}”
+d330	(Rihoko really does look so happy when she eats...)
+d331	(Just watching her makes me feel happy too...)
+d332	“{V9192}...”
+d333	“{V9193}Hey, {Nm}... Sakurai‐san isn’t coming back from the land of curry.”
+d334	“H‐Hey! Rihoko?!”
+d335	(Don’t tell me... it’s so delicious she’s spaced out?!)
+d337	“{V5893}Geez, she’s hopeless... {Fm3}Come on, let’s get you back to your seat.”
+d338	“{LdV5759}...Nfufu♪ {Le}Curry curry curry~♪”
+d343	“{V9194}Heh... {Eo}those squid guts sure are sinful.”
+d344	“Yeah, they sure are.”
+d345	???
+d346	“{V9260}Hmm... it’s definitely delicious, but it’s not spicy enough.”
+d347	“Ah, Kanae‐san.”
+d348	“{V9261}Oh, {EF3}you’re here too, Umehara‐kun.”
+d349	“{V9195}What, Kanae‐san, you’re into spicy food?”
+d350	“{V9262}Not exactly, {Fm3}it just feels like it’s missing something.”
+d351	“Actually, I kept the spice level mild on purpose so people could add more afterward.”
+d352	“{V9263}Huh~, {W30EF3}you really thought it through.”
+d353	“Umehara, could you add some heat to Kanae‐san’s curry?”
+d354	“{V9196}You got it! I’ve already got it ready!”
+d355	“{V9264}Oh, {W15EF3}you’re quick.”
+d356	“{V9197}Here you go! {EoEFe3}Put this in your curry and...”
+d357	“{V9265}Wait a sec!!”
+d358	“{V9198}Oh, {W30EF3}what’s up?”
+d359	“{V9266}Umehara‐kun... what is that you’re about to put in my curry?”
+d360	“{V9199}Hm? {EF3}Wasabi.”
+d361	“Wasabi?! What the heck are you doing?!”
+d362	“{V9200}What are you talking about, {EFe8}Boss, you’re the one who told me to add heat, right?”
+d363	“Nobody said wasabi!”
+d366	“{V9267}Ahaha, never mind, I’m good... {EcFe3}thanks!”
+d368	“{V9201}Ah?! Wait, Kanae‐san! Wasabi goes with squid!”
+d369	(No, Umehara... It does have squid guts in it, but it’s still curry, you know?)
+d371	“{V9175}Heh... {Eo}as I thought.”
+d372	“Ah, Hiba‐senpai. You ate the curry.”
+d373	“{V9176}Yes, {W15EF1}the one I got from that fortune‐teller...”
+d374	“Fortune‐teller? Ah, you mean Tanaka‐san.”
+d375	“{V9177}I was curious about the secret ingredient and came to see, {EoF3}and it was squid after all...”
+d376	“Y‐Yes...”
+d377	“Still, it’s amazing that you noticed the squid guts just from the taste...”
+d378	“{V9178}Heh... {Eo}squid and I go way back.”
+d379	“Sorry?”
+d380	“{V9179}Since before the Common Era... there has been magic that uses squid innards.”
+d381	“T‐There was magic like that?!”
+d382	(More importantly, how does Senpai know that?!)
+d383	“{V9180}Yes, {W30EoF3}and using that magic, your body becomes transparent, just like a squid.”
+d384	“Ehh?! I‐It has that effect...”
+d385	(Wait a minute... Then if I used the leftover squid guts, couldn’t I use that magic?!)
+d386	(No! I’m being reborn! I can’t think about things like this...)
+d387	(B‐But... if I could make my body transparent, I could do all kinds of things...)
+d388	(Instead of sneaking around when I peek at the pool, couldn’t I stand proudly by the poolside and gaze all I want?!)
+d389	(No, wait... What if my body turned transparent and I couldn’t change back?)
+d390	(Even if I’m sitting properly at my desk at school, wouldn’t I get marked absent?!)
+d391	“{V9181}Heh... {W10Eo}what are you so troubled about?”
+d392	“J‐Just hypothetically... is there a way to undo that magic?”
+d393	“{V9182}If it comes to that, {W45Eo}I’ll undo the magic for you, so don’t worry!”
+d394	“Yuzuki‐senpai?!”
+d395	“{V9183}Hey, {Nm}. {W30Eo}We’re having a good time.”
+d396	“G‐Glad to hear it.”
+d397	“{V9184}The moment Manaka took one bite of curry, she suddenly ran off somewhere. It surprised me.”
+d398	“{V9182}...{Ec}I merely set out in search of the truth.”
+d399	“Ahahahaha... I see...”
+d400	“{V9185}Still, making curry that satisfies us {Ec}is quite something.”
+d401	“{V9183}...Worthy of praise.”
+d402	“N‐No... It’s because everyone helped me.”
+d403	“{V9186}Hah! {W30EFe9}What are you being so modest for?”
+d404	“{V9187}It’s the same as tea ceremony... {EoEF2}You poured lots of love into this curry, right? {W30}Then of course it’s delicious.”
+d405	“Yuzuki‐senpai...”
+d406	“{V9184}Heh... {W10Eo}she’s not president for nothing.”
+d407	(That’s right... These two are really good to me, even though I’m not even in the Tea Ceremony Club...)
+d408	(Well, I can’t say I don’t feel like they work me to the bone in exchange, though...)
+d409	“Ah... so, Yuzuki‐senpai, how would you undo the magic?”
+d410	“{V9188}Huh? {W30EF2}That’s easy.”
+d411	“{V9189}Magic like that comes undone in one shot if you kick ’em in the ass from behind.”
+d412	“{V9185}Heh... {W10EoFm3}her signature kick.”
+d413	“A‐Ahahahaha... I’ll pass.”
+d414	“{V9170}Fufu, {W30Eo}looks like you’re having fun.”
+d415	“Ah, Takahashi‐sensei.”
+d416	“{V9186}Hm...”
+d417	“{V9190}H‐{Ec}Hey, {W20Eo}Maya‐chan...”
+d418	“{V9171}Hey~, what’s with that lukewarm reaction? {Fm9}You could welcome me a little more...”
+d419	“{V9172}Ah... {W30EFe9}I‐{W15Fm3Sp}I’m not drunk today!”
+d420	“{V9191}G‐{W30EcEF2}Glad to hear it.”
+d421	(...N‐Not drunk?)
+d422	“{V9192}Well, {Nm}, {Ec}we’re heading back to our seats!”
+d423	“Eh? Ah, okay!”
+d424	“{V9173}Ah... {EFe9}hey?!”
+d425	“{V9187}Namaste~”
+d427	“They left...”
+d428	“{V9174}Honestly... {Ec}how rude.”
+d429	(Yuzuki‐senpai and Hiba‐senpai running away... What on earth did Sensei do to them?)
+d430	“{V9175}Still... {EFe9}I’m surprised by how many people you know, {Nm}‐kun. {W45EF2}You really gathered quite a group.”
+d431	“{V9176}Everyone looks like they’re having a great time too, {EcFm7}so all your hard work getting the party ready paid off.”
+d432	“N‐No... it’s thanks to you going along with my crazy request, Takahashi‐sensei.”
+d433	“{V9177}I didn’t do anything that special.”
+d434	“T‐That’s not true! You even called it a moral education field lesson to get permission to use the park.”
+d435	“{V9178}Once I heard the circumstances, I couldn’t say no. {EFe6}I do... sort of know {Ec}the pain of heartbreak.”
+d436	“Takahashi‐sensei...”
+d437	“{V9179}But... good memories and bad memories {EFe9}both become equal pages in your life someday. {EFe3}Don’t forget that, okay?”
+d438	“Equal pages...”
+d439	“{V9180}Advice from someone further along in life{EcF3}, so to speak. {W45Eo}Doesn’t that sound a little more like a moral education lesson?”
+d440	“Ahahahaha, it does.”
+d441	“{V9181}Fufu, {W30Eo}now if anyone says anything, I’m sure it’ll be fine.”
+d444	“{V5766}Ah, Takahashi‐sensei. {EF3}There you are.”
+d445	“{V9182}Oh, Ayatsuji‐san.”
+d446	“{V5767}Takahashi‐sensei... may I have a moment?”
+d447	“{V9183}Yes, {W30Eo}I’ll be right there.”
+d448	“{V9184}Well then, {Nm}‐kun, {W30Eo}make sure you clean up properly.”
+d449	“Yes!”
+d450	(We were really only able to hold this curry party thanks to Sensei...)
+d451	(Thank you, Takahashi‐sensei.)
+d452	“{V9185}...Ehh?! I can have such good sake?”
+d453	“{V5768}Yes, I brought it for you to enjoy, Takahashi‐sensei.”
+d454	“{V9186}B‐But even salted squid...”
+d455	“{V5769}When I told my father how much you always help me, he told me to bring it...”
+d456	“{V9187}If anything, I’m the one you’re always helping...”
+d457	“{V5770}That’s not true.”
+d458	“{V9188}R‐Really? Then... I’ll gratefully accept!”
+d459	“{V5771}Yes, please do.”
+d460	(...)
+d461	(What is this? This uncomfortable feeling like I just witnessed a backroom deal...)
+d462	“{V5772}Thanks for inviting me to the party today, {Nm}‐kun.”
+d463	“Ah... Ayatsuji‐san.”
+d464	“H‐Hey, that sake just now... was it really from your father?”
+d465	“{V5773}The curry was really delicious too.”
+d466	“R‐Really?! Glad to hear it.”
+d467	(L‐Let sleeping gods lie, as they say... Better not to ask any more.)
+d468	(And after hearing her conversation with Sensei, Ayatsuji‐san’s compliments are kind of scary.)
+d469	“{V5774}Yes, {W30EFe5}and this might be the first time I’ve ever eaten {EFe3m2}food made by a classmate...”
+d470	“{V5775}{Nm}‐kun... you might have a surprising knack for cooking.”
+d471	“Y‐You think so?”
+d472	“{V5776}And the {Nm}‐kun of right now is...”
+d473	“{V5822}H‐Help meee!”
+d474	“{V5777}Eh?”
+d477	“M‐Morishima‐senpai?!”
+d478	“{V5823}Please hide me!”
+d479	“{V5778}Wha... {EF9}what on earth is going on?”
+d480	“{V1039}Hey, Haruka! You’re not getting away!”
+d481	“T‐Tsukahara‐senpai?!”
+d482	“{V5824}Ahn! {W30Eo}Please, Ayatsuji‐san, {W30}chase Hibiki‐chan away!”
+d483	“{V5779}P‐Please don’t pull on my uniform.”
+d484	“{V1040}I’m sorry... I’ll give her a proper scolding later.”
+d485	“{V5825}I‐{W15Ec}I didn’t do anything wrong!”
+d486	“What on earth happened?”
+d487	“{V1041}Haruka snuck a bite of the potatoes I was steaming over here.”
+d488	“{V5826}I‐I’ve been framed! {W30Ec}Framed! {W30Eo}Someone’s trying to set me up!”
+d489	“{V5780}Huh? Morishima‐senpai, {W15EFe9}there’s something on your mouth...”
+d490	“{V5827}Eh... my mouth?”
+d491	“{V1042}You should’ve wiped the butter off your mouth before making excuses.”
+d493	“{V5828}*Lick*...”
+d494	“{V5829}There, now the evidence is gone!”
+d495	“Senpai... you just admitted it was evidence.”
+d496	“{V5830}Ah?! {W30EFe9}Darn it, {W30Fm8}it was a trap!”
+d497	“{LdV5781Mo}Sigh...{McW15LeEo} Wouldn’t it be better for you to just give up?”
+d498	“{V5831}Uuu... n‐{Ec}no fair...”
+d499	“Why did you sneak a bite in the first place?”
+d500	“{V5832}Obviously... {EFe8}if there are freshly steamed potatoes right in front of you, {Fm8}of course you put butter on them and eat them!”
+d501	“{V1043}Sigh...”
+d502	“O‐Of course, huh...”
+d503	“{V5782}Speaking of which... {EFe1}why weren’t the potatoes simmered with the curry?”
+d504	“{V1044}Ah, Nanasaki told me not to.”
+d505	“{V5833}Eh? Ai‐chan did?”
+d506	“{V1045}Yes, {W30EFe3}she said when you put potatoes in curry, it’s definitely more delicious to add them at the end.”
+d507	“{V5783}Is that so...”
+d508	(Come to think of it... she gave me all kinds of advice too. Maybe Nanasaki is particular about curry.)
+d509	“{V1046}Well, {W15}I think it’s delicious either way, but...”
+d510	“But for Nanasaki to voice her opinion to you, Tsukahara‐senpai, it must be a big deal.”
+d511	“{V1047}I guess it’s something she’s particular about, {EFe6}but her stubbornness worries me {Ec}a little.”
+d512	“Yeah...”
+d513	“{V5784}I see... {W10Eo}even a single potato in curry {W30}has that much care put into it...”
+d514	“{V5785}With lots of people’s help, {EFe2}you made curry that delicious.”
+d515	“Ahahahaha, that’s actually right.”
+d516	“{V1048}Well then, I’ll go add the steamed potatoes to everyone’s curry.”
+d517	“Ah, thanks so much.”
+d518	“{V5786}Um... {Fm2}may I help too?”
+d519	“Eh?! A‐Ayatsuji‐san?”
+d520	“{V5787}Yes, {W45Eo}hearing all that just now... I kind of felt like helping.”
+d521	(Helping with this party doesn’t benefit Ayatsuji‐san at all, does it?)
+d522	(She always said she wouldn’t help with anything that didn’t benefit her...)
+d523	“{V1049}Then... could I ask you to?”
+d524	“{V5788}Yes! {Ec}I’ll be glad to.”
+d525	“{V5834}If Hibiki really insists, {EFe3}I could help too~”
+d526	“{V1050}You snuck a bite, Haruka, so of course you’re helping.”
+d527	“{V5835}Ehh?! {W45EF9}N‐No fair~”
+d528	(Morishima‐senpai and Tsukahara‐senpai are the same as always, but Ayatsuji‐san... might have changed a little.)
+d529	(Yeah, I’m sure of it...)
+d530	“{V278}Hey, Nice Guy! Is seconds of this curry {F2Ec}OK?”
+d531	“Ah, of course, Mike‐san.”
+d532	“{V279}Ohh! {EcF2}Good job! {EoF3}This curry is very delicious!”
+d533	“Thank you very much!”
+d534	“{V280}A curry this delicious, me wants to eat every day{EcF2}!”
+d535	“N‐No way...”
+d537	“{V281}Next time, will you come to my room and cook only for me?”
+d538	“...Sorry?”
+d540	“{V282}The two of us eating curry alone, {W30EFe3}the heart! {W30EcF8}The body! {W30EoFe3m2}All hot!”
+d541	“Ehh?!”
+d542	(W‐What’s going on?! We were only talking about curry, so why is he breathing so hard?!)
+d543	“H‐How’s the darts bar doing?! Have you gotten more mahjong customers?!”
+d544	“{V283}What?! {W45EF6}Mahjong? {W45Ec}Ohh...”
+d545	(T‐Thank goodness... He managed to calm down... or rather, isn’t he depressed now?)
+d546	“{V284}Lately, the master’s face is very dangerous.”
+d547	“Y‐Yeah, I guess... You don’t get many customers who come in groups of four.”
+d548	“{V285}Ohh, that worry is no problem. At times like that, {EcF2}it’s my brothers’ turn!”
+d549	“Eh? Brothers?”
+d550	“{V286}Come ooooon! {EcFe8m3}Brothers!!”
+d556	“Pfft?!”
+d557	“{V208}I‐It’s been a while, squid.”
+d558	“{Mo}...{Mc}...{Mo}...!{Mc}”
+d559	“W‐Why are you two with Mike‐san?!”
+d560	“{V209}F‐First, calm down, squid.”
+d561	“............{Mo}!!{Mc}”
+d562	“Ah... s‐sorry.”
+d563	(I‐I never thought I’d meet these two again like this...)
+d564	“{V210}In the end, busting Inago Mask {W30Ec}down to zero {Eo}was where it all went wrong, squid...”
+d565	“............”
+d566	“{V211}After we left Kibito Land, {W45Ec}the world was harsh to us, squid...”
+d567	“{Mo}...{Mc}...{Mo}!!{Mc}”
+d568	“Eh? You spent your days being chased around by stray dogs and drunks?!”
+d569	(I can’t believe they’ve been living like that since then...)
+d570	“{V212}We were sleeping in a back alley we’d fled into when this brother picked us up, squid.”
+d571	“Ah...”
+d572	“{V287}Fuffu~ {EoF3m2}Me cannot leave lost little kittens alone~”
+d573	“.........{Mo}...!{Mc} {W15}...{Mo}...!{Mc}”
+d574	“Ah... and after that, Mike‐san introduced you and you got hired at the darts bar.”
+d575	“{V288}Yes! {EoF3}When we are short for mahjong, these two play.”
+d576	“So that’s what happened...”
+d577	“{V289}Hey, {Fm7}is it OK for {Fm3}my brothers to eat this curry too?”
+d578	“Y‐Yes, of course...”
+d579	“{V290}Ohh! {W30Fm2}That’s the nice guy! {EcF3}Me fell in love all over again!”
+d580	“N‐No, that’s... hm?”
+d581	(Huh? Come to think of it, this curry has squid guts in it... Is it okay to feed it to them?)
+d582	(Squid Man obviously, but I think cats get indigestion if they eat squid...)
+d583	“{V213}Heh heh heh, {W30}smells good, squid! Now, how does it taste...”
+d584	“Ah! Wait a...”
+d585	“{V214}Mmm! {W45Eo}This is delicious, squid! What a squid‐sational taste!”
+d586	(C‐Crap... He ate it before I could warn him!)
+d587	“{V291}It’s a very delicious taste.”
+d588	“{V215}Yeah! And somehow it agrees with my body so well, squid!”
+d589	(Of course it agrees with you more than anyone! Ahh... did I just do something terrible?)
+d594	“...!!”
+d595	“{V216}Squid?! Hey! Don’t steal other people’s curry, squid!”
+d596	(Ahh?! While I was worrying, even Kibinyan...)
+d597	“{V217}Y‐You can’t eat any more! Give me back my curry already, squid!”
+d598	“............!”
+d599	“{V218}Y‐You thieving cat! Get back here, squid!”
+d600	“{V292}Wooow...”
+d601	“...T‐They left.”
+d602	(They must have been really starving after getting kicked out of Kibito Land...)
+d603	“{V293}Can’t even eat lunch in peace, {Ec}such troublesome brothers.”
+d604	“A‐Ahahaha... Yeah.”
+d605	(F‐For now they seemed okay, but all I can do is pray for their safety...)
+d606	(I hope they don’t collapse somewhere...)
+d607	“{V294}Well then, me will go back to my seat and eat more curry.”
+d608	“{V295}If you want to play darts or mahjong, come to the bar anytime.”
+d609	“Y‐Yes, thank you.”
+d611	(Mike‐san... he’s not just cheerful, he’s good at looking after people too.)
+d612	(But... why do I absolutely never want to be alone with him?)
+d613	“Hm? Rihoko, what’s up? Shoving your plate at me without a word...”
+d614	“{V5760}...”
+d615	“Ah, y‐you want seconds. Hup... Is this enough?”
+d616	(R‐Rihoko must really love this curry...)
+d617	“{V9268}Eh?! Sakurai, you already got seconds?!”
+d618	“{V5761}M‐Mike‐san got seconds before me!”
+d619	“{V5894}Sakurai‐san, so that’s why you sat still until Mike‐san got seconds...”
+d620	“{V5762}T‐That’s not it~”
+d621	“{V9269}Ahaha! Sakurai, you’re too funny!”
+d622	“{V5739}Fufu, everyone else, please have seconds too.”
+d623	“{V5919}P‐Please have seconds.”
+d624	(...Yeah, everyone’s having fun. I’m really glad I threw this party.)
+d625	(I did something this worthwhile... The treasure collection I sold won’t be mad at me, right?)
+d626	(Huh? Come to think of it, that girl... Kamizaki‐san isn’t here?)
+d627	(Where on earth did she go? She worked harder than anyone getting the curry ready...)
+d630	({V9310}...This is right, isn’t it.)
+d631	({V9311}Even though these are the mahjong tiles {Nm}‐kun gave me...)
+d632	({V9312}Just like {Nm}‐kun changed... just like Miya‐chan told me... it’s about time I changed too.)
+d633	({V9313}I can’t just keep depending on {Nm}‐kun like I always have. So these tiles too...)
+d634	/{Ti0}     {Ti2}*Scoop*... *scoop*... *scoop*...
+d635	({V9314}I’ll bury them in the grass of this park... until the time comes when they’re needed again.)
+d636	/{Ti0}        {Ti2}*Pat pat pat*...
+d637	({V9315}I’m sorry. They were the first present {Nm}‐kun ever gave me...)
+d638	({V9316}Phew... They’re buried nice and neat.)
+d640	({V9317}When will these tiles be used next, I wonder...)
+d641	({V9318}Next time {Nm}‐kun is feeling down, {Fm3}I can dig these tiles up and play with him until morning.)
+d642	({V9319}And then it’d be nice if Miya‐chan... {W60Eh}and everyone else could play too.)
+d643	({V9320}...)
+d644	({V9321}Together with everyone else... huh. {W30EFe6}I can’t believe I’m thinking something like that...)
+d646	“{V9322}*Sniff*... {W60EhFm3}Ahh... {W30}what have I {W30}been doing all this time?”
+d647	({V9323}Really... {W30}what have I been doing...)
+d649	“{V9324}Uuu... *sniff*... {Ld}uuu...{Le}”
+d650	({V9325}If I show everyone this crying face... {W45Fm3}it’ll make the curry they’re eating taste bad.)
+d651	({V9326}Everyone’s making happy memories, {W30EcFe6}so I can’t ruin it...)
+d652	({V9327}I’m sorry to {Nm}‐kun and everyone, but {Ec}I’ll sneak home now...)
+d654	“{V9425}...”
+d655	“{V9328}M‐Miya‐chan...”
+d657	“{LdV9426}...{Le}”
+d658	“{V9329}...S‐Sorry. {W45EoF9}I’m... like this, so {EcFe2m9}I’ll head home first.”
+d662	“{V9427}Here...”
+d663	“{V9330}...Eh? W‐What’s this plastic bag?”
+d664	“{V9428}Here!”
+d666	“{V9331}Can I have it?”
+d668	“{V9429}...”
+d669	“{V9332}Eh, this smell... could it be...”
+d670	“{V9333}Fufu... {W15}when did you make a curry lunch box? And a takeout one, at that...”
+d671	“{V9334}*Sniff*... {Eo}It smells delicious. {W60Eh}But maybe it’s a little too spicy? {W60}Because {Ec}it’s making my eyes sting so much...”
+d672	“...I see, so Kamizaki‐san went home early.”
+d673	“{V9430}...Yeah.”
+d674	“{V9431}But Risa‐chan said, ‘Please invite me again.’”
+d675	“I see...”
+d676	(It didn’t work out this time, but next time I hope we can take our time and talk...)
+d677	(Next time... I need to make it the kind of party Kamizaki‐san can join with a smile too...)
+d678	“{V9432}Huh? Come to think of it... are you done cleaning up already?”
+d679	“Yeah, everything’s all cleaned up.”
+d680	“{V9433}Ooh! {W45EFe8}Not bad~, Nii‐Nii.”
+d681	“Cleaning up is part of cooking, after all. More importantly, Miya, how was the curry?”
+d682	“{V9434}Ah, {W15EF3}it was the most delicious thing you’ve ever {EF2}made, Nii‐Nii!”
+d683	“Really?! Better than the fried rice?”
+d684	“{V9435}Yup!”
+d685	“I see, that’s great... It was worth putting my all into it.”
+d686	“{V9436}Yup, {W10Fm2}make it at home too!”
+d687	“Sure, I can make it, but... I don’t think it’ll be as delicious as today.”
+d688	“{V9437}Fweh? Why?”
+d689	“Well, they say food tastes better the more people you eat with, right?”
+d690	“With just the two of us at home, I think it’d feel a little lacking.”
+d691	“{V9438}Ah...”
+d692	“I want to have a party like today again sometime.”
+d693	“{V9439}Yeah... {W45EF3}we definitely have to do it {Ec}again!”
+d694	“{V9440}Then for the next party... {W30EFe3}Myaa will do the cooking!”
+d695	“No, please spare me that.”
+d696	“{V9441}Whaaa?! {W30EFe8m6}Why not?!”
+d697	(If Miya cooked, it would ruin the whole party...)
+d698	“{V5740}Ah, Miya‐chan, {EFe9}there you are.”
+d699	“{V5920}W‐We’ve been looking for you everywhere.”
+d701	“{V9442}Sorry, sorry, I had something to take care of...”
+d702	“Did you two need something from Miya?”
+d703	“{V5741}Yes, Nakata‐san and I were saying we wanted some dessert...”
+d704	“{V5921}Do you want to come eat with us, Miya‐chan?”
+d705	“{V9443}Dessert?! {W45EcF3}I’m in, I’m in~! ...{EoF4}Wait, {W30EF9}is it okay if Miya goes?”
+d706	“Yeah, everything’s cleaned up, so go ahead.”
+d707	“{V9444}Yay!”
+d708	“{V5742}So, {EF3}where should we go to eat?”
+d709	“{V5922}From here... {Ec}hmm.”
+d710	“{V5763}Dessert...”
+d712	“{LdV5895}Nfu, {W15Le}hey, you young’uns! How about my family restaurant?”
+d713	“{V5743}You mean the family restaurant in front of the station?”
+d714	“{V9445}Ah, {W10Fm3}I’ve always wanted to try the parfait there~!”
+d716	“{V5836}Then it’s decided! Come on, {W10Ec}everyone, let’s go!”
+d720	“{V1051}Sigh... {W60Eo}the third‐year is the most restless one. Wait a minute, Haruka!”
+d721	“{V9202}What’s this, what’s this, overtime at the family restaurant next?”
+d722	“{V9270}Come on, Umehara‐kun, {EFe8}we’re going too!”
+d723	(H‐Huh? Everyone left all at once...)
+d724	“{V296}Help me! Pleeease help!!”
+d725	“Eh?!”
+d726	“{V9189}He~y, {Nm}‐ku~n? Where’d everybody go~?”
+d727	“T‐Takahashi‐sensei?!”
+d728	(W‐Why is she drunk?! I didn’t provide any alcohol!)
+d729	(Ah... that’s right! Ayatsuji‐san gave her sake... Don’t tell me she drank it...)
+d730	“{V297}This lady won’t {Ec}let me go!”
+d731	“{V9190}But~ drinking with two people is more {EcF3}fun than drinking alone~”
+d732	“{V298}Me is not having fun!”
+d733	“{V9191}Now, now, {W30EFe3}Mike‐san, if you drink a little more, {Ec}you’ll start having fun!”
+d734	“{V299}Me has English conversation lessons after this...”
+d744	“{V300}Nooooooooooooooo!!”
+d745	(I‐I see... I think I understand why Yuzuki‐senpai and Hiba‐senpai are afraid of a drunk Takahashi‐sensei.)
+d746	(Speaking of which, where did Yuzuki‐senpai and Hiba‐senpai go?)
+d749	“{V9193}After we graduate... {Ec}what club should we join next?”
+d750	“{V9188}...A tough question.”
+d751	“{V9194}Today’s curry was good, {W15EFe2}so a Curry Club might not be bad.”
+d752	“{V9189}Indeed... {Eo}but {W30EF3}a sports club is hard to pass up.”
+d753	“{V9195}No, {W15Fm2}a sports club is definitely out.”
+d754	(Looks like they’re seriously discussing something on their way home...)
+d755	(Well, I can thank them for coming today when I see them at school...)
+d756	(Huh? Wait, does that mean... I’m all alone?)
+d757	(S‐Sure, the cleanup’s done, but who’s going to carry all this trash and the pots?!)
+d758	(I have to carry all this by myself?! N‐No way...)
+d759	“{V490}...Huh? Where is everyone?”
+d760	“...Eh?”
+d761	“They just headed to the family restaurant...”
+d762	“{V491}Ehhhh?! {W15EF9Sd}No way... D‐Don’t leave me behind, Kaoruuu!”
+d763	(Well, let’s get back to cleaning up.)
+d764	(Boo hoo hoo... I never thought it would end up like this at the very end.)
+d765	(Uuu... this is really heavy. Can I even make it home carrying all this?)
+d766	“{V5789}Oh, looks rough, {Nm}‐kun.”
+d767	“Huh?”
+d768	“A‐Ayatsuji‐san?!”
+d769	“{V5790}Carrying all that by yourself {Ec}is impressive.”
+d770	“You stayed behind...”
+d771	“{V5791}No particular reason.”
+d772	(Don’t tell me Ayatsuji‐san... is going to help me carry this stuff?)
+d773	“{V5792}Well then, I’ll head home first.”
+d774	“Ehh?! N‐No way...”
+d775	“{V5793}Sigh... {W60Eo}what’s with that pathetic face?”
+d776	“B‐But...”
+d777	“{V5794}You decided to work hard without relying on anything... {W30EcFm2}right?”
+d778	“{V5795}The {Nm}‐kun of right now... can do anything on his own, can’t he?”
+d779	“W‐Well...”
+d780	(That’s right... I decided to change! I even got rid of my treasure books for it...)
+d781	“Yeah, of course! I’ve decided to be reborn, after all!”
+d782	“{V5796}Fufu, {W60Fm3}I see... {EoFe3}well then, I’ll be going.”
+d783	“Thanks for today, Ayatsuji‐san!”
+d784	“{V5797}...The curry was really delicious.”
+d785	“Y‐Yeah!”
+d788	The smile Ayatsuji‐san showed me as we parted... Seeing that smile, I felt once again that I’d achieved what I set out to do today.
+d789	The hilltop park, a place with a sad memory... There was now a new, happy memory there.
+d790	Savoring that brand‐new memory, I thought about the mahjong tiles that started all this.
+d791	The mahjong tiles Umehara happened to bring that day... Thinking back on it now, I feel like it wasn’t a coincidence.
+d792	I just can’t believe I’m overthinking it. Because getting those mahjong tiles really led to so many things...
+d793	Being able to graduate from my sad memory was one of them, but it also gave us the chance to make so many wonderful memories together.
+d794	From the bottom of my heart, I really think... someone put them in a bottle and set them adrift so that they’d end up in our hands.
+d795	And now the mahjong tiles have left our hands and fallen into a quiet sleep...
+d796	I’m sure they’ll make all kinds of memories with their new owner...
+d797	What kind of person will find them, and what kind of mahjong will they play...
+d801	As I thought about that in the darkness, snow that had started falling at some point wet my cheeks.
+d802	The sky, now quietly letting the snow fall, told us that this year was coming to an end.
+d805	The year is coming to an end... But we’ll never forget this winter as long as we live.
+d806	No matter how old we get, whenever we look back on the memories of this winter, we’ll remember the precious people we spent it with.
+d807	That’s what I think...
+d808	...And so, the curry party came to a safe end.

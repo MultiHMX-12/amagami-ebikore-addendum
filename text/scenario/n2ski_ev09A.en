@@ -1,0 +1,103 @@
+d10	“Phew...”
+d13	(When I need a change of pace, getting out of the classroom really is the way to go.)
+d14	(The warm sunlight feels so nice... I just want to take a nap right here.)
+d15	Boy A
+d17	“Ah, just put that lumber next to the fountain or something.”
+d18	Boy B
+d19	“You got it~!”
+d20	Girl A
+d21	“Hey, hey, let’s put some decorations over here too on the big day!”
+d22	Girl B
+d23	“Agreed! Then over here, we can...”
+d34	(There’s a bunch of people gathered around the fountain. What are they doing?)
+d35	???
+d36	“{V5400}Whatcha do~ing?”
+d37	“Eh?”
+d51	“Oh, Rihoko.”
+d52	“{V5401}Might I share this table with you?”
+d53	“Why, certainly.”
+d54	“{V5402Ec}Ehehe, thanks~”
+d56	“{V5403}Mmm~... {W150}The sunshine feels so nice. {W45}I just want to take a nap right here.”
+d57	“Ahahaha, I knew you’d think so too.”
+d58	“{V5404}I was just going to buy some cocoa and go right back, but coming to the terrace to talk to you was the right call, {Nn}.”
+d59	“You really love cocoa, don’t you, Rihoko?”
+d60	“{V5405}Well~, {W30}it’s sweet and yummy. {W30}What were you doing here, {Nn}?”
+d61	“As you can see, I was just sunbathing for a change of pace.”
+d62	“{V5406}Fufu, {W15}I see.”
+d63	“Ah... Speaking of which, people have been gathering around the fountain for a while now. Do you know anything about it, Rihoko?”
+d64	“{V5407}Hm? The fountain?”
+d65	“Yeah, it looks like they’ve been getting something ready...”
+d66	“{V5408}Ahh, {W15}they’re getting ready for the Founder’s Festival.”
+d67	“The Founder’s Festival... I see, so that’s what it is.”
+d68	“{V5409}Christmas is almost here, after all~ The preparations are in the final stretch.”
+d69	“Oh right, it’s already that time of year, huh.”
+d71	“Speaking of Christmas, when we were kids, you came over and had cake with us at my house, remember?”
+d72	“{V5410EFe4}Yeah! {W30EF3}I remember, I remember. {W30EcF3}That takes me back~”
+d73	“The three of us, you, me, and Miya, fought over the sugar decoration on top of the cake.”
+d74	“{V5411EoFe9}It was a sugar Santa, right? {W30}It was sooo cute~”
+d75	“Its head came off while we were fighting over it, and Miya bawled her eyes out.”
+d76	“{V5412Ec}Ahahaha... {W30Eo}That’s right.”
+d78	“{V5413}Come to think of it, {Nn}, you didn’t come to the Founder’s Festival last year, did you?”
+d79	“Yeah, last year I was at a friend’s house with Umehara and the others, going wild.”
+d80	“{V5414EFe9}I see, {W15}no wonder I didn’t see you.”
+d81	“Did you go to the Founder’s Festival, Rihoko?”
+d82	“{V5415EF3}Well, I was helping out with the Tea Ceremony Club’s booth.”
+d83	“Huh~ So that’s what you were doing.”
+d84	“{V5416EFe9}We don’t really celebrate together anymore lately, huh.”
+d85	“That’s true... Not last year, and I think we spent Christmas two years ago apart too.”
+d86	“{V5417}T‐Two years ago, {W30}that was...”
+d87	“Ah...”
+d88	“{V5418Ld}...{Le}”
+d89	(That’s right... Two years ago on Christmas, I was at the hilltop park...)
+d90	(And then...)
+d91	“...”
+d92	“{V5419LdEh}...{Le}”
+d93	“{V5420}U‐{W15}Um, hey, {Nn}!”
+d94	“Hm? W‐What’s wrong?”
+d95	“{V5421EFe7m3}About Christmas two years ago... {W45EFe9}Is it okay if I ask about it?”
+d96	“Eh?! W‐Why all of a sudden...”
+d97	“{V5422EFe9m7}The truth is, {W15}it’s been on my mind this whole time.”
+d98	“{V5423EF7}But {W30}whenever I remembered how down you looked two years ago, {Nn}, I just couldn’t bring myself to ask{Ec}...”
+d99	“{V5424EoFe9m7}Until a little while ago, {W30}you never brought up Christmas yourself, {Nn}. Right?”
+d100	“I‐Is that so?”
+d101	“{V5425Fm3}Yeah. {W45}But lately, you’ve slowly started talking about Christmas again, like you did just now...”
+d102	“{V5426EF9}I‐I won’t force you, but... {W45EcFe9m3}if it’s okay, could you tell me about it?”
+d103	“Rihoko...”
+d105	(I‐It’s true that I never told Rihoko anything about what happened two years ago, but...)
+d106	(Why is Rihoko so worried about it? It wouldn’t be strange if she’d forgotten all about it by now...)
+d107	“{V5427}Um... {W45}I’ve always wanted to ask. {W90}Two years ago, on Christmas...”
+d108	“Y‐Yeah?”
+d109	“{V5428Fm3}Did she not like {W30}the present I picked out?”
+d110	“...Eh?”
+d111	“{V5429Ec}O‐Of course, I did my best to pick it out back then, in my own way...”
+d112	“{V5430EoFe9m6}But {W30}I thought maybe it was my fault {Nn} ended up feeling so down...”
+d113	“{V5431}I‐It’s kind of late to bring this up now, huh... {W30}I just couldn’t say it all this time... {W15Eh}I’m sorry.”
+d114	(That’s right... Two years ago on Christmas, I asked Rihoko for advice on a present.)
+d115	(Back then, Rihoko thought about it so seriously for me...)
+d116	(But after that Christmas, all I could think about was myself...)
+d117	(I never noticed even the slightest bit that Rihoko was worrying about something like this.)
+d118	“{V5432LdNn}?{Le}”
+d119	“...You don’t have anything to apologize for, Rihoko.”
+d120	“{V5433}B‐{W30}But...”
+d121	“The truth is, that day... the girl never showed up.”
+d122	“{V5434EF4}Eh?”
+d123	“So... in the end, I never got to give her the present.”
+d124	“{V5435EFe9m6}I‐{W30}I see...”
+d125	“...Yeah. I’m the one who should be sorry. You went to all that trouble, and I couldn’t even give it to her.”
+d126	“{V5436}T‐That’s not true! {W15EF9}I couldn’t tell you how I felt all this time either.”
+d127	“No, but...”
+d128	“{V5437Fm3}I said it’s fine already. {W15}Just getting to hear you tell me about it like this, {Nn}, is more than enough for me.{Ec}”
+d129	“{V5438EoFe3m4}But, {W45EF3}I see... {W45}So you didn’t spend Christmas with her.”
+d130	“W‐Why are you smiling a little?! I know it’s a pretty pathetic story, but still.”
+d131	“{V5439B70EF4}Eeh?! {WvEFe9m3}I’m not smiling~”
+d132	“Geez... But I feel like getting to talk about that day has taken a bit of a weight off my shoulders.”
+d133	“{V5440B0EF3}I see... {W30}Then {W15}sunbathing on the terrace today was the right call, huh.{Ec}”
+d134	“Yeah, though it’s all thanks to you coming over, Rihoko.”
+d135	“Also, I promise I won’t make you worry like this ever again.”
+d136	“{V5441EF4}Huh? A promise?”
+d137	“Yeah. From now on, if anything happens to me, you’re the one person I’ll make sure to tell.”
+d138	“{V5442LdEF3Nn}...{Le}”
+d139	“So, um... how should I put it...”
+d144	“Ahh?! D‐Darn it... Come on, we have to hurry back to the school building!”
+d145	“{V5443EcF3}Okay!”
+d148	And so... I feel like the trust between Rihoko and me has grown stronger.

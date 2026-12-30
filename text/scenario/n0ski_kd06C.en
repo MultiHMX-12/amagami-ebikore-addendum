@@ -1,0 +1,98 @@
+d26	“{V9220Ec}Alright! I win!”
+d28	“{V5679Ec}Ah...”
+d29	“{V0961Ec}Sigh... {W60Eo}I can’t believe I lost.”
+d31	“{V9221Eo}Well then, as promised, Nakata‐san, {W15}you’ll do a trial membership in the Computer Club.”
+d39	“{V5680}...O‐Okay.”
+d41	“Nakata‐san...”
+d42	“{V9222Ec}See you, {Nm}‐kun.”
+d43	“{V5681}{Nm}‐senpai...”
+d48	“{V0962E}Sigh... {W30EF1}it’s too bad, but {W30}I lost, so it can’t be helped. {W45EF3}Well, I’ll go back to recruiting.”
+d49	“Ah... G‐Good luck!”
+d50	“{V0963}Yes, {W45Ec}thank you.”
+d51	“Guess I’ll head home too...”
+d52	(...Nakata‐san looked really anxious.)
+d53	(Is this really okay? Leaving Nakata‐san behind and going home alone...)
+d54	(...No, she looked so sad! There’s no way this is okay!)
+d61	“Kanae‐san, wait a sec!”
+d65	“{V9223}Hm? What is it, {Nm}‐kun?”
+d66	“Could you give up on making Nakata‐san do a trial membership after all?”
+d67	“{V5682EF4}{Nm}‐senpai...”
+d68	“{V9224EFe8m4}...I can’t do that. This is the result of a fair match.”
+d69	“I know that, but...”
+d70	“{V9225EF9}The Computer Club was only just formed, and we have really few members.”
+d71	“{V9226EFe8m4}So even if it’s a little pushy, I’ll gladly use any method that gets us more members.”
+d72	“Kanae‐san...”
+d73	(Kanae‐san must have worked desperately hard to start the Computer Club...)
+d74	(There’s no way she’d throw away a chance to get a new member...)
+d76	“{V9227}Well then, let’s go. {Ec}Nakata‐san.”
+d77	“{V5683Fm4}Ah...”
+d78	“T‐Then! I’ll do the Computer Club trial membership instead of Nakata‐san!”
+d80	“{V9228}You, {Nm}‐kun?”
+d81	“...Yeah, so please just let Nakata‐san go home.”
+d84	“{V5684EF6}S‐{W45}Senpai...”
+d85	“{V9229}You have computer experience, right, {Nm}‐kun?”
+d86	“Yeah, I even have a computer at home.”
+d88	“{V9230}...{W90EoFe9}Fine. {W30}Cute girls are welcome, {W15Ec}but experienced people are very welcome too.”
+d89	“Thanks, Kanae‐san!”
+d90	“{V9231}Nakata‐san, if you ever get interested, {W15Eo}you can visit the Computer Club anytime.”
+d91	“{V5685EF9}...O‐{W30Ec}Okay.”
+d92	“{V9232}Well then, {W30Ec}let’s head to the Computer Club room right away!”
+d95	“{V5686}{Nm}‐senpai... for my sake...”
+d96	“Don’t worry about it, Nakata‐san. It’s what I wanted to do.”
+d97	“{V5687Ec}Uuu... S‐Senpai.”
+d98	“Well, I’m off... Nakata‐san, be careful going home.”
+d99	“{V5688Eo}You too, Senpai... {W45}please, {W30}be careful.”
+d100	“...Yeah, thanks.”
+d102	“{V9233}Hey... {W15}you’re making me sound like the villain.”
+d104	“A‐Ahahaha...”
+d107	“{V9234EFe4}Here we are! {W45EcF3}Welcome to the Computer Club!”
+d108	“Ooh?! A‐Amazing! You gathered this many computers?”
+d109	“{V9235}Fufu, {W30}pretty impressive, huh? {W30}Usually there are a few more members, though.”
+d110	“No, this is more than I imagined...”
+d111	{Ti0Ts1}/{Ts2}   {Ti2}*Clackclackclackclackclackclack*
+d112	(The computers are amazing, but the members are kind of amazing too...)
+d113	(Judging by this unapproachable atmosphere, they’re already on a whole different level from amateurs!)
+d114	(Nobody’s said a single word this whole time, they’re just typing away single‐mindedly... I‐Is that guy who isn’t blinking okay?)
+d115	“{V9236}So, {Nm}‐kun, {W15}want to try a computer right away?”
+d116	“Y‐Yeah!”
+d118	{Ti0Ts1}/{Ts2}        {Ti2}*Clack clack clack clack*
+d119	“{V9237}Huh~... {W45}your keystrokes really are practiced.”
+d120	“Y‐You think so?”
+d121	“{V9238}If you can use it this well, that’s plenty. {W30}Feel free to play around on the computer today.”
+d122	“Eh? Really?!”
+d123	“{V9239}I’m going to go recruit at the school gate again, {W30}so just let me know when you go home.”
+d124	“Okay! Good luck.”
+d125	“{V9240}Yeah! {W15}Leave it to me!”
+d126	(Getting to use a computer at school is like a dream.)
+d127	(And it’s way more powerful than the one I have...)
+d128	(The Computer Club, huh... Yeah, I might seriously consider joining!)
+d129	(It’s too bad there aren’t many games to play, though... Well, it’s a school club, so it can’t be helped.)
+d130	(Ah! That’s right. The treasure book I borrowed from Umehara today came with a treasure floppy, didn’t it?)
+d131	(S‐Should I look at it here, right now? No, but looking at treasure images at school is a bit...)
+d132	(I‐If I don’t get caught, it’ll be fine, right?)
+d133	(The members seem absorbed in their own monitors, so if I sneak a peek now, won’t nobody notice?!)
+d134	(...A‐Alright! Strike while the iron’s hot. I’ll put this treasure floppy in the computer and take a little look at the treasure images!)
+d135	{Ti0Ts1}/{Ts2}          {Ti2}*Ka‐chunk*
+d136	(...Now, treasure floppy! Show me the treasure images hidden inside you!)
+d139	“{Ts3}Whoooooa?!”
+d140	(...T‐This is amazing! The content itself is great, but seeing it on a monitor really is something else.)
+d141	“{V9241}Whoa... {W15}this girl’s waist is amazing.”
+d142	“Yeah, she’s the Queen of Curves...”
+d143	“Wait, whoa?! K‐Kanae‐san?!”
+d144	“{V9242}Fufu... {W30}sorry to interrupt your fun, {W30}but got a minute?”
+d146	“{V9243}...I see. {W30}So this floppy is a freebie from a dirty magazine you borrowed from a friend.”
+d147	“Y‐Yes. That’s exactly right...”
+d148	(Getting lectured by a girl about something like this... I’m way too pathetic...)
+d149	“{V9244Ec}A little dirty stuff is fine, but... {W45Eo}if you’re just looking at pictures, it’s no different from a magazine, and you won’t learn anything about computers, right?”
+d150	“T‐That’s not true! A monitor has something you could never get from a magazine.”
+d151	“{V9245EFe8m7}...Like what?”
+d152	“The warmth, like human skin, that comes through the CRT on the other side of the screen is the best.”
+d153	“{V9246SpEF9}Warmth... {SdW45EF4}Don’t tell me you’re touching it?!”
+d154	“Eh?! Ah... C‐Come on, Kanae‐san, of course I wouldn’t do that.”
+d155	“{V9247LdEFe8}...{Le}”
+d156	“{V9248EcFe8m4}...Anyway, if you’re using a computer in the Computer Club, {W15}then make something, even if it’s something dirty{Eo}.”
+d157	“B‐But I’d rather look at things and admire them than create something...”
+d158	“{V9249EF8}Then what’s even the point of the Computer Club?!”
+d165	{Ti0Ts1}/{Ts2}          {Ti2}*Thwack*{As0b0}!
+d166	“Ow?!”
+d168	After that... once I finished my Computer Club trial, Kanae‐san never formally invited me to join.

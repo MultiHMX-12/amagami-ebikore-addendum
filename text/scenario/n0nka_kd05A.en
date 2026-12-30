@@ -1,0 +1,113 @@
+d28	“{V0051}How was it? {W45}Master.”
+d30	“Yeah, it was really great. Your piano playing really is wonderful, Gijou‐san.”
+d32	“{V0052EcFe2}Fufu, {W30}thank you very much. {W45}But {W30EoF3}I’m still inexperienced, so I’ll work hard so you’ll like it even more.”
+d33	“I think it’s plenty good already. Just listening to it makes me happy. I could honestly listen to it forever.”
+d37	“{V0053}Please don’t praise me so much... {W45Ec}You’ll make me blush.”
+d38	“Ahaha, sorry, sorry.”
+d52	“{V0074}Ahh~! {W30}There you are, {Nn}! {W45EFe8}Hey, you promised you’d help me study today~!”
+d53	“Whoa! M‐Mao‐neechan?!”
+d55	“{V0075}I was waiting in the classroom this whole time, {W30EcW4EoFe9}so why are you goofing off in a place like this?”
+d56	“Ah! S‐Sorry! I totally forgot we had a promise...”
+d58	“{V0076}Geez~, {W45EoFm8}stop spacing out!”
+d59	“{V0054EFe9m6}U‐{W15}Um... Mizusawa‐senpai, {W30Fm3}hello.”
+d60	“{V0077EF4}Oh? {W30EF3}If it isn’t Gijou‐san. {W45Ec}Hello... {W30EoF4}Wait, {W20P1EF5}ahhhh~!”
+d62	“Whoa! Y‐You scared me... Mao‐neechan, what’s wrong all of a sudden?”
+d63	“{V0055EFe9}I‐{W15}Is something the matter?”
+d65	“{V0078}...What were you two doing {W30Eh}all alone in a place like this?”
+d66	“Hm? What do you mean, what?”
+d67	“{V0079EcW4Eo}Playing dumb won’t work! {W30EFe9}Two people alone in an empty music room after school... The answer’s as good as obvious!”
+d68	“Ehh! I was just having Gijou‐san play the piano for me.”
+d69	“{V0056EFe9m1}That’s right, {W30}there was nothing improper...”
+d70	“{V0080EcF9}It’s fine, {W30Eo}you don’t need to make excuses. {W45EhFm3Nn}, you wanted to be with Gijou‐san so badly you even broke your promise to me...”
+d71	“No, like I said, that’s not it.”
+d72	“{V0081}Ahh, {W30EcFm7}such treatment, like a fisherman who {EhEFe9m5}stops feeding the fish once it’s caught{Ec}! {Fm4}Boo‐hoo‐hoo...”
+d73	(W‐What a fake way of crying... She’s probably just trying to give me a hard time.)
+d74	“Look, Mao‐neechan...”
+d77	“{V0074}What’s all this racket? I can hear you from the hallway! {W45}Classes ended ages ago... {W15EF4}Oh?”
+d78	“Ah, Kuryu‐san.”
+d79	“{V0075EF9}So it was you all. {W30Ec}Honestly, {W45Eo}what are the three of you doing?”
+d80	“{V0082EF9}Hey, Kuryu‐san, listen to this~”
+d81	(Mao‐neechan, don’t tell me you’re going to say something unnecessary to Kuryu‐san...)
+d82	“{V0076EF1}That loud voice earlier was you, Mizusawa‐senpai. {W45}Raising your voice needlessly leads to a breakdown in discipline, so would you please stop?”
+d84	“{V0083EF4}Eh? {W30EFe9}Ah, {W30}sure...”
+d85	“{V0077Ec}Your uniform is out of order too, Mizusawa‐senpai, {W30}so I need you to shape up.{EoFe9}”
+d86	“{V0084}Yeah, yeah, {W30}I’ve heard enough lectures.”
+d89	“{Ts1}Looks like the conversation got sidetracked pretty nicely.”
+d90	“{V0057Ts1EcFe2m3}Fufu, {W30Eo}yes.”
+d91	“{V0078EFe9m8}That goes for your uniform too, Gijou‐san. {W45Fm1}Your skirt is as short as ever. {W30}How many times do I have to warn you?”
+d92	“{V0058}I‐{W15Ec}I’m sorry. {W30EoFm4}But {W30Fm6}throwing away a skirt I can still wear and buying a new one is just...”
+d93	“{V0079}I understand how you feel, but rules are rules. {W30}No matter the reason, you have to follow them.”
+d94	“{V0059Eh}That may be so, {W30}but it isn’t that kind of problem...”
+d95	“Kuryu‐san, aren’t you being a little harsh?”
+d97	“{V0080EcFe8m1}It can’t be helped, {W30}I’m on the disciplinary committee. {W45Eo}We have no power to enforce anything, so all I can do is keep reminding people.”
+d98	“{V0085EFe9m4}Seriously, {W45}you’re so persistent~”
+d99	“{V0081Eh}And as usual, Mizusawa‐senpai, I can’t sense the slightest intention to improve from you...”
+d100	“{V0086EFe8}Well, I don’t see any need to make my skirt longer. {W30}What’s the harm if it’s just a few people?”
+d101	“{V0082EcW4EoF8}A breakdown in discipline among a few eventually causes a breakdown in the whole!”
+d102	“{V0087EF8}Like I care about that!”
+d103	“N‐Now, now, both of you, calm down.”
+d104	“{V0088EcFm4}Hmph!”
+d105	“{V0083}Sigh... {W30}There’s no getting through to her.”
+d107	“{V0060LdEc}...”
+d108	(Gijou‐san’s really lost her energy after that warning...)
+d110	“{V0061LeTs1EF6}Master...”
+d111	“Hm? Gijou‐san, what is it?”
+d112	“{V0062EFe9}Just because it’s the rules, {W30}should I really waste something that can still be used and get a new skirt...?”
+d113	“I don’t think so. The way you take care of your things like that is really important, Gijou‐san.”
+d114	“Besides, your legs are really pretty, so personally, I’d be happier if you kept wearing the skirt you have now.”
+d115	“{V0063}Fufu, {W30}oh, Master.”
+d116	“Ah, Gijou‐san, you’re too loud...!”
+d117	“{V0064EoF4}Eh?”
+d118	“{V0084E}Ehh?! {W45E}W‐{W15E}What did you just say?!”
+d119	“{V0089E}M‐{W30E}Ma... {W45Fm5}Masterrrr~~~?!”
+d123	“{V0090}...{Eo}So, {W30}what you’re saying is, Gijou‐san calling you ‘Master’ was a penalty from mahjong, {Nn}?”
+d124	“Y‐Yeah...”
+d125	“{V0091Ec}Hmm~. {W45Eh}But it’s kind of fishy~ {W30}My woman’s intuition is telling me something.”
+d126	“{V0085}But {W30}normally, nobody would call someone ‘Master’ unless it was a penalty.”
+d127	“{V0092EcW4EoFe9m4}That’s true, but...{Fm3}”
+d128	“{V0086Ec}I’d never call {Nm}‐kun ‘Master,’ {W15}not even if my life depended on it.{Eo}”
+d129	“Not even if your life depended on it? How much do you hate the idea...”
+d136	“{V0065Ts1}I‐{W15Ec}I’m so sorry. {W30EoF6}I {W30}called you Master in front of the two of them without even realizing it, {Nm}‐san...”
+d137	“{Ts1}Don’t worry about it. Just play along with the penalty story and it’ll be fine.”
+d138	“{V0066Ts1}Understood.”
+d141	“{V0093EFe2}Hey, Gijou‐san, {W30}was that really a penalty game earlier?”
+d142	“{V0067EFe9}Yes, {W30}it was.”
+d143	“{V0094EhFe7}You’re not hiding anything?”
+d144	“{V0068}N‐{W15Ec}No...”
+d145	“You don’t have to grill her like that...”
+d146	“{V0095EcW4EoFe4m2}Oh, {W30EcF2}sorry~ {W45Eo}I thought maybe you two got your stories straight.”
+d147	“W‐We didn’t get our stories straight!”
+d148	“{V0087EF9}Then maybe {Nm}‐kun has some dirt on Gijou‐san {W30}and he’s blackmailing her?”
+d149	“{V0069EFe5m4}T‐{W45EFe8}That’s not true!”
+d150	“Dirt on her... Am I really that much of a scumbag in your eyes, Kuryu‐san...”
+d151	“{V0088}Well, I thought that was the most convincing explanation.{Ec}”
+d152	“The rule was that if you win at mahjong, you can order someone to do anything, so I just got a little carried away...”
+d153	“{V0096}Huh~, {W30EFe3}I see, {W30EFe8m3}I see, I see. {W45}‘Anything,’ {W15}huh... {W30Ec}Fufu.”
+d154	(Whoa! Mao‐neechan’s face looks exactly like when she’s scheming something...!)
+d155	“{V0097Eo}In that case, if I win at mahjong, I can order you to do anything, {Nn}.”
+d156	“Ehh?!”
+d157	“{V0089EFe9m8}Mizusawa‐senpai, what are you saying?!”
+d158	“{V0098Ec}We have just the right number of people, {W30Eo}and if you win too, Kuryu‐san, you can do whatever you want with {Nn}~”
+d159	“{V0090B80EF1}Whatever I want with {Nm}‐kun...{EFe9}”
+d160	“W‐Wait, both of you! You can’t just spring something like that on me!”
+d161	“{V0099EF3}You’ll play with us too, won’t you, Gijou‐san? {W45EFe8}It’s your chance to get back at {Nn}!”
+d162	“{V0070EFe5m4}Eh? {W45EF4}Um, {W30EF6}well...?”
+d163	“{V0091B0EFe4}A‐{W30EFe8}As a member of the disciplinary committee, I intend to give {Nm}‐kun an order that will benefit the school{Ec}!”
+d164	“It’s me either way...”
+d165	“{V0100}Come on, {W30}everyone’s raring to go, so hurry up and bring the mahjong tiles, {Nn}!”
+d166	“A‐Are we really doing this?”
+d167	“{V0101EFe9}Obviously. {W45EhF2}Or would you rather I give you orders without a match?”
+d168	“Ugh... F‐Fine.”
+d171	(Great, I thought I’d smoothed things over, but it looks like I just poked the hornet’s nest.)
+d172	(I managed to change the subject, but now it’s turned into a pain of a mahjong match. I need to somehow avoid losing... Hm?)
+d173	(No, wait! If I win, I get to order someone around as their penalty!)
+d174	(Now I’m fired up...!)
+d176	“Sorry for the wait, I brought the mahjong tiles.”
+d177	“{V0102}Aren’t you a little slow~?”
+d178	“Ahaha, sorry, sorry. Well then, let’s get started right away.”
+d179	“{V0092EFe9m3}He suddenly seems full of energy.”
+d180	“{V0071Nm}‐san, {W30EF6}will you be alright...?”
+d181	“It’s fine. Looks like they’ve both forgotten the fuss about what you called me.”
+d182	“Now I just have to not lose to the two who look like they’ll give me crazy orders...”
+d183	“{V0072EcF2}Fufu, {W30Eo}you’ll have to do your best.”
+d184	(Alri~ght, since I’m at it, instead of just not losing, I’ll take first place!)

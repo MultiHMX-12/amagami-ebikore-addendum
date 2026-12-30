@@ -1,0 +1,162 @@
+d12	(Sigh... I forgot the due date for the book I borrowed for homework, and the girl on the library committee got mad at me.)
+d15	(...Huh? Isn’t that Futami‐san and Gijou‐san in front of that bookshelf? I wonder what they’re doing together.)
+d19	“Hi, you two. That’s kind of an unusual combo.”
+d33	“{V0000}Ah, {W15}hello. {Ec}Mas... {W30EoFe5m4}I mean, {W30EF3Nm}‐san.”
+d34	“{V0000}Oh? {W30EF3}Fancy meeting you in a place like this.”
+d35	“I just came to return a book. What are you two doing together?”
+d36	“{V0001EFe3m2}Futami‐san was looking for a book, {W30Fm3}so I’m helping her look.”
+d37	“{V0001EFe9}It’s a big help having Gijou‐san here.”
+d38	(Come to think of it, they’re in the same class. I’m relieved Futami‐san seems to be fitting in with her class a lot better lately.)
+d39	“What kind of book are you looking for, Futami‐san?”
+d40	“{V0002EF3}A romance novel.”
+d41	“Huh~, romance... Wait, what?! A romance novel?! You, Futami‐san?”
+d43	“{V0003}...And what {W45Eh}is that supposed to mean?”
+d44	“N‐No... I just thought it was a little unexpected. I kind of pictured you only reading really difficult‐looking books.”
+d46	“{V0004}That’s not true. {W30EoFm6}If something interests me, I’ll read anything.”
+d47	“{V0002EcF2}Fufu, {W30EoFm3}I don’t usually read many romance novels either, {W45EFe9m2}so I haven’t actually been much help.”
+d48	“I‐I see... But Futami‐san, why did you suddenly decide to read romance novels?”
+d51	“{V0005}Let’s see... {Eo}Simply put, I suppose it’s for study?”
+d52	“Study? Study of what?”
+d53	“{V0003EFe3m4}Of romance, {W30Fm3}apparently.”
+d54	“Ahh, I see.”
+d55	“{V0006EFe9m1}The trouble is, there aren’t many interesting romance novels {W30Fm3}that seem worth using as reference.”
+d56	(It’s true that Futami‐san has always been pretty clueless about things like friends and boyfriends.)
+d57	(But seeing how she is with Gijou‐san, I don’t think I need to worry about her having friends.)
+d58	“By the way, why did you suddenly decide to study romance?”
+d59	“{V0007EFe8m1}...Because I don’t understand it.”
+d60	“Eh?”
+d61	“{V0008}Thanks to you, {Nm}, {W45Eo}I feel like I’ve come to understand {Fm3}a little about what friends are.”
+d63	“{V0009}But {W30Eo}when it comes to romantic feelings, {EFe9m1}I still don’t know anything.”
+d64	“Romantic feelings...”
+d65	“{V0010EFe3m4}But {W45Fm3}if I can gain knowledge about romance through novels, {W30}I’m sure I’ll come to understand it at least a little.”
+d66	“I‐Is that how it works?”
+d67	“{V0004EFm3}I’m not really sure either, {W30}but since Futami‐san says so...”
+d68	“Well, I’m a little relieved, anyway.”
+d69	“{V0011EFe9m1}What do you mean?”
+d70	“I assumed you were planning to use romance know‐how for mind control or manipulating people...”
+d71	“{V0012EFe8m3}Hmm... {W30Ec}So that’s what you think of me, {Nm}.”
+d72	“Ah! No, I didn’t mean it like that...”
+d74	“{V0005EFe8m4}That’s right. {W30Fm6}Futami‐san is very smart, {W30Fm1}but she’s not the kind of person who would use that knowledge for something bad.”
+d75	“R‐Right. Sorry, Futami‐san.”
+d76	“{V0013EcF3}*Giggle*, {W30Eo}I don’t mind.”
+d77	“Oh, good.”
+d79	“{V0014Ts1}I suppose it could be used that way, too...”
+d88	(W‐{As0b0W30}What was that? {W60}A sudden chill just ran down my spine...)
+d90	“{V0015}By the way, {Nm}, {W30}you’re free right now, aren’t you?”
+d91	“Yeah. I already returned my book.”
+d92	“{V0016}If you don’t mind, could you help us look for a book?”
+d93	“Ah, sure, I don’t mind at all.”
+d94	“{V0006EFe7m4}Then, {W30}Futami‐san and I {EF3}will look from this side, {W30}so could you take that side, {Nm}‐san{EcF2}?”
+d95	“That side? Leave it to me.”
+d100	(I’ve been looking for a while now, but I still don’t really get what Futami‐san means by ‘interesting.’)
+d101	(Besides, there are lots of novels where you can’t tell what they’re about from the title alone...)
+d102	“{V0017}We can’t find anything in particular.”
+d103	“I was surprised. Even just ‘romance novels’ covers a really wide range of genres.”
+d104	“{V0007EFe9m4}If only there were someone who knew a lot about romance novels...”
+d105	(Come to think of it, I think Hoshino‐san likes reading romance novels.)
+d106	“{Ts3}Ah!”
+d117	“{V0018}What is it all of a sudden?”
+d118	“If we ask Hoshino‐san, I’m sure she can tell us about romance novels!”
+d119	“{V0008EF2}I see, {W45Ec}Hoshino‐san does seem like she’d know a lot.”
+d120	“{V0019EF3}Then {W30}let’s go ask her right away.”
+d121	“Yeah!”
+d122	“Hoshino‐sa~n.”
+d124	“{V0081EF2}Ah, {W30Nm}‐kun. {W30Ec}Hello.”
+d125	“Are you busy with library committee work?”
+d126	“{V0082Eo}Yes, {W30}I was just about to organize the collection. {W45EF4}Did you need something from me?”
+d127	“Yeah. There’s something I wanted to ask you, Hoshino‐san...”
+d129	“{V0020}I have a little favor to ask.”
+d130	“{V0083EF4}Futami‐san?”
+d132	“{V0009}Hello, {W30Ec}Hoshino‐san.”
+d133	“{V0084EFe4}Even Gijou‐san... {W30EFe9}What’s going on with you three?”
+d135	“{V0021EFe9m1}Well, {W30}actually, I’d like you to help me find a book.”
+d136	“{V0085EF4}A book? {W30}What are you looking for?”
+d137	“{V0022EF1}A romance novel. {W30}But {W15}I’m not looking for any book in particular.”
+d138	“Futami‐san said she wants to study romance, so we’re helping, but we can’t find anything that seems useful...”
+d139	“{V0086EF3}So that’s what it was.”
+d140	“{V0023EF9m3}Yes. {W30}You might think it’s strange to learn from romance novels, though.”
+d141	“{V0087}But {W30}studying romance with romance novels... {Ec}I think that’s very you, Futami‐san.”
+d142	“{V0024}I‐{W30}Is it?”
+d143	“{V0010EcF2}Fufu, {W30EoFe3}so that’s why we came to you for advice, Hoshino‐san.”
+d144	“Sorry for getting in the way of your work.”
+d145	“{V0088EFe3}...It’s fine. {W60}Helping library users is part of the library committee’s job too.”
+d146	“{V0025EF3}Thank you, {W30Ec}Hoshino‐san.”
+d147	“{V0089}Besides, {W30}if Futami‐san is trying to study romance, there’s no way I can’t help.{Ec}”
+d148	“{V0011EcF2}I feel the same way.”
+d149	“{V0026EFe9m1}Does me studying romance {W30}really seem that odd?”
+d150	“That’s not it. Everyone wants to support you as you slowly try to change, Futami‐san.”
+d151	“{V0027B70EF6}...I don’t really understand.”
+d152	“Anyway, Hoshino‐san said she’ll help too, so let’s look a little more.”
+d153	“{V0090EFe9m3}About that...”
+d155	“What is it, Hoshino‐san?”
+d156	“{V0091}I just finished reading it, {W30}but how about this novel?”
+d157	“{V0028EF1}What’s this?”
+d158	“{V0092}It’s a story with a bit of an unusual premise, but it was really interesting as a romance novel.”
+d159	“{V0029}I’ll give it a quick read.”
+d160	“{V0093Ec}Okay. {W30Eo}Read a little, and if you like it, you can check it out.”
+d163	“{V0012}What kind of story is that novel?”
+d164	“{V0094}It’s about a drifter who’s an ace mahjong player {W30}falling in love with a female mahjong player from an enemy organization... {Ec}I guess?”
+d165	“T‐That’s kind of a gritty choice...”
+d166	“{V0013EFe9m2}It’s a little different... from the image I had of you, Hoshino‐san.”
+d167	“{V0095B80EoF4}I‐{W30EFe9m3}Is it?”
+d168	“I figured you’d be reading more romantic, foreign romance novels.”
+d169	“{V0014}Ah, {W30EcF2}I can totally see that.”
+d170	“{V0096EFe9m3}I do read a lot of novels like that, {W30}but I try to read as many different things as I can.”
+d171	“That’s admirable. Even one book is hard for me.”
+d172	“{V0097Ec}There are a lot of works where you can’t tell how interesting they are until you actually read them...”
+d173	“But even so, that novel was a surprising choice.”
+d174	“{V0098}I‐{W30}I just happened to read it, and it was interesting...”
+d179	“{V0030}It certainly {W30}was a little unexpected.”
+d180	“{V0099EF4}Huh? {W30}Futami‐san, {W15}are you done with the book already?”
+d181	“{V0031}Yes, {W30}I’m giving it back.”
+d182	“{V0100EF9}Maybe you didn’t like it much?”
+d183	“{V0032}No, {W30}it was very interesting.”
+d184	“{V0101EcF2}Really? {W30Eo}Then please, check it out.”
+d185	“{V0033EcFe7m3}That’s alright. {W30}I already finished it.”
+d186	“{V0102EF4}Eh?”
+d187	“Y‐You already finished it?”
+d188	“{V0034EoF3}That’s right. {W30}The characters in it are very appealing.”
+d189	“{V0103Ec}I know! {W30}The banter between the hero and the heroine is just wonderful{Eo}.”
+d190	“{V0035EFe7m1}The part where he saves the heroine’s life {W30EF3}was especially good.”
+d191	“{V0015}You really read the whole thing in that short amount of time...”
+d192	“S‐So what about romance...?”
+d193	“{V0036EFe9}On that front, it’s hard to say. {W45EF1}But {W15Ec}if I actually try playing mahjong, I might understand how the heroine feels.{Fm3}”
+d194	“Um... Futami‐san?”
+d195	“{V0104EFe9}I‐{W30}Is that how it works?”
+d196	“{V0016}But {W30}since Futami‐san says so...”
+d197	“{V0037Nm}, {W30}you’ve been bringing mahjong tiles to school, haven’t you? {W30EcFm3}Bring them here right now.”
+d198	“Ehh?! Don’t tell me you’re going to say the four of us should play mahjong right now?”
+d199	“{V0038Eo}That’s exactly right.”
+d200	“...Are you serious? Can you even play mahjong, Futami‐san? And Gijou‐san too...”
+d201	“{V0017}I can play, more or less. {W30EF7}When I was little, {EcFe2}I often watched from the lap of my father, who loves mahjong.{EoFe3}”
+d202	“{V0039}See, {W30}Gijou‐san’s no problem.”
+d203	“No, what about you, Futami‐san?”
+d204	“{V0040EF4}Me? {W45EcFe1m3}Obviously I’ve never played.”
+d205	“Then it’s impossible...”
+d206	“{V0105}Should we find someone to give Futami‐san advice from behind?”
+d207	“Hmm, I guess that’s all we can do.”
+d208	“{V0041Eo}{Nm}, {W30}don’t you have something like a beginner’s guide?”
+d209	“Ah, I do have one of those.”
+d210	“{V0042}Let me borrow it for a moment.”
+d211	“Sure. Once you’ve learned the rules, let’s play together.”
+d212	“{V0043EFe8m1}Well then, {W30}hurry and go get the mahjong tiles from the classroom.”
+d213	“Eh, we don’t need them right now, do we?”
+d214	“{V0044Eh}Just go get them.”
+d215	“No, but...”
+d216	“{V0045Ec}Hurry.”
+d217	“Yes, ma’am...”
+d219	(We’re still one player short, so there’s no point in bringing them. What’s this all about?)
+d222	“Here, I brought them.”
+d223	“{V0046}Thank you. {W45}Could you wait just a little longer?”
+d224	“What’s going on with Futami‐san?”
+d225	“{V0018}She’s been reading the beginner’s guide this whole time.”
+d226	{Ti0}/         {Ti2}*Flip flip*...
+d227	(Whoa, she’s reading it insanely fast. I only just handed it to her, and she’s already almost done...)
+d232	“{V0047}Here, {W30}I’m done reading, so I’m giving it back.”
+d233	“{V0106EF4}So fast... {W30}That’s the second time today, but {EF9}I still can’t quite believe it...”
+d234	“Ahaha, how was it? Do you think you can remember the rules?”
+d235	“{V0048EcFe1}I already memorized them.”
+d236	“Eh?!”
+d237	“{V0049EoF3}Let’s hurry up and start.”
+d238	(No way... She can not only read it, but memorize it too?!)
+d239	(No, even I can’t believe that. ...In that case, I’ll just have to play and see for myself!)

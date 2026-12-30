@@ -1,0 +1,209 @@
+d9	(Well, I’ve had lunch, so what should I do with myself...)
+d12	(Mahjong... if I go looking for players now, break will probably be over before we start...)
+d13	(Hmm, something fun to do...)
+d14	“{V9131}Nyan‐nyan♪ {W15}Nyan‐nyan♪ Nishishi‐no‐shi~♪”
+d16	(Hm, {W15}that goofy voice... no, {W30}is that singing?)
+d32	“{V9132}Nyan‐nyako, nyan‐nyan♪ {Fm4}Puppuku‐puu{Fm3}♪”
+d35	“Hey, Miya.”
+d38	“{V9133}Fweh? {W30EF3}Ah, Onii‐chan. {Fm6}What are you doing?”
+d39	“That’s my line. You’re in a pretty good mood. Did something happen?”
+d41	“{V9134}Kinda~ {W30Eo}I’m about to go somewhere nice{EFe3}, see.”
+d42	“Somewhere nice? Where?”
+d47	“{V9135}Nishishi~, {W15EhFe8}wanna know?”
+d48	“Yeah.”
+d49	“{V9136}Geez, you’re so hopeless, Onii‐chan.”
+d50	(Ngh, why is she acting so high and mighty...)
+d51	“{V9137EFe2}I’m going to see Big Boss~”
+d52	“...Big Boss? Some kind of big shot?”
+d53	“{V9138EFe8m4}No! {W15}Big Boss is a black kitty! {W15EcF3}He’s suuuper cute~”
+d54	“Eh, a black cat? On school grounds?”
+d55	“{V9139Eo}Yup. {W30}Around this time, he shows up out of nowhere!”
+d56	“Huh~...”
+d57	“{V9140EF4}Oh, {W15}I can’t just stand around here! {W30EcF3}Seeya~”
+d62	“Ah, hey!”
+d65	“{V9141}Whaaat? {W30}Miya’s in a hurry, you know?”
+d66	“Um, I’m coming too.”
+d67	“{V9142EF4}Eh? Why?”
+d68	“I want to meet Big Boss too.”
+d69	“{V9143EF6}You too, Onii‐chan...”
+d70	(I’ve got nothing better to do...)
+d71	“{V9144EF9}Fine, but... {W30Fm3}I bet {W15}he won’t warm up to you~”
+d72	“W‐Why not?!”
+d76	“{V9145EF3}Because he’s head over heels for Miya! {W30Ec}Nishishi!”
+d77	“Oh, really...”
+d80	...And so, the two of us headed behind the school building, where Big Boss is said to show up a lot.
+d86	???
+d88	“{V9100}There, there, {W15}good kitty.”
+d89	“Huh? Someone’s voice...”
+d90	“{V9146EF4}Eh, ah... you’re right.”
+d91	{Ti0Ts1}/{Ts2}         {Ti2}*Meow*...
+d94	Ito
+d95	“Ah, Kanae‐san.”
+d96	“{V9101EoF4}Eh? Oh, {Nm}‐kun, what are you doing here?”
+d97	“Um, I came to see Big Boss.”
+d98	“{V9102EFe9}Big Boss? {W15Fm3}What’s that?”
+d99	{Ti0Ts1}/{Ts2}          {Ti2}*Meow*...
+d100	“{V9147}Ah! Big Boss...”
+d101	“See, the cat you’re petting right now, Kanae‐san.”
+d102	“{V9103EF4}Eh? You mean this little guy?”
+d103	“Yeah. Big Boss...”
+d104	“{V9148EFe9m1}O‐Onii‐chan.”
+d105	“{V9104EF7}Onii‐chan? {W45EF4}Ah! {W15EF3}Is this your little sister?”
+d106	“Yeah. This is my sister, Miya.”
+d107	“Um, Miya, this is Ito Kanae‐san.”
+d108	“{V9105EcF3}Nice to meet you! {W45Eo}Huh~, what a cute little sister~”
+d109	“{V9149}N‐{W15}Nice to meet you...”
+d110	“She’s just a brat.”
+d111	“{V9150EF8}Shut up!”
+d112	“{V9106Ec}Ahaha, you two get along great.”
+d113	“Hmm, I dunno. We’re nothing compared to you and Riho... Sakurai.”
+d114	“Ah, that’s right, Miya. Kanae‐san is Sakurai’s best friend.”
+d115	“{V9151EF4}Ah, {W15}so you’re Riho‐chan’s friend...”
+d116	“{V9107EoF7}Ah, right. {W45EF3}Miya‐chan, you’re Sakurai’s childhood friend too.”
+d117	“{V9152E}Ah, {W15EF3}yes.”
+d118	“{V9153EF4}Ah, {W15}Big Boss...”
+d119	“{V9108EFe3m4}You said that earlier too... {W15}What’s ‘Big Boss’?”
+d120	“It’s this black cat. You like Big Boss too, huh, Kanae‐san?”
+d121	“{V9109EcF3}Ahaha, {W15Eo}I see. So you call him Big Boss.”
+d122	“Eh?”
+d123	“{V9154EFe9m1}Ah, Onii‐chan.”
+d124	“What is it, Miya?”
+d125	“{V9155}I think Miya’s the only one who calls him Big Boss...”
+d126	“{V9156EF6}The other day, {W15EF9}I heard a kid from another class calling him {Ec}by a different name too.”
+d127	“Is that so...”
+d128	“{V9110EF7}Looks like it. {W30EF3}I call him Link. Right, Link{Ec}?”
+d130	“Huh? He’s really attached to you, Kanae‐san.”
+d131	“{V9111Eo}Well, I’ve been playing with him since first year. {W45EFe9}We’ve been together a long time~”
+d132	“{V9157Fm8}Ugh... {W15}she’s been playing with him that long?”
+d133	(Geez, Miya was saying he was head over heels for her, but she’s got nothing.)
+d134	“{V5600}What are you all doing?”
+d135	“{V9112EF4}Hm?”
+d136	“{V9158EF4}Fweh?”
+d141	“{V5601}All gathered in a place like this...”
+d142	“Nanasaki! What are you doing here?”
+d143	“{V5602EF4}What am I doing here... {W30EFe9m7}The swim club’s {W15Fm3}clubroom is here, you know.”
+d145	“Ah, right...”
+d146	{Ti0Ts1}/{Ts2}          {Ti2}*Meeeow*
+d151	“{V5603}Fufu, {W15EoFe6}what is it, Poo?”
+d152	“Ah, the cat went over to Nanasaki...”
+d153	{Ti0Ts1}/{Ts2}         {Ti2}*Mrrreow*...
+d154	“{V5604EcW4Eh}What’s with the cuddling... {W30EcFe3}fufu.”
+d155	“{V9159}Ah, {W30EFe9m6}Big Boss went over to Ai‐chan...”
+d157	“{V9113}W‐{W15EcFe9m3}Well~... {W45Eo}looks like he’s a little attached to her...”
+d159	(I see, they each call him by a different name... Interesting.)
+d160	“{V9114}Hey, {Nm}‐kun. If you know her, why don’t you introduce us?”
+d161	“Ah, right. Sorry, Kanae‐san.”
+d162	“Um, this is Miya’s classmate, Nanasaki from the swim club.”
+d164	“{V5605}Ah, {W30EF3}I’m Nanasaki Ai.”
+d165	“And this is Ito Kanae‐san. There’s another student with the same last name in our class, so I call her Kanae‐san.”
+d166	“{V9115E}I’m Ito from 2‐B. {W30Ec}Nice to meet you~”
+d167	“{V5606}Um... {W30EFe1m6}nice to meet you, {W15Fm3}Ito‐senpai.”
+d168	“Haha, are you saying ‘nice to meet you’ too?”
+d169	“{V9116Ec}Ahaha, {W15}Link is so cute. {W45Eo}Come on, come here.”
+d172	“{V9160EFe8m3}Big Boss! {EcF3}Come over here!”
+d173	(T‐This is... the black cat just glanced at the two of them and didn’t budge an inch...)
+d174	“{V5607}What’s wrong? You’re really clingy today.”
+d175	(He ignores their calls and nuzzles up to Nanasaki... What amazing loyalty!!)
+d176	(Could it be... Nanasaki usually feeds him or something?)
+d177	(For example... with the swim club’s traditional oden?! With that seasoning, it’s possible!)
+d179	“{V5608B80EcF3}Fufu, {W30EoFe6}Poo’s nice and fluffy today too.”
+d180	(...Nah, that’s not it. Yeah.)
+d181	“{V9161EFe9m7}Ah...”
+d182	“{V9117EFe8m4}Hmph...”
+d184	“{V5609}Fluffy fluffy...”
+d185	“{V9118EF4}Ah, {W15EFe9}he’s got his tail up, he’s so happy...”
+d186	“{V5610}Fluffy fluffy... {EoFe6}”
+d187	“{V9162}Ahh, {W15EFe9m7}he’s showing his belly and rolling around.”
+d188	“Huh~, he’s really attached to you.”
+d189	“{V9119LdEFe8}...{Le}”
+d190	“{V9163EFe8m9}Grr...”
+d191	“{V5611}Fufu, {W15EoFe6}does that feel good, Poo?”
+d192	{Ti0Ts1}/{Ts2}          {Ti2}*Meow*...
+d193	“{V9164Ec}Big Boss... {W30EoFe9m6}is only letting Ai‐chan fluff him~!”
+d194	“{V9120Eh}Link... has never even shown me his belly...”
+d195	“{V9165}But Miya wants to {EcFe8m6}fluff Big Boss too!”
+d196	“{V9121EcFe9}But I want to see Link’s belly...”
+d198	“{V5612}Heh, {W30Eo}Poo is Poo, after all.”
+d199	“{V9166}Uuu...”
+d200	“{V9122EoFe8}Hmmm...”
+d201	“{V5613}If you call him Poo, maybe he’ll answer you?”
+d202	“{V9123Eh}W‐What did you say...”
+d203	“{V9167}He’s not {EoFm4}Poo!”
+d204	(H‐Huh... the atmosphere’s gotten kind of weird. This is no time to be enjoying myself... Alright!)
+d205	“{V9168LdEhm1}...{Le}”
+d206	“{V9124LdEh}...{Le}”
+d207	“L‐Look! Everyone can call him... whatever they like...”
+d209	“{V9169}Stay out of this, Nii‐Nii{Fm6}!!”
+d210	“Ah, okay... But calling me Nii‐Nii here...”
+d211	“{V9125}Stay out of this, {Nm}‐kun.”
+d212	“Okay...”
+d213	“{V9170LdEcW4Eh}...{Le}”
+d214	“{V9126LdE}...{Le}”
+d215	“{V5614Ld}...{Le}”
+d216	(Hey, hey, why are you so laid‐back? They’re fighting over you, and that’s why the mood’s gotten so nasty...)
+d217	(What? Why are you staring at my hand? I don’t have any food, you know?)
+d218	“{V5615EF4}What is it, Poo? {W45EFe9}Staring at Senpai’s hand...”
+d219	“{V5616EFe3m7Nm}‐senpai, what are you holding?”
+d220	“Eh? Well, the only thing I have on me right now is mahjong tiles...”
+d221	(Wait a minute... That’s it!)
+d222	“Hey, since there are four of us, why don’t we settle this with mahjong?”
+d223	“{V9171EF4}Fweh?”
+d224	“{V9127}With mahjong?”
+d225	“{V5617EFe9m6}Settle what?”
+d226	“We could play mahjong for the right to name this cat, right? The cat’s staring at the tiles too!”
+d227	“S‐See! He says he’s in favor.”
+d228	“{V9128Ec}Mahjong for the right to name him, huh...”
+d229	“{V5618Eh}There’s no need to have a match like that...”
+d230	(I‐I’ll egg Miya on here...)
+d231	“Right, Miya? You practiced, so now you can stack the tiles, and you’ve memorized a fair number of yaku, right?”
+d232	“{V9172EF3}Yup. {W15}I think I’ve got it down perfectly.”
+d233	“How about it? Settling things with mahjong—someone like you wouldn’t be scared, right, Miya?”
+d234	“{V9173Ec}Of course not!”
+d235	“Ooh, that’s my sister.”
+d236	“{V9174}Ahem... {W45Eo}Everyone, {W15}your backs are looking slippery!”
+d237	“{V5619EFe3m4}Eh?”
+d238	“{V9129}Slippery? {W30EFe9}What is?”
+d239	“What are you talking about, Miya?”
+d240	“{V9175EF8}It’s from ‘Beaver! {W15Ec}Vegetable Tile Battles’! {W45EoFm9}You own the manga, Onii‐chan!”
+d241	“If you’re going to quote it, it’s ‘your back’s all covered in soot.’”
+d243	“{V9176EcF3}Whatever! {W30EoFe9}Close enough! {EFe3}I memorized the rules and read the manga, so I don’t think I’ll lose to anyone~! {Ec}Nishishi.”
+d244	“{V9130}That kind of crash course won’t work on me.”
+d245	“{V9131EFe8}Don’t underestimate my mahjong history. {W45Ec}After all, I’ve been playing since elementary school{Eo}.”
+d246	“Elementary school? That’s amazing.”
+d247	“{V9177EoFe8m9}Hmmm.”
+d248	“{V5620EF4}Since you were that young? {W45EFe3}Where on earth were you playing?”
+d249	“{V9132EFe7m3}Let’s see, {W30EF3}at arcades, and at home, I guess.”
+d250	“Eh... A mahjong game at arcades back then would be...”
+d251	“{V9133Ec}Um, {W30}there was this famous mahjong game called Hyper Real Mahjong.”
+d252	“Ah! Hyper Real Mahjong?!”
+d253	“{V9134EoF4}Huh? You know it too, {Nm}‐kun?”
+d254	“N‐No... it just sounded kind of familiar...”
+d255	“{V9135EFe9m3}Aw, too bad. {W45}I thought I’d found a kindred spirit.”
+d256	“Hahaha... yeah.”
+d257	(No, no! Hyper Real Mahjong is a staple of the mahjong game world, famous for its slightly racy reward scenes!)
+d258	(It’s what got Umehara and me interested in mahjong... I can’t believe Kanae‐san played it too...)
+d259	(I got so excited I almost said I’d played it too... That was close...)
+d260	“{V9136EF3}So, {W15}I can handle the basics, you know? {W30}And of course, I’ve played real games too.”
+d261	“I see... What about you, Nanasaki?”
+d262	“{V5621EF7}Me...”
+d263	“You haven’t, huh?”
+d264	“{V5622EFe9m3}No, {W30}Tsukahara‐senpai taught me at swim club training camp.”
+d265	“Eh? At swim club training camp?”
+d266	“{V9137EF4}Huh~, {W15}you play mahjong at training camp~ {W45Fm3}Sounds pretty fun.”
+d267	“{V9178}Yeah. {W30Ec}The swim club sounds fun~”
+d268	“{V5623}I don’t know if I’m any good... {W15Ec}but I can play.”
+d269	“Then there shouldn’t be any problem.”
+d270	“{V5624EoFm6}But... betting his name...”
+d271	“But he seems to be in favor, you know?”
+d272	{Ti0Ts1}/{Ts2}           {Ti2}*Meow!*
+d273	“{V5625}Poo... {W30}why...”
+d274	“See? When you’re alone with him, you can call him whatever you like...”
+d275	“Just think of it as deciding what to call him only when this group is together.”
+d276	“{V5626Fm3}Understood.”
+d277	“That’s fine with you too, Kanae‐san, Miya?”
+d278	“{V9138}I don’t mind.”
+d279	“{V9179Ec}Yeah! {W15Eo}Let’s go, let’s go!”
+d280	“Alright, no hard feelings!”
+d281	“{V9180}Wait for me, {Ec}Big Boss!”
+d282	“{V9139EcF7}I can’t lose, for Link’s sake...”
+d283	“{V5627EFe8}Poo is Poo, after all.”
